@@ -1,0 +1,412 @@
+geo_id,name,match
+E06000001,Hartlepool,Hartlepool
+E06000002,Middlesbrough,Middlesbrough
+E06000003,Redcar and Cleveland,Redcar
+E06000004,Stockton-on-Tees,Stockton
+E06000004,Stockton-on-Tees,Stockton-on-Tees
+E06000005,Darlington,Darlington
+E06000006,Halton,Halton
+E06000007,Warrington,Warrington
+E06000008,Blackburn with Darwen,Blackburn
+E06000009,Blackpool,Blackpool
+E06000010,"Kingston upon Hull, City of",Hull
+E06000010,"Kingston upon Hull, City of",Kingston upon Hull
+E06000011,East Riding of Yorkshire,East Riding
+E06000012,North East Lincolnshire,Cleethorpes
+E06000012,North East Lincolnshire,Grimsby
+E06000012,North East Lincolnshire,North East Lincolnshire
+E06000013,North Lincolnshire,North Lincolnshire
+E06000013,North Lincolnshire,Scunthorpe
+E06000014,York,York
+E06000015,Derby,Derby
+E06000016,Leicester,Leicester
+E06000017,Rutland,Rutland
+E06000018,Nottingham,Nottingham
+E06000019,"Herefordshire, County of",Herefordshire
+E06000020,Telford and Wrekin,Telford
+E06000021,Stoke-on-Trent,Stoke
+E06000021,Stoke-on-Trent,Stoke-on-Trent
+E06000022,Bath and North East Somerset,Bath
+E06000023,"Bristol, City of",Bristol
+E06000024,North Somerset,North Somerset
+E06000025,South Gloucestershire,South Gloucestershire
+E06000026,Plymouth,Plymouth
+E06000027,Torbay,Torbay
+E06000027,Torbay,Torquay
+E06000030,Swindon,Swindon
+E06000031,Peterborough,Peterborough
+E06000032,Luton,Luton
+E06000033,Southend-on-Sea,Southend
+E06000034,Thurrock,Thurrock
+E06000035,Medway,Medway
+E06000036,Bracknell Forest,Bracknell Forest
+E06000037,West Berkshire,West Berkshire
+E06000038,Reading,Reading
+E06000039,Slough,Slough
+E06000040,Windsor and Maidenhead,Maidenhead
+E06000040,Windsor and Maidenhead,Windsor
+E06000041,Wokingham,Wokingham
+E06000042,Milton Keynes,Milton Keynes
+E06000043,Brighton and Hove,Brighton
+E06000043,Brighton and Hove,Hove
+E06000044,Portsmouth,Portsmouth
+E06000045,Southampton,Southampton
+E06000046,Isle of Wight,Isle of Wight
+E06000047,County Durham,Bishop Auckland
+E06000047,County Durham,County Durham
+E06000047,County Durham,Durham
+E06000049,Cheshire East,Cheshire East
+E06000050,Cheshire West and Chester,Cheshire West
+E06000050,Cheshire West and Chester,Chester
+E06000051,Shropshire,Shropshire
+E06000052,Cornwall,Cornwall
+E06000052,Cornwall,Penzance
+E06000052,Cornwall,Truro
+E06000053,Isles of Scilly,Isles of Scilly
+E06000054,Wiltshire,Wiltshire
+E06000055,Bedford,Bedford
+E06000056,Central Bedfordshire,Central Bedfordshire
+E06000057,Northumberland,Ashington
+E06000057,Northumberland,Blyth
+E06000057,Northumberland,Northumberland
+E06000058,"Bournemouth, Christchurch and Poole",Bournemouth
+E06000058,"Bournemouth, Christchurch and Poole",Christchurch
+E06000058,"Bournemouth, Christchurch and Poole",Poole
+E06000059,Dorset,Dorset
+E06000060,Buckinghamshire,Buckinghamshire
+E06000061,North Northamptonshire,North Northamptonshire
+E06000062,West Northamptonshire,West Northamptonshire
+E06000063,Cumberland,Carlisle
+E06000063,Cumberland,Cumberland
+E06000063,Cumberland,Whitehaven
+E06000063,Cumberland,Workington
+E06000064,Westmorland and Furness,Barrow
+E06000064,Westmorland and Furness,Barrow-in-Furness
+E06000064,Westmorland and Furness,Furness
+E06000064,Westmorland and Furness,Kendal
+E06000064,Westmorland and Furness,Westmorland
+E06000065,North Yorkshire,North Yorkshire
+E06000066,Somerset,Somerset
+E07000008,Cambridge,Cambridge
+E07000009,East Cambridgeshire,East Cambridgeshire
+E07000010,Fenland,Fenland
+E07000011,Huntingdonshire,Huntingdonshire
+E07000012,South Cambridgeshire,South Cambridgeshire
+E07000032,Amber Valley,Amber Valley
+E07000033,Bolsover,Bolsover
+E07000034,Chesterfield,Chesterfield
+E07000035,Derbyshire Dales,Derbyshire Dales
+E07000036,Erewash,Erewash
+E07000037,High Peak,High Peak
+E07000038,North East Derbyshire,North East Derbyshire
+E07000039,South Derbyshire,South Derbyshire
+E07000040,East Devon,East Devon
+E07000041,Exeter,Exeter
+E07000042,Mid Devon,Mid Devon
+E07000043,North Devon,North Devon
+E07000044,South Hams,South Hams
+E07000045,Teignbridge,Teignbridge
+E07000046,Torridge,Torridge
+E07000047,West Devon,West Devon
+E07000061,Eastbourne,Eastbourne
+E07000062,Hastings,Hastings
+E07000063,Lewes,Lewes
+E07000064,Rother,Rother
+E07000065,Wealden,Wealden
+E07000066,Basildon,Basildon
+E07000067,Braintree,Braintree
+E07000068,Brentwood,Brentwood
+E07000069,Castle Point,Castle Point
+E07000070,Chelmsford,Chelmsford
+E07000071,Colchester,Colchester
+E07000072,Epping Forest,Epping Forest
+E07000073,Harlow,Harlow
+E07000074,Maldon,Maldon
+E07000075,Rochford,Rochford
+E07000076,Tendring,Clacton
+E07000076,Tendring,Jaywick
+E07000076,Tendring,Tendring
+E07000077,Uttlesford,Uttlesford
+E07000078,Cheltenham,Cheltenham
+E07000079,Cotswold,Cotswold
+E07000080,Forest of Dean,Forest of Dean
+E07000081,Gloucester,Gloucester
+E07000082,Stroud,Stroud
+E07000083,Tewkesbury,Tewkesbury
+E07000084,Basingstoke and Deane,Basingstoke
+E07000085,East Hampshire,East Hampshire
+E07000086,Eastleigh,Eastleigh
+E07000087,Fareham,Fareham
+E07000088,Gosport,Gosport
+E07000090,Havant,Havant
+E07000091,New Forest,New Forest
+E07000092,Rushmoor,Rushmoor
+E07000093,Test Valley,Test Valley
+E07000094,Winchester,Winchester
+E07000095,Broxbourne,Broxbourne
+E07000096,Dacorum,Dacorum
+E07000098,Hertsmere,Hertsmere
+E07000099,North Hertfordshire,North Hertfordshire
+E07000102,Three Rivers,Three Rivers
+E07000103,Watford,Watford
+E07000105,Ashford,Ashford
+E07000106,Canterbury,Canterbury
+E07000107,Dartford,Dartford
+E07000108,Dover,Dover
+E07000109,Gravesham,Gravesham
+E07000110,Maidstone,Maidstone
+E07000111,Sevenoaks,Sevenoaks
+E07000112,Folkestone and Hythe,Folkestone
+E07000113,Swale,Swale
+E07000114,Thanet,Margate
+E07000114,Thanet,Ramsgate
+E07000114,Thanet,Thanet
+E07000115,Tonbridge and Malling,Tonbridge
+E07000116,Tunbridge Wells,Tunbridge Wells
+E07000117,Burnley,Burnley
+E07000118,Chorley,Chorley
+E07000119,Fylde,Fylde
+E07000120,Hyndburn,Accrington
+E07000120,Hyndburn,Hyndburn
+E07000121,Lancaster,Lancaster
+E07000121,Lancaster,Morecambe
+E07000122,Pendle,Pendle
+E07000123,Preston,Preston
+E07000124,Ribble Valley,Ribble Valley
+E07000125,Rossendale,Rossendale
+E07000126,South Ribble,South Ribble
+E07000127,West Lancashire,West Lancashire
+E07000128,Wyre,Wyre
+E07000129,Blaby,Blaby
+E07000130,Charnwood,Charnwood
+E07000131,Harborough,Harborough
+E07000132,Hinckley and Bosworth,Hinckley
+E07000133,Melton,Melton
+E07000134,North West Leicestershire,North West Leicestershire
+E07000135,Oadby and Wigston,Oadby
+E07000135,Oadby and Wigston,Wigston
+E07000136,Boston,Boston
+E07000137,East Lindsey,East Lindsey
+E07000137,East Lindsey,Skegness
+E07000138,Lincoln,Lincoln
+E07000139,North Kesteven,North Kesteven
+E07000140,South Holland,South Holland
+E07000141,South Kesteven,Grantham
+E07000141,South Kesteven,South Kesteven
+E07000142,West Lindsey,West Lindsey
+E07000143,Breckland,Breckland
+E07000144,Broadland,Broadland
+E07000145,Great Yarmouth,Great Yarmouth
+E07000146,King's Lynn and West Norfolk,King's Lynn
+E07000147,North Norfolk,North Norfolk
+E07000148,Norwich,Norwich
+E07000149,South Norfolk,South Norfolk
+E07000170,Ashfield,Ashfield
+E07000171,Bassetlaw,Bassetlaw
+E07000171,Bassetlaw,Worksop
+E07000172,Broxtowe,Broxtowe
+E07000173,Gedling,Gedling
+E07000174,Mansfield,Mansfield
+E07000175,Newark and Sherwood,Newark
+E07000176,Rushcliffe,Rushcliffe
+E07000177,Cherwell,Cherwell
+E07000178,Oxford,Oxford
+E07000179,South Oxfordshire,South Oxfordshire
+E07000180,Vale of White Horse,Vale of White Horse
+E07000181,West Oxfordshire,West Oxfordshire
+E07000192,Cannock Chase,Cannock Chase
+E07000193,East Staffordshire,East Staffordshire
+E07000194,Lichfield,Lichfield
+E07000195,Newcastle-under-Lyme,Newcastle-under-Lyme
+E07000196,South Staffordshire,South Staffordshire
+E07000197,Stafford,Stafford
+E07000198,Staffordshire Moorlands,Staffordshire Moorlands
+E07000199,Tamworth,Tamworth
+E07000200,Babergh,Babergh
+E07000202,Ipswich,Ipswich
+E07000203,Mid Suffolk,Mid Suffolk
+E07000207,Elmbridge,Elmbridge
+E07000208,Epsom and Ewell,Epsom
+E07000209,Guildford,Guildford
+E07000210,Mole Valley,Mole Valley
+E07000211,Reigate and Banstead,Reigate
+E07000212,Runnymede,Runnymede
+E07000213,Spelthorne,Spelthorne
+E07000214,Surrey Heath,Surrey Heath
+E07000215,Tandridge,Tandridge
+E07000216,Waverley,Waverley
+E07000217,Woking,Woking
+E07000218,North Warwickshire,North Warwickshire
+E07000219,Nuneaton and Bedworth,Bedworth
+E07000219,Nuneaton and Bedworth,Nuneaton
+E07000221,Stratford-on-Avon,Stratford-on-Avon
+E07000222,Warwick,Warwick
+E07000223,Adur,Adur
+E07000224,Arun,Arun
+E07000225,Chichester,Chichester
+E07000226,Crawley,Crawley
+E07000227,Horsham,Horsham
+E07000228,Mid Sussex,Mid Sussex
+E07000229,Worthing,Worthing
+E07000234,Bromsgrove,Bromsgrove
+E07000235,Malvern Hills,Malvern Hills
+E07000236,Redditch,Redditch
+E07000237,Worcester,Worcester
+E07000238,Wychavon,Wychavon
+E07000239,Wyre Forest,Wyre Forest
+E07000240,St Albans,St Albans
+E07000241,Welwyn Hatfield,Welwyn Hatfield
+E07000242,East Hertfordshire,East Hertfordshire
+E07000243,Stevenage,Stevenage
+E07000244,East Suffolk,East Suffolk
+E07000244,East Suffolk,Lowestoft
+E07000245,West Suffolk,West Suffolk
+E08000001,Bolton,Bolton
+E08000002,Bury,Bury
+E08000003,Manchester,Manchester
+E08000004,Oldham,Oldham
+E08000005,Rochdale,Rochdale
+E08000006,Salford,Salford
+E08000007,Stockport,Stockport
+E08000008,Tameside,Tameside
+E08000009,Trafford,Trafford
+E08000010,Wigan,Wigan
+E08000011,Knowsley,Knowsley
+E08000012,Liverpool,Liverpool
+E08000013,St. Helens,St. Helens
+E08000014,Sefton,Sefton
+E08000015,Wirral,Wirral
+E08000017,Doncaster,Doncaster
+E08000018,Rotherham,Rotherham
+E08000021,Newcastle upon Tyne,Newcastle
+E08000021,Newcastle upon Tyne,Newcastle upon Tyne
+E08000022,North Tyneside,North Tyneside
+E08000023,South Tyneside,South Tyneside
+E08000024,Sunderland,Sunderland
+E08000025,Birmingham,Birmingham
+E08000026,Coventry,Coventry
+E08000027,Dudley,Dudley
+E08000028,Sandwell,Sandwell
+E08000029,Solihull,Solihull
+E08000030,Walsall,Walsall
+E08000031,Wolverhampton,Wolverhampton
+E08000032,Bradford,Bradford
+E08000033,Calderdale,Calderdale
+E08000033,Calderdale,Halifax
+E08000034,Kirklees,Batley
+E08000034,Kirklees,Dewsbury
+E08000034,Kirklees,Huddersfield
+E08000034,Kirklees,Kirklees
+E08000035,Leeds,Leeds
+E08000036,Wakefield,Wakefield
+E08000037,Gateshead,Gateshead
+E08000038,Barnsley,Barnsley
+E08000039,Sheffield,Sheffield
+E09000001,City of London,City of London
+E09000002,Barking and Dagenham,Barking
+E09000002,Barking and Dagenham,Dagenham
+E09000003,Barnet,Barnet
+E09000004,Bexley,Bexley
+E09000005,Brent,Brent
+E09000006,Bromley,Bromley
+E09000007,Camden,Camden
+E09000008,Croydon,Croydon
+E09000009,Ealing,Ealing
+E09000010,Enfield,Enfield
+E09000011,Greenwich,Greenwich
+E09000012,Hackney,Hackney
+E09000013,Hammersmith and Fulham,Fulham
+E09000013,Hammersmith and Fulham,Hammersmith
+E09000014,Haringey,Haringey
+E09000015,Harrow,Harrow
+E09000016,Havering,Havering
+E09000017,Hillingdon,Hillingdon
+E09000018,Hounslow,Hounslow
+E09000019,Islington,Islington
+E09000020,Kensington and Chelsea,Chelsea
+E09000020,Kensington and Chelsea,Kensington
+E09000021,Kingston upon Thames,Kingston upon Thames
+E09000022,Lambeth,Lambeth
+E09000023,Lewisham,Lewisham
+E09000024,Merton,Merton
+E09000025,Newham,Newham
+E09000026,Redbridge,Redbridge
+E09000027,Richmond upon Thames,Richmond upon Thames
+E09000028,Southwark,Southwark
+E09000029,Sutton,Sutton
+E09000030,Tower Hamlets,Tower Hamlets
+E09000031,Waltham Forest,Waltham Forest
+E09000032,Wandsworth,Wandsworth
+N09000001,Antrim and Newtownabbey,Newtownabbey
+N09000002,"Armagh City, Banbridge and Craigavon",Armagh
+N09000002,"Armagh City, Banbridge and Craigavon",Craigavon
+N09000003,Belfast,Belfast
+N09000004,Causeway Coast and Glens,Causeway Coast and Glens
+N09000005,Derry City and Strabane,Derry
+N09000005,Derry City and Strabane,Londonderry
+N09000005,Derry City and Strabane,Strabane
+N09000006,Fermanagh and Omagh,Fermanagh
+N09000006,Fermanagh and Omagh,Omagh
+N09000007,Lisburn and Castlereagh,Lisburn
+N09000008,Mid and East Antrim,Mid and East Antrim
+N09000009,Mid Ulster,Mid Ulster
+N09000010,"Newry, Mourne and Down",Newry
+N09000011,Ards and North Down,Ards and North Down
+S12000005,Clackmannanshire,Clackmannanshire
+S12000006,Dumfries and Galloway,Dumfries and Galloway
+S12000008,East Ayrshire,East Ayrshire
+S12000010,East Lothian,East Lothian
+S12000011,East Renfrewshire,East Renfrewshire
+S12000013,Na h-Eileanan Siar,Na h-Eileanan Siar
+S12000013,Na h-Eileanan Siar,Western Isles
+S12000014,Falkirk,Falkirk
+S12000018,Inverclyde,Inverclyde
+S12000019,Midlothian,Midlothian
+S12000020,Moray,Moray
+S12000021,North Ayrshire,North Ayrshire
+S12000023,Orkney Islands,Orkney
+S12000026,Scottish Borders,Scottish Borders
+S12000027,Shetland Islands,Shetland
+S12000028,South Ayrshire,South Ayrshire
+S12000029,South Lanarkshire,South Lanarkshire
+S12000030,Stirling,Stirling
+S12000033,Aberdeen City,Aberdeen
+S12000034,Aberdeenshire,Aberdeenshire
+S12000035,Argyll and Bute,Argyll
+S12000036,City of Edinburgh,Edinburgh
+S12000038,Renfrewshire,Renfrewshire
+S12000039,West Dunbartonshire,West Dunbartonshire
+S12000040,West Lothian,West Lothian
+S12000042,Dundee City,Dundee
+S12000045,East Dunbartonshire,East Dunbartonshire
+S12000047,Fife,Fife
+S12000048,Perth and Kinross,Perth and Kinross
+S12000049,Glasgow City,Glasgow
+S12000050,North Lanarkshire,North Lanarkshire
+W06000001,Isle of Anglesey,Anglesey
+W06000002,Gwynedd,Gwynedd
+W06000003,Conwy,Conwy
+W06000004,Denbighshire,Denbighshire
+W06000005,Flintshire,Flintshire
+W06000006,Wrexham,Wrexham
+W06000008,Ceredigion,Ceredigion
+W06000009,Pembrokeshire,Pembrokeshire
+W06000010,Carmarthenshire,Carmarthenshire
+W06000010,Carmarthenshire,Llanelli
+W06000011,Swansea,Swansea
+W06000012,Neath Port Talbot,Neath Port Talbot
+W06000012,Neath Port Talbot,Port Talbot
+W06000013,Bridgend,Bridgend
+W06000014,Vale of Glamorgan,Vale of Glamorgan
+W06000015,Cardiff,Cardiff
+W06000016,Rhondda Cynon Taf,Rhondda
+W06000016,Rhondda Cynon Taf,Rhondda Cynon Taf
+W06000018,Caerphilly,Caerphilly
+W06000019,Blaenau Gwent,Blaenau Gwent
+W06000019,Blaenau Gwent,Ebbw Vale
+W06000020,Torfaen,Torfaen
+W06000021,Monmouthshire,Monmouthshire
+W06000022,Newport,Newport
+W06000023,Powys,Powys
+W06000024,Merthyr Tydfil,Merthyr
+W06000024,Merthyr Tydfil,Merthyr Tydfil
