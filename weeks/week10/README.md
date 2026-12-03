@@ -1,6 +1,6 @@
 # Week 10: Machine learning
 
-Machine learning on real policy data. One notebook per method, numbered in the order of the lecture and getting harder as they go. Each asks a question a government, central bank or researcher would ask.
+Machine learning on real policy data. One notebook per method, numbered in the order of the lecture and getting harder as they go. Each asks a question a government, central bank or researcher would ask. `DS10_13` and `DS10_14` are **stretch** notebooks: each takes a method you have already met further, after a pared-back version of the main idea. Do them after the core notebooks.
 
 **Start with the three marked ★**: they are the lecture practical, and each shows one kind of machine learning in its simplest form. Every method uses the same `scikit-learn` recipe: choose a model, `fit` it, then `predict`.
 
@@ -9,8 +9,11 @@ Machine learning on real policy data. One notebook per method, numbered in the o
 | Notebook | Colab | What it covers |
 |---|---|---|
 | [`DS10_1_Supervised_LinReg1`](notebooks/DS10_1_Supervised_LinReg1.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_1_Supervised_LinReg1.ipynb) | ★ **Linear regression: the Glasgow effect.** How much does deprivation explain life expectancy across 61 Glasgow neighbourhoods? One input, one line: fit, predict, and test on neighbourhoods the model hasn't seen |
-| [`DS10_2_Supervised_LinReg2`](notebooks/DS10_2_Supervised_LinReg2.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_2_Supervised_LinReg2.ipynb) | **Multiple regression.** Four measures of deprivation at once. Cross-validation; why the weights can make no sense when inputs move together (multicollinearity); `Ridge` regression to fix them; residuals: who lives longer than predicted? |
+| [`DS10_1b_Supervised_LinReg1b`](notebooks/DS10_1b_Supervised_LinReg1b.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_1b_Supervised_LinReg1b.ipynb) | **Several inputs.** Four measures of deprivation at once: correlations, one weight per input, why correlated inputs give weights that make no sense (multicollinearity) and the simplest fix; do more inputs predict better?; actual-vs-predicted and residual charts |
+| [`DS10_2_Supervised_LinReg2`](notebooks/DS10_2_Supervised_LinReg2.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_2_Supervised_LinReg2.ipynb) | **Testing and tuning.** Cross-validation (a steadier test than one split); `Ridge` regression, trying several penalty strengths (`alpha`) in a loop to keep the weights sensible; residuals: who lives longer than predicted? |
 | [`DS10_3_Supervised_LinReg3`](notebooks/DS10_3_Supervised_LinReg3.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_3_Supervised_LinReg3.ipynb) | **Regression over time: the Taylor rule.** Learning how the US Federal Reserve sets interest rates from 20 years of decisions. The data rediscovers Taylor's famous weights, then the rule breaks out of sample (zero lower bound, 2021–22) |
+| [`DS10_13_Supervised_RegTrees`](notebooks/DS10_13_Supervised_RegTrees.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_13_Supervised_RegTrees.ipynb) | **Stretch: trees and forests for numbers.** The Glasgow data again: a one-input regression tree draws a staircase instead of a line; too many questions overfit; does a tree or random forest beat the line? (On 61 neighbourhoods, no; on 294 councils, narrowly) |
+| [`DS10_14_Supervised_Pipelines`](notebooks/DS10_14_Supervised_Pipelines.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_14_Supervised_Pipelines.ipynb) | **Stretch: scaling, pipelines and `RidgeCV`.** Inputs in different units (pounds, years, percentages) on 294 councils: `StandardScaler`, `make_pipeline`, why the Ridge penalty depends on units, choosing `alpha` automatically, and a map of who lives longer than predicted |
 
 ## Supervised learning: classification (predicting a category)
 
@@ -46,10 +49,11 @@ In [`data/`](data/):
 |---|---|---|---|
 | `fred_recession_monthly.csv` | 884 | Monthly, April 1953 to November 2026: 10-year Treasury yield (`GS10`), 3-month bill rate (`TB3MS`), NBER recession months (`USREC`), unemployment rate (`UNRATE`). From [FRED](https://fred.stlouisfed.org) | DS10_4, DS10_5 |
 | `fred_taylor_quarterly.csv` | 271 | Quarterly averages, 1959 Q1 to 2026 Q3: federal funds rate, core PCE prices, CPI, real GDP, CBO potential GDP. From FRED | DS10_3 |
-| `eu_referendum_councils.csv` | 296 | 2016 EU referendum votes for each English council (2026 boundaries; merged councils' votes added up), with graduate share, age, pay, employment and life expectancy from Week 7. Built by [`make_eu_referendum.py`](make_eu_referendum.py) from the [Electoral Commission](https://www.electoralcommission.org.uk/) results | DS10_6 |
+| `eu_referendum_councils.csv` | 296 | 2016 EU referendum votes for each English council (2026 boundaries; merged councils' votes added up), with graduate share, age, pay, employment and life expectancy from Week 7. Built by [`make_eu_referendum.py`](make_eu_referendum.py) from the [Electoral Commission](https://www.electoralcommission.org.uk/) results | DS10_6, DS10_13, DS10_14 |
+| `london_crime_msoa.csv.gz` | 395,267 | Street-level crime recorded by the police in London, counted by neighbourhood (MSOA), month and crime type, September 2022 to August 2025. From [police.uk](https://data.police.uk/) | DS10_8 |
 | `hansard/` | | Commons speeches: see below | DS10_10 to DS10_12 |
 
-The FRED files are snapshots, so everyone gets the same numbers; each notebook has a commented line that reads the latest data from FRED instead. Other notebooks read data from earlier weeks (Week 7's mayoral areas and councils), the Glasgow data from Richard's site, and London crime from [police.uk](https://data.police.uk/).
+The FRED files are snapshots, so everyone gets the same numbers; each notebook has a commented line that reads the latest data from FRED instead. Other notebooks read data from earlier weeks (Week 7's mayoral areas and councils) and the Glasgow data from Richard's site.
 
 Hansard data, in [`data/hansard/`](data/hansard/):
 
@@ -57,6 +61,7 @@ Hansard data, in [`data/hansard/`](data/hansard/):
 |---|---|---|
 | `speeches_sample.parquet` | 72,000 | Conservative and Labour speeches of 40+ words, 3,000 per party per year, February 2015 to 1 December 2026 |
 | `left_behind.parquet` | 8,293 | Every Commons speech since 2015 that says 'left behind' or 'levelling up', any party |
+| `left_behind_embeddings.npy` | 8,293 | The 384-number embedding of each `left_behind.parquet` speech (same order), made with `all-MiniLM-L6-v2`. Optional: saves students on a slow CPU from computing them in DS10_12 |
 | `place_names.csv` | 411 | The gazetteer: each UK council (LAD, 2025) and the names it is matched by ('Hull', 'Grimsby', ...) |
 | `place_mentions.csv` | 11,551 | Council x year x who was speaking: speeches mentioning it, and how many also say 'left behind' or 'levelling up'. From all 715,000 speeches |
 | `speeches_per_year.csv` | 48 | Total speeches by year and who was speaking (to turn counts into shares) |
