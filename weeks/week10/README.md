@@ -58,7 +58,7 @@ Hansard data, in [`data/hansard/`](data/hansard/):
 | `speeches_sample.parquet` | 72,000 | Conservative and Labour speeches of 40+ words, 3,000 per party per year, February 2015 to 1 December 2026 |
 | `left_behind.parquet` | 8,293 | Every Commons speech since 2015 that says 'left behind' or 'levelling up', any party |
 | `place_names.csv` | 411 | The gazetteer: each UK council (LAD, 2025) and the names it is matched by ('Hull', 'Grimsby', ...) |
-| `place_mentions.csv` | 12,206 | Council x year x who was speaking: speeches mentioning it, and how many also say 'left behind' or 'levelling up'. From all 715,000 speeches |
+| `place_mentions.csv` | 11,551 | Council x year x who was speaking: speeches mentioning it, and how many also say 'left behind' or 'levelling up'. From all 715,000 speeches |
 | `speeches_per_year.csv` | 48 | Total speeches by year and who was speaking (to turn counts into shares) |
 
 Each speech has the MP's party, constituency, and any government or opposition post on the day (`speaker_group`: Minister, Government backbencher, Opposition frontbencher, Opposition backbencher).

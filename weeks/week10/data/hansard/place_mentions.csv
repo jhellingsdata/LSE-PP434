@@ -713,10 +713,10 @@ E09000027,2015,Opposition backbencher,1,0,Richmond upon Thames
 E09000028,2015,Government backbencher,1,0,Southwark
 E09000028,2015,Opposition backbencher,9,0,Southwark
 E09000028,2015,Opposition frontbencher,2,0,Southwark
-E09000029,2015,Government backbencher,27,0,Sutton
-E09000029,2015,Minister,4,0,Sutton
-E09000029,2015,Opposition backbencher,11,0,Sutton
-E09000029,2015,Opposition frontbencher,9,0,Sutton
+E09000029,2015,Government backbencher,20,0,Sutton
+E09000029,2015,Minister,2,0,Sutton
+E09000029,2015,Opposition backbencher,3,0,Sutton
+E09000029,2015,Opposition frontbencher,6,0,Sutton
 E09000030,2015,Government backbencher,2,0,Tower Hamlets
 E09000030,2015,Minister,2,0,Tower Hamlets
 E09000030,2015,Opposition backbencher,4,1,Tower Hamlets
@@ -1152,7 +1152,6 @@ E07000062,2016,Opposition frontbencher,3,0,Hastings
 E07000063,2016,Government backbencher,15,0,Lewes
 E07000063,2016,Minister,10,0,Lewes
 E07000063,2016,Opposition frontbencher,5,0,Lewes
-E07000064,2016,Opposition backbencher,1,0,Rother
 E07000065,2016,Government backbencher,10,0,Wealden
 E07000065,2016,Minister,1,0,Wealden
 E07000066,2016,Government backbencher,7,0,Basildon
@@ -1684,10 +1683,10 @@ E09000027,2016,Opposition frontbencher,1,0,Richmond upon Thames
 E09000028,2016,Government backbencher,3,0,Southwark
 E09000028,2016,Minister,7,0,Southwark
 E09000028,2016,Opposition backbencher,18,0,Southwark
-E09000029,2016,Government backbencher,50,2,Sutton
-E09000029,2016,Minister,19,0,Sutton
-E09000029,2016,Opposition backbencher,25,0,Sutton
-E09000029,2016,Opposition frontbencher,25,1,Sutton
+E09000029,2016,Government backbencher,26,0,Sutton
+E09000029,2016,Minister,6,0,Sutton
+E09000029,2016,Opposition backbencher,6,0,Sutton
+E09000029,2016,Opposition frontbencher,9,0,Sutton
 E09000030,2016,Government backbencher,4,0,Tower Hamlets
 E09000030,2016,Minister,7,0,Tower Hamlets
 E09000030,2016,Opposition backbencher,15,1,Tower Hamlets
@@ -2127,7 +2126,7 @@ E07000063,2017,Opposition backbencher,1,0,Lewes
 E07000063,2017,Opposition frontbencher,2,0,Lewes
 E07000064,2017,Government backbencher,2,0,Rother
 E07000064,2017,Minister,2,0,Rother
-E07000064,2017,Opposition backbencher,2,0,Rother
+E07000064,2017,Opposition backbencher,1,0,Rother
 E07000065,2017,Government backbencher,27,1,Wealden
 E07000065,2017,Minister,4,0,Wealden
 E07000066,2017,Government backbencher,16,0,Basildon
@@ -2608,10 +2607,10 @@ E09000028,2017,Government backbencher,4,0,Southwark
 E09000028,2017,Minister,9,0,Southwark
 E09000028,2017,Opposition backbencher,24,1,Southwark
 E09000028,2017,Opposition frontbencher,3,0,Southwark
-E09000029,2017,Government backbencher,21,0,Sutton
-E09000029,2017,Minister,16,0,Sutton
-E09000029,2017,Opposition backbencher,11,0,Sutton
-E09000029,2017,Opposition frontbencher,13,0,Sutton
+E09000029,2017,Government backbencher,14,0,Sutton
+E09000029,2017,Minister,12,0,Sutton
+E09000029,2017,Opposition backbencher,9,0,Sutton
+E09000029,2017,Opposition frontbencher,9,0,Sutton
 E09000030,2017,Government backbencher,5,0,Tower Hamlets
 E09000030,2017,Minister,8,0,Tower Hamlets
 E09000030,2017,Opposition backbencher,6,0,Tower Hamlets
@@ -3056,7 +3055,6 @@ E07000063,2018,Minister,2,0,Lewes
 E07000063,2018,Opposition backbencher,1,0,Lewes
 E07000063,2018,Opposition frontbencher,1,0,Lewes
 E07000064,2018,Government backbencher,1,0,Rother
-E07000064,2018,Opposition backbencher,1,0,Rother
 E07000065,2018,Government backbencher,1,0,Wealden
 E07000065,2018,Minister,1,0,Wealden
 E07000066,2018,Government backbencher,7,0,Basildon
@@ -3575,10 +3573,10 @@ E09000028,2018,Government backbencher,3,1,Southwark
 E09000028,2018,Minister,7,0,Southwark
 E09000028,2018,Opposition backbencher,22,0,Southwark
 E09000028,2018,Opposition frontbencher,4,0,Southwark
-E09000029,2018,Government backbencher,13,0,Sutton
-E09000029,2018,Minister,9,0,Sutton
-E09000029,2018,Opposition backbencher,3,0,Sutton
-E09000029,2018,Opposition frontbencher,8,0,Sutton
+E09000029,2018,Government backbencher,10,0,Sutton
+E09000029,2018,Minister,7,0,Sutton
+E09000029,2018,Opposition backbencher,2,0,Sutton
+E09000029,2018,Opposition frontbencher,5,0,Sutton
 E09000030,2018,Government backbencher,6,1,Tower Hamlets
 E09000030,2018,Minister,10,0,Tower Hamlets
 E09000030,2018,Opposition backbencher,8,0,Tower Hamlets
@@ -4028,7 +4026,6 @@ E07000063,2019,Minister,2,0,Lewes
 E07000063,2019,Opposition backbencher,1,0,Lewes
 E07000063,2019,Opposition frontbencher,1,0,Lewes
 E07000064,2019,Government backbencher,1,0,Rother
-E07000064,2019,Opposition backbencher,1,0,Rother
 E07000065,2019,Government backbencher,1,0,Wealden
 E07000065,2019,Minister,2,0,Wealden
 E07000066,2019,Government backbencher,13,0,Basildon
@@ -4541,10 +4538,10 @@ E09000028,2019,Government backbencher,4,0,Southwark
 E09000028,2019,Minister,1,0,Southwark
 E09000028,2019,Opposition backbencher,10,0,Southwark
 E09000028,2019,Opposition frontbencher,2,0,Southwark
-E09000029,2019,Government backbencher,16,0,Sutton
-E09000029,2019,Minister,6,0,Sutton
-E09000029,2019,Opposition backbencher,7,0,Sutton
-E09000029,2019,Opposition frontbencher,9,0,Sutton
+E09000029,2019,Government backbencher,6,0,Sutton
+E09000029,2019,Minister,5,0,Sutton
+E09000029,2019,Opposition backbencher,4,0,Sutton
+E09000029,2019,Opposition frontbencher,6,0,Sutton
 E09000030,2019,Government backbencher,3,0,Tower Hamlets
 E09000030,2019,Minister,2,0,Tower Hamlets
 E09000030,2019,Opposition backbencher,16,0,Tower Hamlets
@@ -4972,10 +4969,8 @@ E07000062,2020,Minister,9,0,Hastings
 E07000062,2020,Opposition frontbencher,2,0,Hastings
 E07000063,2020,Minister,2,0,Lewes
 E07000063,2020,Opposition frontbencher,1,0,Lewes
-E07000064,2020,Government backbencher,53,8,Rother
-E07000064,2020,Minister,10,1,Rother
-E07000064,2020,Opposition backbencher,1,0,Rother
-E07000064,2020,Opposition frontbencher,2,1,Rother
+E07000064,2020,Government backbencher,3,0,Rother
+E07000064,2020,Minister,2,0,Rother
 E07000065,2020,Government backbencher,14,0,Wealden
 E07000065,2020,Minister,1,0,Wealden
 E07000066,2020,Government backbencher,14,1,Basildon
@@ -5197,7 +5192,7 @@ E07000195,2020,Opposition frontbencher,2,1,Newcastle-under-Lyme
 E07000196,2020,Government backbencher,5,0,South Staffordshire
 E07000196,2020,Minister,2,0,South Staffordshire
 E07000196,2020,Opposition frontbencher,1,0,South Staffordshire
-E07000197,2020,Government backbencher,29,3,Stafford
+E07000197,2020,Government backbencher,28,3,Stafford
 E07000197,2020,Minister,4,0,Stafford
 E07000198,2020,Government backbencher,7,1,Staffordshire Moorlands
 E07000198,2020,Minister,1,1,Staffordshire Moorlands
@@ -5346,9 +5341,9 @@ E08000022,2020,Opposition frontbencher,3,0,North Tyneside
 E08000023,2020,Minister,3,0,South Tyneside
 E08000023,2020,Opposition backbencher,4,1,South Tyneside
 E08000023,2020,Opposition frontbencher,1,0,South Tyneside
-E08000024,2020,Government backbencher,9,3,Sunderland
+E08000024,2020,Government backbencher,5,3,Sunderland
 E08000024,2020,Minister,13,0,Sunderland
-E08000024,2020,Opposition backbencher,13,1,Sunderland
+E08000024,2020,Opposition backbencher,12,1,Sunderland
 E08000024,2020,Opposition frontbencher,8,1,Sunderland
 E08000025,2020,Government backbencher,114,15,Birmingham
 E08000025,2020,Minister,82,3,Birmingham
@@ -5507,10 +5502,10 @@ E09000028,2020,Government backbencher,3,1,Southwark
 E09000028,2020,Minister,4,0,Southwark
 E09000028,2020,Opposition backbencher,12,0,Southwark
 E09000028,2020,Opposition frontbencher,8,0,Southwark
-E09000029,2020,Government backbencher,37,3,Sutton
-E09000029,2020,Minister,15,0,Sutton
-E09000029,2020,Opposition backbencher,5,0,Sutton
-E09000029,2020,Opposition frontbencher,13,0,Sutton
+E09000029,2020,Government backbencher,24,2,Sutton
+E09000029,2020,Minister,13,0,Sutton
+E09000029,2020,Opposition backbencher,2,0,Sutton
+E09000029,2020,Opposition frontbencher,3,0,Sutton
 E09000030,2020,Government backbencher,18,0,Tower Hamlets
 E09000030,2020,Minister,14,0,Tower Hamlets
 E09000030,2020,Opposition backbencher,17,0,Tower Hamlets
@@ -5935,8 +5930,7 @@ E07000062,2021,Opposition backbencher,1,0,Hastings
 E07000062,2021,Opposition frontbencher,3,0,Hastings
 E07000063,2021,Government backbencher,1,0,Lewes
 E07000063,2021,Minister,1,1,Lewes
-E07000064,2021,Government backbencher,61,17,Rother
-E07000064,2021,Minister,9,3,Rother
+E07000064,2021,Government backbencher,9,2,Rother
 E07000065,2021,Government backbencher,8,1,Wealden
 E07000065,2021,Minister,2,0,Wealden
 E07000065,2021,Opposition frontbencher,1,0,Wealden
@@ -6136,7 +6130,7 @@ E07000195,2021,Minister,5,0,Newcastle-under-Lyme
 E07000195,2021,Opposition backbencher,1,0,Newcastle-under-Lyme
 E07000195,2021,Opposition frontbencher,1,0,Newcastle-under-Lyme
 E07000196,2021,Government backbencher,2,1,South Staffordshire
-E07000197,2021,Government backbencher,17,1,Stafford
+E07000197,2021,Government backbencher,11,0,Stafford
 E07000197,2021,Minister,3,0,Stafford
 E07000197,2021,Opposition frontbencher,1,0,Stafford
 E07000198,2021,Government backbencher,2,0,Staffordshire Moorlands
@@ -6277,9 +6271,9 @@ E08000022,2021,Minister,2,0,North Tyneside
 E08000022,2021,Opposition backbencher,2,0,North Tyneside
 E08000022,2021,Opposition frontbencher,6,1,North Tyneside
 E08000023,2021,Opposition backbencher,5,0,South Tyneside
-E08000024,2021,Government backbencher,10,4,Sunderland
-E08000024,2021,Minister,11,2,Sunderland
-E08000024,2021,Opposition backbencher,8,0,Sunderland
+E08000024,2021,Government backbencher,7,4,Sunderland
+E08000024,2021,Minister,10,2,Sunderland
+E08000024,2021,Opposition backbencher,6,0,Sunderland
 E08000024,2021,Opposition frontbencher,7,2,Sunderland
 E08000025,2021,Government backbencher,70,11,Birmingham
 E08000025,2021,Minister,54,7,Birmingham
@@ -6436,10 +6430,10 @@ E09000028,2021,Government backbencher,5,0,Southwark
 E09000028,2021,Minister,2,0,Southwark
 E09000028,2021,Opposition backbencher,10,2,Southwark
 E09000028,2021,Opposition frontbencher,5,0,Southwark
-E09000029,2021,Government backbencher,28,2,Sutton
-E09000029,2021,Minister,12,2,Sutton
-E09000029,2021,Opposition backbencher,3,0,Sutton
-E09000029,2021,Opposition frontbencher,7,1,Sutton
+E09000029,2021,Government backbencher,15,1,Sutton
+E09000029,2021,Minister,7,1,Sutton
+E09000029,2021,Opposition backbencher,1,0,Sutton
+E09000029,2021,Opposition frontbencher,3,0,Sutton
 E09000030,2021,Government backbencher,12,1,Tower Hamlets
 E09000030,2021,Minister,11,1,Tower Hamlets
 E09000030,2021,Opposition backbencher,12,0,Tower Hamlets
@@ -6875,8 +6869,7 @@ E07000062,2022,Opposition frontbencher,2,0,Hastings
 E07000063,2022,Government backbencher,1,0,Lewes
 E07000063,2022,Minister,1,0,Lewes
 E07000063,2022,Opposition frontbencher,2,0,Lewes
-E07000064,2022,Government backbencher,42,5,Rother
-E07000064,2022,Minister,7,1,Rother
+E07000064,2022,Government backbencher,3,1,Rother
 E07000065,2022,Government backbencher,4,0,Wealden
 E07000065,2022,Minister,1,0,Wealden
 E07000066,2022,Government backbencher,5,2,Basildon
@@ -7363,10 +7356,10 @@ E09000028,2022,Government backbencher,7,1,Southwark
 E09000028,2022,Minister,2,1,Southwark
 E09000028,2022,Opposition backbencher,9,0,Southwark
 E09000028,2022,Opposition frontbencher,7,0,Southwark
-E09000029,2022,Government backbencher,19,1,Sutton
-E09000029,2022,Minister,6,0,Sutton
+E09000029,2022,Government backbencher,13,1,Sutton
+E09000029,2022,Minister,4,0,Sutton
 E09000029,2022,Opposition backbencher,2,1,Sutton
-E09000029,2022,Opposition frontbencher,5,1,Sutton
+E09000029,2022,Opposition frontbencher,4,0,Sutton
 E09000030,2022,Government backbencher,5,1,Tower Hamlets
 E09000030,2022,Opposition backbencher,7,2,Tower Hamlets
 E09000031,2022,Opposition backbencher,2,0,Waltham Forest
@@ -7802,10 +7795,9 @@ E07000062,2023,Opposition frontbencher,4,0,Hastings
 E07000063,2023,Government backbencher,1,0,Lewes
 E07000063,2023,Opposition backbencher,2,0,Lewes
 E07000063,2023,Opposition frontbencher,1,0,Lewes
-E07000064,2023,Government backbencher,35,3,Rother
-E07000064,2023,Minister,6,1,Rother
+E07000064,2023,Government backbencher,2,1,Rother
 E07000064,2023,Opposition backbencher,1,0,Rother
-E07000064,2023,Opposition frontbencher,2,1,Rother
+E07000064,2023,Opposition frontbencher,1,1,Rother
 E07000065,2023,Government backbencher,1,0,Wealden
 E07000065,2023,Minister,1,0,Wealden
 E07000065,2023,Opposition backbencher,1,0,Wealden
@@ -7990,8 +7982,8 @@ E07000194,2023,Opposition frontbencher,1,0,Lichfield
 E07000195,2023,Government backbencher,33,4,Newcastle-under-Lyme
 E07000195,2023,Minister,6,0,Newcastle-under-Lyme
 E07000195,2023,Opposition frontbencher,2,0,Newcastle-under-Lyme
-E07000197,2023,Government backbencher,22,3,Stafford
-E07000197,2023,Minister,3,0,Stafford
+E07000197,2023,Government backbencher,18,2,Stafford
+E07000197,2023,Minister,2,0,Stafford
 E07000197,2023,Opposition frontbencher,1,1,Stafford
 E07000198,2023,Government backbencher,3,1,Staffordshire Moorlands
 E07000199,2023,Government backbencher,1,0,Tamworth
@@ -8139,7 +8131,7 @@ E08000022,2023,Opposition frontbencher,4,2,North Tyneside
 E08000023,2023,Minister,1,1,South Tyneside
 E08000023,2023,Opposition backbencher,5,2,South Tyneside
 E08000023,2023,Opposition frontbencher,1,1,South Tyneside
-E08000024,2023,Government backbencher,7,1,Sunderland
+E08000024,2023,Government backbencher,5,1,Sunderland
 E08000024,2023,Minister,20,5,Sunderland
 E08000024,2023,Opposition backbencher,14,2,Sunderland
 E08000024,2023,Opposition frontbencher,10,1,Sunderland
@@ -8288,10 +8280,10 @@ E09000027,2023,Opposition frontbencher,2,0,Richmond upon Thames
 E09000028,2023,Government backbencher,3,0,Southwark
 E09000028,2023,Opposition backbencher,7,0,Southwark
 E09000028,2023,Opposition frontbencher,1,0,Southwark
-E09000029,2023,Government backbencher,22,0,Sutton
-E09000029,2023,Minister,8,1,Sutton
-E09000029,2023,Opposition backbencher,3,0,Sutton
-E09000029,2023,Opposition frontbencher,6,0,Sutton
+E09000029,2023,Government backbencher,18,0,Sutton
+E09000029,2023,Minister,7,1,Sutton
+E09000029,2023,Opposition backbencher,2,0,Sutton
+E09000029,2023,Opposition frontbencher,3,0,Sutton
 E09000030,2023,Government backbencher,4,0,Tower Hamlets
 E09000030,2023,Minister,8,2,Tower Hamlets
 E09000031,2023,Opposition backbencher,1,0,Waltham Forest
@@ -8757,10 +8749,7 @@ E07000062,2024,Opposition frontbencher,1,0,Hastings
 E07000063,2024,Minister,1,0,Lewes
 E07000063,2024,Opposition backbencher,4,0,Lewes
 E07000063,2024,Opposition frontbencher,9,0,Lewes
-E07000064,2024,Government backbencher,15,0,Rother
-E07000064,2024,Minister,4,0,Rother
-E07000064,2024,Opposition backbencher,1,0,Rother
-E07000064,2024,Opposition frontbencher,1,0,Rother
+E07000064,2024,Government backbencher,2,0,Rother
 E07000065,2024,Opposition backbencher,1,0,Wealden
 E07000065,2024,Opposition frontbencher,1,0,Wealden
 E07000066,2024,Government backbencher,5,0,Basildon
@@ -9026,7 +9015,7 @@ E07000195,2024,Opposition frontbencher,5,1,Newcastle-under-Lyme
 E07000196,2024,Government backbencher,2,0,South Staffordshire
 E07000196,2024,Opposition backbencher,1,0,South Staffordshire
 E07000196,2024,Opposition frontbencher,4,0,South Staffordshire
-E07000197,2024,Government backbencher,15,1,Stafford
+E07000197,2024,Government backbencher,12,0,Stafford
 E07000197,2024,Minister,2,0,Stafford
 E07000197,2024,Opposition backbencher,5,0,Stafford
 E07000198,2024,Government backbencher,3,0,Staffordshire Moorlands
@@ -9205,9 +9194,9 @@ E08000022,2024,Opposition frontbencher,8,0,North Tyneside
 E08000023,2024,Government backbencher,1,0,South Tyneside
 E08000023,2024,Opposition backbencher,1,1,South Tyneside
 E08000023,2024,Opposition frontbencher,1,0,South Tyneside
-E08000024,2024,Government backbencher,15,2,Sunderland
+E08000024,2024,Government backbencher,13,2,Sunderland
 E08000024,2024,Minister,12,0,Sunderland
-E08000024,2024,Opposition backbencher,9,2,Sunderland
+E08000024,2024,Opposition backbencher,8,2,Sunderland
 E08000024,2024,Opposition frontbencher,3,1,Sunderland
 E08000025,2024,Government backbencher,70,6,Birmingham
 E08000025,2024,Minister,56,2,Birmingham
@@ -9363,10 +9352,10 @@ E09000028,2024,Government backbencher,13,0,Southwark
 E09000028,2024,Minister,1,0,Southwark
 E09000028,2024,Opposition backbencher,2,0,Southwark
 E09000028,2024,Opposition frontbencher,2,0,Southwark
-E09000029,2024,Government backbencher,12,1,Sutton
-E09000029,2024,Minister,5,0,Sutton
-E09000029,2024,Opposition backbencher,11,2,Sutton
-E09000029,2024,Opposition frontbencher,17,2,Sutton
+E09000029,2024,Government backbencher,10,0,Sutton
+E09000029,2024,Minister,4,0,Sutton
+E09000029,2024,Opposition backbencher,7,1,Sutton
+E09000029,2024,Opposition frontbencher,11,2,Sutton
 E09000030,2024,Government backbencher,4,0,Tower Hamlets
 E09000030,2024,Minister,3,0,Tower Hamlets
 E09000030,2024,Opposition frontbencher,1,0,Tower Hamlets
@@ -9849,7 +9838,6 @@ E07000062,2025,Opposition backbencher,1,0,Hastings
 E07000062,2025,Opposition frontbencher,4,0,Hastings
 E07000063,2025,Minister,3,0,Lewes
 E07000063,2025,Opposition frontbencher,11,1,Lewes
-E07000064,2025,Government backbencher,1,0,Rother
 E07000064,2025,Minister,1,0,Rother
 E07000065,2025,Opposition frontbencher,2,0,Wealden
 E07000066,2025,Government backbencher,6,0,Basildon
@@ -10272,7 +10260,7 @@ E08000022,2025,Government backbencher,10,0,North Tyneside
 E08000022,2025,Minister,1,0,North Tyneside
 E08000023,2025,Government backbencher,1,0,South Tyneside
 E08000024,2025,Government backbencher,26,0,Sunderland
-E08000024,2025,Minister,17,2,Sunderland
+E08000024,2025,Minister,16,2,Sunderland
 E08000024,2025,Opposition backbencher,2,0,Sunderland
 E08000025,2025,Government backbencher,143,7,Birmingham
 E08000025,2025,Minister,126,3,Birmingham
@@ -10426,10 +10414,10 @@ E09000028,2025,Government backbencher,21,0,Southwark
 E09000028,2025,Minister,3,0,Southwark
 E09000028,2025,Opposition backbencher,1,0,Southwark
 E09000028,2025,Opposition frontbencher,1,0,Southwark
-E09000029,2025,Government backbencher,11,0,Sutton
-E09000029,2025,Minister,7,0,Sutton
-E09000029,2025,Opposition backbencher,19,0,Sutton
-E09000029,2025,Opposition frontbencher,32,0,Sutton
+E09000029,2025,Government backbencher,6,0,Sutton
+E09000029,2025,Minister,5,0,Sutton
+E09000029,2025,Opposition backbencher,8,0,Sutton
+E09000029,2025,Opposition frontbencher,30,0,Sutton
 E09000030,2025,Government backbencher,3,0,Tower Hamlets
 E09000030,2025,Minister,1,1,Tower Hamlets
 E09000030,2025,Opposition backbencher,4,0,Tower Hamlets
@@ -11412,9 +11400,8 @@ E09000027,2026,Opposition frontbencher,6,0,Richmond upon Thames
 E09000028,2026,Government backbencher,11,0,Southwark
 E09000028,2026,Minister,3,0,Southwark
 E09000028,2026,Opposition backbencher,1,0,Southwark
-E09000029,2026,Government backbencher,11,0,Sutton
-E09000029,2026,Minister,3,0,Sutton
-E09000029,2026,Opposition backbencher,6,0,Sutton
+E09000029,2026,Government backbencher,5,0,Sutton
+E09000029,2026,Opposition backbencher,1,0,Sutton
 E09000029,2026,Opposition frontbencher,10,0,Sutton
 E09000030,2026,Government backbencher,6,0,Tower Hamlets
 E09000030,2026,Minister,6,0,Tower Hamlets
