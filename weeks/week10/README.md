@@ -41,15 +41,23 @@ Three notebooks on 715,000 speeches in the House of Commons since 2015, using pr
 | [`DS10_11_Hansard2_Classifier`](notebooks/DS10_11_Hansard2_Classifier.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_11_Hansard2_Classifier.ipynb) | **Can a model tell who is speaking?** Bag of words, TF-IDF and logistic regression: 83% accurate at telling Conservative from Labour, until the July 2024 election, when it falls to 33%. It learnt government versus opposition, not party |
 | [`DS10_12_Hansard3_Embeddings`](notebooks/DS10_12_Hansard3_Embeddings.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_12_Hansard3_Embeddings.ipynb) | **Searching by meaning.** Sentence embeddings with a small open model: semantic search, topics by k-means, and the classifier again. Use a GPU runtime. Leads into Week 11 (LLMs) |
 
+## Visualising model results
+
+Charts of a model show it *against* something: the data, a simple guess, or its own mistakes. Use alongside any of the notebooks above.
+
+| Notebook | Colab | What it covers |
+|---|---|---|
+| [`DS10_15_Visualising_Models`](notebooks/DS10_15_Visualising_Models.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_15_Visualising_Models.ipynb) | **A chart gallery for model results.** Ten charts, one cell each, on this week's data: inputs by group, a fit line with a band, actual vs predicted, cross-validation errors against a baseline, Ridge weight paths, the probability curve, a confusion matrix, the threshold trade-off, decision boundaries with and without scaling, and a cluster profile heatmap. Start here for CC10 charts |
+
 ## Data
 
 In [`data/`](data/):
 
 | File | Rows | What it is | Used in |
 |---|---|---|---|
-| `fred_recession_monthly.csv` | 884 | Monthly, April 1953 to November 2026: 10-year Treasury yield (`GS10`), 3-month bill rate (`TB3MS`), NBER recession months (`USREC`), unemployment rate (`UNRATE`). From [FRED](https://fred.stlouisfed.org) | DS10_4, DS10_5 |
+| `fred_recession_monthly.csv` | 884 | Monthly, April 1953 to November 2026: 10-year Treasury yield (`GS10`), 3-month bill rate (`TB3MS`), NBER recession months (`USREC`), unemployment rate (`UNRATE`). From [FRED](https://fred.stlouisfed.org) | DS10_4, DS10_5, DS10_15 |
 | `fred_taylor_quarterly.csv` | 271 | Quarterly averages, 1959 Q1 to 2026 Q3: federal funds rate, core PCE prices, CPI, real GDP, CBO potential GDP. From FRED | DS10_3 |
-| `eu_referendum_councils.csv` | 296 | 2016 EU referendum votes for each English council (2026 boundaries; merged councils' votes added up), with graduate share, age, pay, employment and life expectancy from Week 7. Built by [`make_eu_referendum.py`](make_eu_referendum.py) from the [Electoral Commission](https://www.electoralcommission.org.uk/) results | DS10_6, DS10_13, DS10_14 |
+| `eu_referendum_councils.csv` | 296 | 2016 EU referendum votes for each English council (2026 boundaries; merged councils' votes added up), with graduate share, age, pay, employment and life expectancy from Week 7. Built by [`make_eu_referendum.py`](make_eu_referendum.py) from the [Electoral Commission](https://www.electoralcommission.org.uk/) results | DS10_6, DS10_13, DS10_14, DS10_15 |
 | `london_crime_msoa.csv.gz` | 395,267 | Street-level crime recorded by the police in London, counted by neighbourhood (MSOA), month and crime type, September 2022 to August 2025. From [police.uk](https://data.police.uk/) | DS10_8 |
 | `hansard/` | | Commons speeches: see below | DS10_10 to DS10_12 |
 
