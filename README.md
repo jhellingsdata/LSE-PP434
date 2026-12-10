@@ -32,7 +32,7 @@ To get a copy of the example files, open a week's folder and download the files 
 | 8 | Big data: storage, reshaping | [week08](weeks/week08/README.md) |
 | 9 | Advanced analysis · Interactivity | [week09](weeks/week09/README.md) · [charts page](https://jhellingsdata.github.io/LSE-PP434/weeks/week09/charts/) |
 | 10 | Machine learning I | [week10](weeks/week10/README.md) |
-| 11 | Machine learning II · Interactivity | *coming soon* |
+| 11 | Large language models | [week11](weeks/week11/README.md) |
 
 ## Useful links
 
