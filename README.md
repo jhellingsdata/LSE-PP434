@@ -14,6 +14,7 @@ Setup guides, weekly code examples and useful links for PP434 (2026/27).
 | [Python on your own computer](setup/03-local-python.md) *(optional)* | Running notebooks in VSCode with `uv`, next to your website files | Any time from Week 3 |
 | Using Git *(coming soon)* | Everyday Git: commit, push and pull; working in a shared repository with a group | From Week 4 |
 | [Map files and mapshaper](setup/05-map-files-mapshaper.md) | Finding boundary files, simplifying and fixing them in mapshaper.org, filtering and merging areas | Week 7 |
+| [Keeping API keys secret](setup/06-api-keys.md) | Colab Secrets and `.env` files, spending limits, and what to do if a key leaks | Before using any paid service (Week 11) |
 
 ## Weekly materials
 
@@ -30,7 +31,7 @@ To get a copy of the example files, open a week's folder and download the files 
 | 7 | Maps | [week07](weeks/week07/README.md) · [maps page](https://jhellingsdata.github.io/LSE-PP434/weeks/week07/maps/) |
 | 8 | Big data: storage, reshaping | [week08](weeks/week08/README.md) |
 | 9 | Advanced analysis · Interactivity | [week09](weeks/week09/README.md) · [charts page](https://jhellingsdata.github.io/LSE-PP434/weeks/week09/charts/) |
-| 10 | Machine learning I | *coming soon* |
+| 10 | Machine learning I | [week10](weeks/week10/README.md) |
 | 11 | Machine learning II · Interactivity | *coming soon* |
 
 ## Useful links
