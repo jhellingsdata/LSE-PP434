@@ -14,3 +14,33 @@ weeks/week08/data_raw/
 
 # Week 8: scripts that download and build the data (kept local)
 weeks/week08/*.py
+
+# Week 10: raw Hansard XML and the full speeches table (large; archived to S3)
+weeks/week10/data_raw/
+
+*HANDOFF.MD
+
+# Local-only env files (keep the student template, .env.example)
+.env.*
+!.env.example
+
+# Add AWS folder to .gitignore 
+weeks/week11/aws/
+
+# Week 11 LLM gateway build output
+weeks/week11/gateway/lambda.zip
+
+# Student lists (names, emails): never commit
+students*.csv
+
+# Week 11 menu-photos example: raw downloads, and the scripts and notes that reach the private bucket (kept local)
+weeks/week11/data_raw/
+weeks/week11/explore_menu_bucket.py
+weeks/week11/make_menu_sample.py
+weeks/week11/check_menu_faces.py
+weeks/week11/replace_menu_faces.py
+weeks/week11/make_menu_class_data.py
+weeks/week11/build_ds11_9.py
+weeks/week11/menu_numbers.py
+weeks/week11/build_menu_review.py
+weeks/week11/MENU_PHOTOS_BRIEF.md
