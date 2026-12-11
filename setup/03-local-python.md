@@ -64,7 +64,7 @@ uv venv --python 3.13 --seed
 uv pip install -r requirements.txt
 ```
 
-The first line creates the environment (and downloads Python 3.13 if you don't have it). `--seed` also adds `pip`, so notebook cells that start with `%pip install` work on your computer too. The second line installs every package we use in the course, so you only do this once.
+The first line creates the environment (and downloads Python 3.13 if you don't have it). `--seed` also adds `pip`, so notebook cells that start with `%pip install` work on your computer too. The second line installs the packages we use in the course, so you only do this once. A few rarely used extras are at the bottom of `requirements.txt`, switched off with a `#`. One of them, `sentence-transformers`, installs about 1 GB, so the notebooks that use it (`DS10_12`, `DS11_5` and `DS11_6`) are easier in Colab.
 
 > **Check your `.gitignore`.** The `.venv` folder is large and should never be uploaded to GitHub. Your `.gitignore` already includes `.venv/` if you followed [Setting up Git](02-git-setup.md#4-add-a-gitignore-to-your-repository) (the Python template). After step 3, the Source Control tab should **not** list hundreds of new files. If it does, add a line `.venv/` to `.gitignore`.
 

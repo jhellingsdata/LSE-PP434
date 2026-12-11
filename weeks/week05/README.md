@@ -53,7 +53,7 @@ The dashboards also use a conditional: a `filter` transform keeps only the data 
 
 ## API keys
 
-FRED needs an API key. FRED keys are free and easy to replace, so our notebooks and live charts use a shared course key, and it's fine for a FRED key to appear in a public chart. For **paid or private** keys, keep them out of public repositories and websites. DS5_2 shows how to keep a key secret: Colab's **Secrets** in Colab, or a **`.env`** file on your own computer (already listed in the course `.gitignore`).
+FRED needs an API key. FRED keys are free and easy to replace, so our notebooks and live charts use a shared course key, and it's fine for a FRED key to appear in a public chart. For **paid or private** keys, keep them out of public repositories and websites. DS5_2 shows how to keep a key secret: **Secrets** in Colab, or a **`.env`** file on your own computer (already listed in the course `.gitignore`). The full steps are in [Keeping API keys secret](../../setup/06-api-keys.md).
 
 ## Tips for writing loops
 

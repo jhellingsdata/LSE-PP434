@@ -7,9 +7,12 @@ ipykernel
 # Getting data
 requests
 beautifulsoup4
+python-dotenv     # read API keys from a .env file (see 06-api-keys.md)
 
 # Working with data
+numpy
 pandas
+pyarrow           # read and write Parquet files (Weeks 8, 10 and 11)
 openpyxl          # read .xlsx Excel files
 xlrd              # read older .xls Excel files
 
@@ -18,5 +21,15 @@ altair
 vl-convert-python # save Altair charts as PNG/SVG
 matplotlib
 
-# Machine learning (Weeks 9-10)
+# Machine learning (Weeks 10 and 11)
 scikit-learn
+
+# Large language models (Week 11)
+openai            # the course gateway, and other model APIs
+
+# Optional extras: remove the # to install. Colab runs these notebooks without any setup.
+# sentence-transformers   # DS10_12, DS11_5 and DS11_6 embeddings. Large (it installs PyTorch, about 1 GB): Colab is easier
+# camelot-py              # Week 4: tables from PDFs
+# wbgapi                  # Week 4: World Bank data
+# wordcloud               # Week 4: word clouds
+# country_converter       # Week 7: country names and codes

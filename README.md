@@ -12,7 +12,7 @@ Setup guides, weekly code examples and useful links for PP434 (2026/27).
 | [Editing your site in VSCode](setup/01-editing-in-vscode.md) | Live Server, renaming pages, embedding charts, publishing changes | Week 1 seminar |
 | [Setting up Git](setup/02-git-setup.md) | Installing Git, your name and email, `.gitignore`, where to keep your code | **Before the Week 2 seminar** |
 | [Python on your own computer](setup/03-local-python.md) *(optional)* | Running notebooks in VSCode with `uv`, next to your website files | Any time from Week 3 |
-| Using Git *(coming soon)* | Everyday Git: commit, push and pull; working in a shared repository with a group | From Week 4 |
+| [Using Git every day](setup/04-using-git.md) | Commit, push and pull; undoing mistakes; what not to commit; working in a shared repository with a group | From Week 4 |
 | [Map files and mapshaper](setup/05-map-files-mapshaper.md) | Finding boundary files, simplifying and fixing them in mapshaper.org, filtering and merging areas | Week 7 |
 | [Keeping API keys secret](setup/06-api-keys.md) | Colab Secrets and `.env` files, spending limits, and what to do if a key leaks | Before using any paid service (Week 11) |
 
