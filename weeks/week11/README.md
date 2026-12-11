@@ -58,7 +58,7 @@ In [`data/`](data/):
 | `petitions.csv` | 17,855 | Every petition on [petition.parliament.uk](https://petition.parliament.uk) since October 2024: title, background, signatures, state, department, the government's response, rejection reason, and the petition a duplicate repeats | DS11_6, DS11_8 |
 | `petitions_te3small.npy` | 17,855 | `text-embedding-3-small` embeddings of the petitions | DS11_6, DS11_8 |
 | `petitions_qwen3.npy` | 17,855 | `qwen3-embedding-8b` embeddings of the petitions | DS11_6 |
-| `home_photos.csv` | 120 | Photos of homes in England from [Wikimedia Commons](https://commons.wikimedia.org), labelled by their Commons category (detached, semi-detached, terraced, bungalow, flats), with links, authors and licences. | DS11_7 |
+| `home_photos.csv` | 120 | Photos of homes in England from [Wikimedia Commons](https://commons.wikimedia.org), labelled by their Commons category (detached, semi-detached, terraced, bungalow, flats), with links, authors and licences | DS11_7 |
 | `image_comparison.csv` | 1,200 | Ten setups' answers for every photo, with cost and tokens | DS11_7 |
 | `menu_photos.csv` | 300 | Photos that people posted on Google Maps of 60 cafes, pubs and restaurants in London, Manchester, Glasgow and Wales (none with faces): venue type, city, the Google tab each is filed under, and our labels (does it show prices?). The photos themselves come from the course gateway, for registered students only | DS11_9 |
 | `menu_reference_items.csv` | 2,881 | The items and prices our research pipeline read from 122 of the photos (venue names replaced by `[venue]`) | DS11_9 |
