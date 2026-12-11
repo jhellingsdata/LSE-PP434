@@ -1,0 +1,301 @@
+photo_id,venue,venue_type,city,google_tab,in_menu_tab,width,height,shows_prices,kind,borderline,note
+m001,v01,Restaurant,Glasgow,Menu,True,800,600,False,board,False,"sign with service times, no prices"
+m002,v02,Cafe & coffee,Manchester,Menu,True,579,800,True,menu,False,
+m003,v03,Bakery & dessert,Manchester,Food & drink,False,800,450,False,food_drink,False,
+m004,v04,Restaurant,London,Menu,True,450,800,False,menu,False,"takeaway flyer front: phone numbers, no prices"
+m005,v05,Bakery & dessert,Wales,Food & drink,False,512,382,False,food_drink,False,pastries in a display
+m006,v06,Takeaway & fast food,Glasgow,unknown,False,600,800,False,interior,True,"menu screens at the back, not legible"
+m007,v07,Pub & bar,Wales,Vibe,False,384,512,False,interior,False,
+m008,v01,Restaurant,Glasgow,Menu,True,800,800,False,board,False,"pub sign, no prices"
+m009,v03,Bakery & dessert,Manchester,Menu,True,600,800,True,menu,False,sideways
+m010,v08,Restaurant,Wales,Menu,True,800,569,True,menu,False,
+m011,v09,Takeaway & fast food,Wales,Menu,True,600,800,True,menu,False,
+m012,v10,Takeaway & fast food,Glasgow,Menu,True,800,600,True,menu,False,
+m013,v11,Pub & bar,Manchester,Food & drink,False,386,512,False,food_drink,False,
+m014,v02,Cafe & coffee,Manchester,Menu,True,600,800,True,board,False,drinks board on a shop wall
+m015,v12,Pub & bar,Glasgow,Vibe,False,600,800,False,interior,False,
+m016,v13,Bakery & dessert,Wales,Menu,True,600,800,True,menu,False,small prices; feet in shot
+m017,v14,Cafe & coffee,Wales,Menu,True,800,800,True,menu,False,flyer with a few prices
+m018,v15,Takeaway & fast food,Manchester,By owner,False,720,720,False,other,False,food hygiene rating sticker
+m019,v03,Bakery & dessert,Manchester,Food & drink,False,800,450,False,food_drink,False,
+m020,v16,Restaurant,Wales,Menu,True,800,600,True,menu,False,
+m021,v17,Pub & bar,Wales,Vibe,False,384,512,False,interior,False,
+m022,v18,Bakery & dessert,London,Menu,True,800,450,False,other,False,"dessert advert, no prices"
+m023,v19,Cafe & coffee,Wales,Vibe,False,512,384,False,interior,False,shop with freezer; detector false alarm
+m024,v20,Cafe & coffee,Wales,Food & drink,False,512,384,False,food_drink,False,
+m025,v21,Bakery & dessert,Glasgow,Menu,True,370,800,True,menu,False,
+m026,v22,Pub & bar,Manchester,Menu,True,450,800,True,food_drink,False,menus with prices behind the glass
+m027,v23,Cafe & coffee,Manchester,Coffee,False,600,800,False,food_drink,False,
+m028,v24,Pub & bar,Wales,Menu,True,600,800,True,menu,False,
+m029,v18,Bakery & dessert,London,Menu,True,481,800,False,menu,True,"dessert menu, too blurry to read prices (m270 is a sharp photo of the same menu)"
+m030,v14,Cafe & coffee,Wales,Food & drink,False,512,512,False,food_drink,False,
+m031,v02,Cafe & coffee,Manchester,Menu,True,600,800,True,menu,False,
+m032,v25,Cafe & coffee,Glasgow,Menu,True,600,800,False,board,False,"A-board: opening days, no prices"
+m033,v23,Cafe & coffee,Manchester,Menu,True,800,600,True,board,False,coffee board above the counter; barista from behind
+m034,v26,Restaurant,Manchester,Tea,False,450,800,False,food_drink,False,afternoon tea; person's arms
+m035,v09,Takeaway & fast food,Wales,Menu,True,600,800,False,exterior,True,"menu poster through a door, not legible; camera watermark"
+m036,v23,Cafe & coffee,Manchester,Coffee,False,600,800,False,food_drink,False,
+m037,v27,Pub & bar,Manchester,Menu,True,800,450,False,other,False,"framed text, no prices"
+m038,v28,Takeaway & fast food,London,Menu,True,800,566,True,board,False,
+m039,v24,Pub & bar,Wales,Menu,True,600,800,True,menu,False,
+m040,v11,Pub & bar,Manchester,Menu,True,800,600,True,board,False,beer board
+m041,v23,Cafe & coffee,Manchester,Menu,True,800,408,True,interior,True,board above the counter; only 'extras 0.5' legible
+m042,v29,Restaurant,Manchester,Menu,True,533,800,True,menu,False,printed stock photo of a child on the menu
+m043,v30,Restaurant,London,By owner,False,512,512,False,exterior,False,
+m044,v31,Pub & bar,London,Menu,True,600,800,True,food_drink,False,priced menu behind the pint
+m045,v32,Bakery & dessert,Manchester,Menu,True,800,450,True,menu,False,digital menu graphic
+m046,v33,Takeaway & fast food,Manchester,Menu,True,800,568,True,menu,False,
+m047,v34,Cafe & coffee,London,Menu,True,450,800,True,menu,False,menus standing behind condiments
+m048,v18,Bakery & dessert,London,Vibe,False,512,384,False,interior,False,
+m049,v01,Restaurant,Glasgow,Food & drink,False,600,800,False,food_drink,False,
+m050,v35,Cafe & coffee,Glasgow,Menu,True,563,800,True,menu,False,
+m051,v10,Takeaway & fast food,Glasgow,Menu,True,800,600,True,menu,False,
+m052,v36,Restaurant,London,Food & drink,False,384,512,False,food_drink,False,
+m053,v08,Restaurant,Wales,Food & drink,False,239,512,False,food_drink,False,
+m054,v37,Pub & bar,London,Menu,True,600,800,True,food_drink,False,steak with a menu card: 'for two £35.99'
+m055,v17,Pub & bar,Wales,Menu,True,600,800,False,exterior,False,"entrance with an A-board, no prices"
+m056,v38,Bakery & dessert,London,Menu,True,600,800,True,interior,False,"gelato menu screens, legible"
+m057,v13,Bakery & dessert,Wales,Menu,True,630,800,False,food_drink,True,"ice creams; menu screens behind, not legible"
+m058,v14,Cafe & coffee,Wales,Food & drink,False,512,512,False,food_drink,False,
+m059,v26,Restaurant,Manchester,Menu,True,534,800,True,board,False,'desserts from £2.95'
+m060,v39,Bakery & dessert,Manchester,Menu,True,601,800,True,menu,False,
+m061,v40,Takeaway & fast food,Glasgow,Vibe,False,800,600,False,interior,False,
+m062,v41,Takeaway & fast food,Wales,Menu,True,600,800,False,board,False,"pizza promotion on a TV: sizes, no prices"
+m063,v19,Cafe & coffee,Wales,Menu,True,506,800,False,menu,False,"menu cover: phone numbers, no prices"
+m064,v37,Pub & bar,London,Menu,True,600,800,False,board,False,"chalkboard with dishes, no prices"
+m065,v35,Cafe & coffee,Glasgow,Vibe,False,660,800,False,interior,False,
+m066,v10,Takeaway & fast food,Glasgow,Menu,True,800,600,True,menu,False,
+m067,v07,Pub & bar,Wales,Menu,True,600,800,True,menu,False,
+m068,v42,Pub & bar,Glasgow,Menu,True,450,800,True,menu,False,'All cocktails £6'
+m069,v36,Restaurant,London,Menu,True,800,450,False,interior,True,"menus on a table, not legible"
+m070,v41,Takeaway & fast food,Wales,Menu,True,600,800,True,board,False,deals poster
+m071,v21,Bakery & dessert,Glasgow,Food & drink,False,800,533,False,food_drink,False,
+m072,v43,Cafe & coffee,Glasgow,Food & drink,False,600,800,False,food_drink,False,
+m073,v44,Restaurant,Glasgow,Food & drink,False,203,100,False,interior,False,shop aisle; small photo
+m074,v34,Cafe & coffee,London,Vibe,False,512,386,False,interior,False,painted mural
+m075,v45,Takeaway & fast food,Manchester,Menu,True,566,800,True,menu,False,
+m076,v01,Restaurant,Glasgow,Menu,True,573,800,True,menu,False,
+m077,v46,Restaurant,Glasgow,Food & drink,False,800,511,False,food_drink,False,
+m078,v47,Bakery & dessert,Wales,Menu,True,800,600,True,board,False,A-board promotion with one price
+m079,v13,Bakery & dessert,Wales,Menu,True,360,800,True,menu,False,"sideways, small prices"
+m080,v48,Bakery & dessert,Glasgow,Menu,True,293,800,True,menu,False,
+m081,v35,Cafe & coffee,Glasgow,Food & drink,False,450,800,False,food_drink,False,
+m082,v45,Takeaway & fast food,Manchester,Menu,True,566,800,True,menu,False,
+m083,v12,Pub & bar,Glasgow,Menu,True,800,571,True,board,False,chalkboard on the bar
+m084,v30,Restaurant,London,Menu,True,800,570,True,menu,False,
+m085,v20,Cafe & coffee,Wales,Food & drink,False,288,512,False,food_drink,False,person's body behind
+m086,v06,Takeaway & fast food,Glasgow,unknown,False,800,600,False,interior,False,framed pictures
+m087,v42,Pub & bar,Glasgow,Food & drink,False,600,800,False,food_drink,False,
+m088,v02,Cafe & coffee,Manchester,unknown,False,600,800,False,food_drink,False,
+m089,v19,Cafe & coffee,Wales,Food & drink,False,384,512,False,food_drink,False,
+m090,v25,Cafe & coffee,Glasgow,Menu,True,566,800,True,menu,False,
+m091,v49,Pub & bar,London,Menu,True,600,800,True,menu,False,
+m092,v19,Cafe & coffee,Wales,Menu,True,601,800,False,menu,False,Christmas lunch menu without prices
+m093,v50,Restaurant,Manchester,Food & drink,False,600,800,False,food_drink,False,
+m094,v32,Bakery & dessert,Manchester,Menu,True,800,450,True,menu,False,
+m095,v47,Bakery & dessert,Wales,Vibe,False,512,512,False,food_drink,False,drinks fridge
+m096,v51,Takeaway & fast food,London,Menu,True,602,800,True,board,False,framed menu on a wall
+m097,v33,Takeaway & fast food,Manchester,By owner,False,512,512,False,other,False,logo
+m098,v49,Pub & bar,London,Vibe,False,512,384,False,interior,False,bar staff from behind
+m099,v34,Cafe & coffee,London,Menu,True,602,800,True,menu,True,menu cover; the edge of the inside pages shows prices
+m100,v40,Takeaway & fast food,Glasgow,Menu,True,800,600,True,board,False,menu screens
+m101,v04,Restaurant,London,Menu,True,600,800,True,board,False,menu screen
+m102,v52,Cafe & coffee,Manchester,Food & drink,False,800,370,False,food_drink,False,
+m103,v45,Takeaway & fast food,Manchester,Menu,True,566,800,True,menu,False,
+m104,v52,Cafe & coffee,Manchester,Menu,True,600,800,True,menu,False,
+m105,v48,Bakery & dessert,Glasgow,Vibe,False,450,800,False,interior,False,"man taking a photo, from behind"
+m106,v05,Bakery & dessert,Wales,Menu,True,800,602,False,other,False,stamp booklet
+m107,v03,Bakery & dessert,Manchester,Menu,True,600,800,True,menu,False,
+m108,v53,Cafe & coffee,London,Menu,True,800,799,True,board,False,"handwritten price sign, sideways"
+m109,v45,Takeaway & fast food,Manchester,Food & drink,False,600,800,False,food_drink,False,gloved hand
+m110,v15,Takeaway & fast food,Manchester,Food & drink,False,800,396,False,food_drink,False,
+m111,v42,Pub & bar,Glasgow,Food & drink,False,600,800,False,food_drink,False,
+m112,v54,Bakery & dessert,London,Menu,True,451,800,True,board,False,
+m113,v55,Takeaway & fast food,London,Menu,True,800,566,True,menu,False,
+m114,v43,Cafe & coffee,Glasgow,Menu,True,600,800,True,board,False,menu sign beside coffee
+m115,v11,Pub & bar,Manchester,Menu,True,800,602,True,board,False,beer board
+m116,v07,Pub & bar,Wales,Menu,True,600,800,True,menu,False,
+m117,v38,Bakery & dessert,London,Menu,True,389,800,True,menu,False,
+m118,v06,Takeaway & fast food,Glasgow,Menu,True,566,800,True,menu,False,
+m119,v49,Pub & bar,London,Menu,True,600,800,True,menu,False,
+m120,v56,Pub & bar,Glasgow,Alcoholic beverage,False,450,800,False,food_drink,False,
+m121,v04,Restaurant,London,Food & drink,False,512,384,False,food_drink,False,
+m122,v50,Restaurant,Manchester,Menu,True,451,800,True,menu,False,
+m123,v53,Cafe & coffee,London,Menu,True,450,800,False,other,False,"drinks advert, no prices"
+m124,v27,Pub & bar,Manchester,Menu,True,600,800,True,food_drink,True,beer with a menu; one price legible
+m125,v57,Cafe & coffee,London,Food & drink,False,512,384,False,food_drink,False,
+m126,v58,Takeaway & fast food,Wales,Menu,True,800,600,True,board,False,
+m127,v36,Restaurant,London,Menu,True,600,800,True,menu,False,
+m128,v03,Bakery & dessert,Manchester,Menu,True,600,800,True,other,True,book on a table; a till receipt with prices (label corrected after the model check)
+m129,v40,Takeaway & fast food,Glasgow,Menu,True,600,800,True,exterior,True,shopfront; a price board is legible through the door (label corrected after the model check)
+m130,v32,Bakery & dessert,Manchester,unknown,False,203,100,False,interior,False,small photo
+m131,v48,Bakery & dessert,Glasgow,Menu,True,450,800,True,other,True,person holding a menu in front of their face; small prices on the table menu (label corrected after the model check)
+m132,v41,Takeaway & fast food,Wales,Food & drink,False,383,512,False,food_drink,False,
+m133,v23,Cafe & coffee,Manchester,Menu,True,640,800,True,menu,False,
+m134,v58,Takeaway & fast food,Wales,Vibe,False,288,512,False,interior,False,
+m135,v59,Restaurant,Wales,Vibe,False,512,384,False,interior,False,painted mural of a face (detector hit)
+m136,v41,Takeaway & fast food,Wales,Food & drink,False,512,384,False,food_drink,False,
+m137,v35,Cafe & coffee,Glasgow,Menu,True,566,800,True,menu,False,
+m138,v56,Pub & bar,Glasgow,Menu,True,450,800,False,board,False,"events board, no prices"
+m139,v05,Bakery & dessert,Wales,Food & drink,False,512,288,False,food_drink,False,
+m140,v51,Takeaway & fast food,London,Vibe,False,386,512,False,interior,False,deli counter
+m141,v59,Restaurant,Wales,Menu,True,633,800,True,menu,False,
+m142,v39,Bakery & dessert,Manchester,Menu,True,369,800,True,food_drink,False,coffee beside an open menu with legible prices (label corrected after the model check)
+m143,v20,Cafe & coffee,Wales,Menu,True,600,800,True,menu,False,
+m144,v25,Cafe & coffee,Glasgow,Menu,True,566,800,True,menu,False,
+m145,v60,Bakery & dessert,Glasgow,Menu,True,600,800,True,food_drink,False,priced menu under the food
+m146,v52,Cafe & coffee,Manchester,Food & drink,False,512,386,False,food_drink,False,
+m147,v57,Cafe & coffee,London,Food & drink,False,288,512,False,food_drink,False,
+m148,v05,Bakery & dessert,Wales,Menu,True,600,800,True,interior,False,chalkboard prices legible; staff from behind
+m149,v49,Pub & bar,London,Vibe,False,512,384,False,interior,False,
+m150,v10,Takeaway & fast food,Glasgow,By owner,False,602,800,False,exterior,False,
+m151,v22,Pub & bar,Manchester,Menu,True,360,800,True,menu,False,menu stand behind mugs
+m152,v57,Cafe & coffee,London,Menu,True,370,800,False,other,False,coffee bag in a hand
+m153,v50,Restaurant,Manchester,Menu,True,451,800,True,menu,False,
+m154,v11,Pub & bar,Manchester,Menu,True,600,800,True,board,False,beer board
+m155,v42,Pub & bar,Glasgow,Menu,True,599,800,True,menu,False,'Midweek special £10 deal'
+m156,v51,Takeaway & fast food,London,Menu,True,800,642,True,menu,False,
+m157,v58,Takeaway & fast food,Wales,Menu,True,600,800,True,menu,False,
+m158,v16,Restaurant,Wales,Menu,True,800,450,True,menu,False,sideways
+m159,v27,Pub & bar,Manchester,Menu,True,450,800,True,menu,True,dim; prices cut off at the edge
+m160,v54,Bakery & dessert,London,Food & drink,False,288,512,False,food_drink,False,hand
+m161,v02,Cafe & coffee,Manchester,Vibe,False,512,384,False,interior,False,
+m162,v12,Pub & bar,Glasgow,Menu,True,600,800,True,board,False,framed cocktail menu: 'Incognito £11'
+m163,v15,Takeaway & fast food,Manchester,Menu,True,329,793,True,menu,False,
+m164,v13,Bakery & dessert,Wales,Food & drink,False,384,512,False,food_drink,False,
+m165,v43,Cafe & coffee,Glasgow,Menu,True,600,800,True,menu,False,menu sign beside a drink
+m166,v51,Takeaway & fast food,London,Menu,True,600,800,True,board,False,poster with prices
+m167,v46,Restaurant,Glasgow,Food & drink,False,600,800,False,food_drink,False,
+m168,v32,Bakery & dessert,Manchester,unknown,False,800,600,False,interior,False,
+m169,v44,Restaurant,Glasgow,Menu,True,451,800,True,board,False,menu screen
+m170,v55,Takeaway & fast food,London,Menu,True,800,566,True,menu,False,
+m171,v09,Takeaway & fast food,Wales,Food & drink,False,384,512,False,food_drink,False,
+m172,v20,Cafe & coffee,Wales,Menu,True,600,800,True,menu,False,
+m173,v48,Bakery & dessert,Glasgow,Vibe,False,600,800,False,interior,False,
+m174,v59,Restaurant,Wales,Menu,True,600,800,True,food_drink,False,lunch-deal sign: '£8'
+m175,v28,Takeaway & fast food,London,Vibe,False,384,512,False,interior,True,"menu boards above the counter, not legible"
+m176,v26,Restaurant,Manchester,Menu,True,677,800,True,menu,False,
+m177,v26,Restaurant,Manchester,Menu,True,554,800,True,menu,False,
+m178,v47,Bakery & dessert,Wales,Menu,True,800,600,True,other,True,toy beside a menu; a price on the drinks card (label corrected after the model check)
+m179,v40,Takeaway & fast food,Glasgow,By owner,False,600,800,False,food_drink,False,
+m180,v33,Takeaway & fast food,Manchester,By owner,False,450,800,False,exterior,False,
+m181,v26,Restaurant,Manchester,Food & drink,False,600,800,False,food_drink,False,
+m182,v31,Pub & bar,London,Menu,True,679,800,True,food_drink,False,cocktail card: 'All 7.95'
+m183,v09,Takeaway & fast food,Wales,Menu,True,600,800,True,menu,False,camera watermark
+m184,v24,Pub & bar,Wales,By owner,False,384,512,False,menu,False,drinks-list cover
+m185,v09,Takeaway & fast food,Wales,Food & drink,False,384,512,False,food_drink,False,
+m186,v28,Takeaway & fast food,London,Food & drink,False,438,512,False,food_drink,False,
+m187,v56,Pub & bar,Glasgow,Menu,True,450,800,True,menu,False,
+m188,v52,Cafe & coffee,Manchester,Menu,True,600,800,True,menu,True,blurry
+m189,v33,Takeaway & fast food,Manchester,Menu,True,800,800,False,other,False,"advert: '20% off', no prices"
+m190,v15,Takeaway & fast food,Manchester,Menu,True,302,800,False,menu,True,"flyer: only a delivery charge and order thresholds, no item prices"
+m191,v30,Restaurant,London,Menu,True,600,800,True,menu,False,leaflet in a hand; feet
+m192,v58,Takeaway & fast food,Wales,Menu,True,450,800,True,menu,False,
+m193,v13,Bakery & dessert,Wales,Food & drink,False,512,512,False,food_drink,False,
+m194,v47,Bakery & dessert,Wales,Menu,True,546,800,True,menu,False,
+m195,v59,Restaurant,Wales,Menu,True,600,800,True,menu,False,menu on a laptop screen
+m196,v60,Bakery & dessert,Glasgow,Ice cream,False,800,600,False,food_drink,False,
+m197,v55,Takeaway & fast food,London,Food & drink,False,230,512,False,food_drink,False,
+m198,v53,Cafe & coffee,London,Menu,True,600,800,True,menu,False,
+m199,v07,Pub & bar,Wales,Menu,True,600,800,True,menu,False,
+m200,v53,Cafe & coffee,London,Food & drink,False,384,512,False,food_drink,False,
+m201,v24,Pub & bar,Wales,Menu,True,600,800,True,board,False,beer screen
+m202,v50,Restaurant,Manchester,Menu,True,451,800,True,menu,False,
+m203,v48,Bakery & dessert,Glasgow,Menu,True,600,800,True,interior,False,table menu with gelato prices; waiter from behind (label corrected after the model check)
+m204,v59,Restaurant,Wales,Vibe,False,512,384,False,food_drink,True,"doughnut labels, too small to read; may include prices"
+m205,v35,Cafe & coffee,Glasgow,Menu,True,563,800,True,menu,False,
+m206,v37,Pub & bar,London,Menu,True,600,800,True,board,False,
+m207,v18,Bakery & dessert,London,Vibe,False,512,308,False,food_drink,False,gelato display
+m208,v16,Restaurant,Wales,Vibe,False,384,512,False,interior,False,"distant figures, too small to identify"
+m209,v27,Pub & bar,Manchester,By owner,False,384,512,False,interior,False,signs on a wall
+m210,v29,Restaurant,Manchester,Menu,True,533,800,True,menu,False,
+m211,v21,Bakery & dessert,Glasgow,Food & drink,False,360,800,False,food_drink,False,
+m212,v28,Takeaway & fast food,London,Menu,True,800,602,False,interior,False,cartoon mural
+m213,v04,Restaurant,London,Food & drink,False,384,512,False,food_drink,False,
+m214,v32,Bakery & dessert,Manchester,Menu,True,800,451,True,menu,False,delivery app on a screen
+m215,v53,Cafe & coffee,London,Food & drink,False,512,512,False,food_drink,False,
+m216,v46,Restaurant,Glasgow,Menu,True,600,800,True,menu,False,
+m217,v31,Pub & bar,London,Menu,True,800,602,True,menu,False,
+m218,v16,Restaurant,Wales,Menu,True,800,600,True,menu,False,
+m219,v49,Pub & bar,London,Menu,True,800,450,False,interior,True,"price boards behind the bar, not legible"
+m220,v08,Restaurant,Wales,Vibe,False,512,384,False,interior,False,
+m221,v12,Pub & bar,Glasgow,Menu,True,795,800,True,menu,False,
+m222,v25,Cafe & coffee,Glasgow,Vibe,False,800,447,False,interior,False,
+m223,v31,Pub & bar,London,Vibe,False,512,341,False,interior,False,
+m224,v46,Restaurant,Glasgow,Menu,True,389,800,True,menu,True,small prices
+m225,v19,Cafe & coffee,Wales,Menu,True,450,800,False,exterior,True,"menus in a window, not legible"
+m226,v17,Pub & bar,Wales,Menu,True,366,800,False,board,False,"A-board, no prices; a man's cap behind it"
+m227,v41,Takeaway & fast food,Wales,Menu,True,800,450,True,menu,False,
+m228,v29,Restaurant,Manchester,Menu,True,600,800,True,board,False,
+m229,v08,Restaurant,Wales,Menu,True,800,582,True,menu,False,
+m230,v15,Takeaway & fast food,Manchester,Menu,True,320,402,True,menu,False,
+m231,v29,Restaurant,Manchester,Food & drink,False,602,800,False,food_drink,False,
+m232,v06,Takeaway & fast food,Glasgow,Menu,True,566,800,True,menu,False,
+m233,v51,Takeaway & fast food,London,Vibe,False,384,512,True,interior,False,price signs on a counter
+m234,v56,Pub & bar,Glasgow,Menu,True,584,800,False,board,False,"beer board: the numbers are ABV, not prices"
+m235,v28,Takeaway & fast food,London,Menu,True,600,800,True,menu,False,
+m236,v06,Takeaway & fast food,Glasgow,Menu,True,566,800,True,menu,False,
+m237,v04,Restaurant,London,Menu,True,800,450,False,board,False,"breakfast board: pictures, no prices"
+m238,v44,Restaurant,Glasgow,Food & drink,False,203,100,False,interior,False,small photo
+m239,v14,Cafe & coffee,Wales,Menu,True,800,800,True,menu,False,
+m240,v08,Restaurant,Wales,Menu,True,800,619,True,menu,False,
+m241,v11,Pub & bar,Manchester,Food & drink,False,296,512,False,interior,False,beer taps
+m242,v55,Takeaway & fast food,London,Food & drink,False,512,317,False,food_drink,False,
+m243,v44,Restaurant,Glasgow,Menu,True,450,800,True,menu,False,
+m244,v17,Pub & bar,Wales,Menu,True,431,323,True,board,False,specials chalkboard
+m245,v44,Restaurant,Glasgow,Menu,True,533,800,True,menu,False,
+m246,v34,Cafe & coffee,London,Menu,True,602,800,True,menu,False,
+m247,v33,Takeaway & fast food,Manchester,Menu,True,534,800,False,other,False,"burger advert, no prices"
+m248,v60,Bakery & dessert,Glasgow,Menu,True,600,800,True,food_drink,False,priced menu under a milkshake
+m249,v34,Cafe & coffee,London,Vibe,False,384,512,False,interior,True,"menu boards above the counter, not legible"
+m250,v38,Bakery & dessert,London,Vibe,False,384,512,True,interior,False,price tag: '£5.50'
+m251,v57,Cafe & coffee,London,Menu,True,602,800,True,menu,False,
+m252,v30,Restaurant,London,Menu,True,600,800,True,menu,False,leaflet in a hand; printed stock photo of diners on it
+m253,v50,Restaurant,Manchester,Food & drink,False,450,800,False,food_drink,False,
+m254,v39,Bakery & dessert,Manchester,Menu,True,600,800,True,board,False,specials board: '10'
+m255,v55,Takeaway & fast food,London,Menu,True,800,373,True,menu,False,
+m256,v01,Restaurant,Glasgow,By owner,False,570,426,False,interior,False,signs and frames
+m257,v05,Bakery & dessert,Wales,Menu,True,450,800,True,food_drink,False,price label: 'Nutella cruffin £3.10'
+m258,v10,Takeaway & fast food,Glasgow,Food & drink,False,450,800,False,food_drink,False,
+m259,v58,Takeaway & fast food,Wales,Food & drink,False,512,288,False,food_drink,False,
+m260,v29,Restaurant,Manchester,unknown,False,203,100,False,exterior,False,small photo
+m261,v57,Cafe & coffee,London,Menu,True,600,800,False,food_drink,True,"sandwich labels, prices not legible"
+m262,v52,Cafe & coffee,Manchester,Menu,True,600,800,True,menu,False,
+m263,v60,Bakery & dessert,Glasgow,Ice cream,False,450,800,False,food_drink,False,
+m264,v14,Cafe & coffee,Wales,Menu,True,800,800,True,menu,False,
+m265,v47,Bakery & dessert,Wales,Food & drink,False,512,384,False,food_drink,False,
+m266,v43,Cafe & coffee,Glasgow,Menu,True,600,800,True,menu,False,menu sign beside a drink
+m267,v36,Restaurant,London,Menu,True,600,800,True,board,False,pizza special: '£14.95'
+m268,v21,Bakery & dessert,Glasgow,Menu,True,451,800,True,menu,False,
+m269,v42,Pub & bar,Glasgow,Menu,True,600,800,False,board,False,"events board, no prices"
+m270,v18,Bakery & dessert,London,Menu,True,481,800,True,menu,False,
+m271,v22,Pub & bar,Manchester,Menu,True,800,450,True,menu,False,
+m272,v17,Pub & bar,Wales,Vibe,False,512,384,False,interior,False,
+m273,v25,Cafe & coffee,Glasgow,Vibe,False,800,450,False,interior,False,"empty cafe; chalkboard at the back, not legible"
+m274,v60,Bakery & dessert,Glasgow,Menu,True,800,360,True,menu,False,
+m275,v43,Cafe & coffee,Glasgow,unknown,False,600,800,True,food_drink,True,drink in front of a menu sign; only a few prices visible
+m276,v38,Bakery & dessert,London,Menu,True,600,800,True,board,False,gelato menu screen
+m277,v12,Pub & bar,Glasgow,Food & drink,False,600,800,False,food_drink,False,cocktail; hands behind
+m278,v40,Takeaway & fast food,Glasgow,Menu,True,450,800,True,menu,False,menu with dish photos; hand
+m279,v54,Bakery & dessert,London,Menu,True,451,800,True,board,False,crêpe A-board; leg at the edge
+m280,v31,Pub & bar,London,Food & drink,False,415,512,False,food_drink,False,
+m281,v39,Bakery & dessert,Manchester,Food & drink,False,203,100,False,exterior,False,"distant figures, too small to identify; small photo"
+m282,v54,Bakery & dessert,London,Food & drink,False,384,512,False,food_drink,False,
+m283,v30,Restaurant,London,Food & drink,False,384,512,False,interior,False,table laid for a party
+m284,v45,Takeaway & fast food,Manchester,Food & drink,False,450,800,False,food_drink,False,
+m285,v27,Pub & bar,Manchester,Champagne,False,800,450,False,food_drink,False,shots; a person's hands in the dark behind
+m286,v36,Restaurant,London,Food & drink,False,384,512,False,food_drink,False,
+m287,v21,Bakery & dessert,Glasgow,Menu,True,600,800,True,menu,False,
+m288,v46,Restaurant,Glasgow,Menu,True,360,800,False,board,False,"wall sign with dish names, no prices"
+m289,v07,Pub & bar,Wales,Food & drink,False,384,512,False,food_drink,False,
+m290,v22,Pub & bar,Manchester,Food & drink,False,800,800,False,food_drink,True,"juice; edge of a menu, not legible"
+m291,v54,Bakery & dessert,London,Menu,True,600,800,True,board,False,"crêpe board; customers' bodies, no faces"
+m292,v24,Pub & bar,Wales,Food & drink,False,341,512,False,food_drink,False,
+m293,v38,Bakery & dessert,London,Vibe,False,384,512,False,food_drink,False,pastry display; legs behind the glass
+m294,v20,Cafe & coffee,Wales,Menu,True,600,800,True,menu,False,
+m295,v22,Pub & bar,Manchester,Fish and chips,False,600,800,False,food_drink,False,
+m296,v56,Pub & bar,Glasgow,Vibe,False,389,800,False,interior,False,empty bar
+m297,v37,Pub & bar,London,Food & drink,False,384,512,False,food_drink,False,"breakfast; menu card behind, no prices visible"
+m298,v37,Pub & bar,London,Food & drink,False,512,288,False,food_drink,False,pints; an arm behind
+m299,v16,Restaurant,Wales,Food & drink,False,363,512,False,food_drink,False,
+m300,v39,Bakery & dessert,Manchester,Vibe,False,389,800,False,interior,False,empty cafe

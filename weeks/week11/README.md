@@ -38,6 +38,7 @@ Language models as a step in a data pipeline: sending them requests from Python,
 |---|---|---|
 | [`DS11_7_Images_HomeTypes`](notebooks/DS11_7_Images_HomeTypes.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week11/notebooks/DS11_7_Images_HomeTypes.ipynb) | **Reading photos: what kind of home is this?** 120 openly licensed photos of homes in England: an image in a request, a schema for what's in the photo, and ten models tested on all 120. Accuracy and cost per 1,000 photos, and where the models and the labels disagree |
 | [`DS11_8_Agents_Petitions`](notebooks/DS11_8_Agents_Petitions.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week11/notebooks/DS11_8_Agents_Petitions.ipynb) | **A model with tools.** An agent for the petitions data, built by hand: two Python functions as tools, how a model asks to use them, the loop (with a step limit and a running cost), and a test with known answers, including one question with no answer |
+| [`DS11_9_Images_MenuPrices`](notebooks/DS11_9_Images_MenuPrices.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week11/notebooks/DS11_9_Images_MenuPrices.ipynb) | **Reading menus: does this photo show prices, and what are they?** 300 photos that people posted on Google Maps of cafes, pubs and restaurants, labelled by hand: a cheap check for prices, then every item and price in a fixed format, checked against our research pipeline's reading. Why the check comes first: cost, and prices invented from photos that have none |
 
 ## Data
 
@@ -59,8 +60,12 @@ In [`data/`](data/):
 | `petitions_qwen3.npy` | 17,855 | `qwen3-embedding-8b` embeddings of the petitions | DS11_6 |
 | `home_photos.csv` | 120 | Photos of homes in England from [Wikimedia Commons](https://commons.wikimedia.org), labelled by their Commons category (detached, semi-detached, terraced, bungalow, flats), with links, authors and licences | DS11_7 |
 | `image_comparison.csv` | 1,200 | Ten setups' answers for every photo, with cost and tokens | DS11_7 |
+| `menu_photos.csv` | 300 | Photos that people posted on Google Maps of 60 cafes, pubs and restaurants in London, Manchester, Glasgow and Wales (none with faces): venue type, city, the Google tab each is filed under, and our labels (does it show prices?). The photos themselves come from the course gateway, for registered students only | DS11_9 |
+| `menu_reference_items.csv` | 2,881 | The items and prices our research pipeline read from 122 of the photos (venue names replaced by `[venue]`) | DS11_9 |
+| `menu_check.csv` | 900 | Three models' answers to 'does this photo show prices?' for every photo, with cost and tokens | DS11_9 |
+| `menu_extractions.csv` | 900 | Three models' items and prices for every photo (as JSON text), with cost and tokens | DS11_9 |
 
-Hansard is Parliamentary copyright and petitions data is reused under the [Open Parliament Licence](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/). The photos are openly licensed (CC0, CC BY or CC BY-SA, or public domain): credit their authors if you reuse them.
+Hansard is Parliamentary copyright and petitions data is reused under the [Open Parliament Licence](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/). The photos of homes are openly licensed (CC0, CC BY or CC BY-SA, or public domain): credit their authors if you reuse them. The menu photos are Google Maps users' photos: they aren't in this repository, and the gateway serves them for this class only.
 
 ## How the data were made
 
@@ -72,5 +77,6 @@ The saved results let you compare models without paying for the expensive ones. 
 | [`check_places.py`](check_places.py) | Asks a model about every place-name match, and nine setups about the 120 labelled ones (`place_*.csv`) |
 | [`build_embeddings.py`](build_embeddings.py) | Downloads the petitions and makes the embeddings (`petitions*.csv`/`.npy`, `left_behind_te3small.npy`, `hansard_sample_12k*`) |
 | [`compare_images.py`](compare_images.py) | Asks ten model setups what kind of home is in each photo (`image_comparison.csv`) |
+| [`compare_menus.py`](compare_menus.py) | Asks three cheap models whether each menu photo shows prices, and to read its items and prices (`menu_check.csv`, `menu_extractions.csv`) |
 
 The gateway itself, for teachers: [`gateway/`](gateway/README.md).

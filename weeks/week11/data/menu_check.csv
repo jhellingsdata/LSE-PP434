@@ -1,0 +1,1502 @@
+run,model,reasoning_effort,photo_id,shows_prices,answer,correct,cost,seconds,input_tokens,output_tokens,reply,error
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m003,False,False,True,6.1e-05,3.06,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m004,False,False,True,6.1e-05,3.12,544,13,"{""shows_prices"":false}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m002,True,True,True,3.7e-05,1.41,326,11,"{
+  ""shows_prices"": true
+}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m005,False,False,True,3.9e-05,4.53,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m006,False,True,False,7.3e-05,4.53,664,13,"{""shows_prices"":true}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m001,False,False,True,3.7e-05,1.47,326,12,"{
+  ""shows_prices"": false
+}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m002,True,True,True,7.3e-05,4.54,664,13,"{""shows_prices"":true}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m004,False,False,True,3.7e-05,1.17,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m005,False,False,True,3.7e-05,1.17,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m003,False,False,True,3.7e-05,1.17,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m006,False,False,True,3.7e-05,1.17,326,12,"{
+  ""shows_prices"": false
+}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m004,False,False,True,8.4e-05,2.46,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m005,False,False,True,6.2e-05,2.46,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m003,False,False,True,8.4e-05,2.46,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m002,True,True,True,9.6e-05,3.49,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m006,False,True,False,9.9e-05,1.09,935,11,"{""shows_prices"": true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m001,False,False,True,7.3e-05,9.45,664,13,"{""shows_prices"":false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m001,False,False,True,9.9e-05,6.24,935,11,"{""shows_prices"": false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m008,False,False,True,9.1e-05,2.48,844,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m010,True,True,True,7e-05,2.48,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m013,False,False,True,4.1e-05,2.66,343,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m011,True,True,True,7.3e-05,2.8,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m014,True,True,True,7.3e-05,3.28,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m016,True,True,True,7.3e-05,2.16,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m019,False,False,True,6.1e-05,2.02,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m018,False,False,True,7.9e-05,2.57,728,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m017,True,True,True,9.1e-05,2.71,844,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m015,False,False,True,7.3e-05,3.49,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m020,True,True,True,7.3e-05,2.22,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m022,False,False,True,6.1e-05,2.18,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m021,False,False,True,3.9e-05,2.3,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m023,False,False,True,3.9e-05,2.26,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m024,False,False,True,3.9e-05,2.28,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m007,False,False,True,3.9e-05,8.81,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m009,True,True,True,7.3e-05,8.95,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m025,True,True,True,5.2e-05,2.79,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m012,True,True,True,7.3e-05,9.67,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m027,False,False,True,7.3e-05,2.37,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m028,True,True,True,7.3e-05,2.43,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m026,True,True,True,6.1e-05,2.8,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m030,False,False,True,4.7e-05,2.05,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m031,True,True,True,7.3e-05,2.57,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m034,False,False,True,6.1e-05,2.09,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m032,False,False,True,7.3e-05,2.49,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m035,False,True,False,7.3e-05,2.24,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m033,True,True,True,7.3e-05,2.72,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m036,False,False,True,7.3e-05,2.36,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m040,True,True,True,7.3e-05,0.97,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m038,True,True,True,7e-05,1.67,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m041,True,False,False,5.5e-05,1.04,484,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m039,True,True,True,7.3e-05,1.34,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m042,True,True,True,6.7e-05,1.2,604,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m037,False,False,True,6.1e-05,2.87,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m045,True,True,True,6.1e-05,1.68,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m049,False,False,True,7.3e-05,1.22,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m047,True,True,True,6.1e-05,1.77,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m048,False,False,True,3.9e-05,1.72,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m043,False,False,True,4.7e-05,2.79,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m046,True,True,True,7e-05,2.33,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m044,True,True,True,7.3e-05,2.63,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m053,False,False,True,3.1e-05,1.21,247,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m029,False,False,True,6.4e-05,8.58,574,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m051,True,True,True,7.3e-05,2.05,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m054,True,True,True,7.3e-05,1.69,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m050,True,True,True,7e-05,2.47,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m055,False,False,True,7.3e-05,1.87,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m052,False,False,True,3.9e-05,2.46,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m056,True,True,True,7.3e-05,2.04,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m057,False,True,False,7.6e-05,1.36,694,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m064,False,False,True,7.3e-05,1.16,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m062,False,False,True,7.3e-05,1.41,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m059,True,True,True,6.7e-05,2.03,604,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m061,False,False,True,7.3e-05,2.08,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m065,False,False,True,7.9e-05,1.54,724,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m058,False,False,True,4.7e-05,2.7,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m060,True,True,True,7.3e-05,2.37,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m063,False,False,True,6.4e-05,2.14,574,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m071,False,False,True,6.7e-05,0.96,604,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m072,False,False,True,7.3e-05,0.95,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m073,False,False,True,1.9e-05,1.11,127,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m068,True,True,True,6.1e-05,1.95,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m066,True,True,True,7.3e-05,2.58,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m070,True,True,True,7.3e-05,2.82,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m075,True,True,True,7e-05,1.78,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m076,True,True,True,7e-05,1.63,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m074,False,False,True,4.1e-05,2.28,343,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m077,False,False,True,6.4e-05,1.85,574,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m078,True,True,True,7.3e-05,1.57,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m079,True,True,True,5.2e-05,1.23,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m082,True,True,True,7e-05,1.02,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m080,True,True,True,4.6e-05,1.52,394,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m083,True,True,True,7e-05,1.15,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m081,False,False,True,6.1e-05,1.75,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m084,True,True,True,7e-05,1.33,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m087,False,False,True,7.3e-05,1.16,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m086,False,False,True,7.3e-05,1.29,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m088,False,False,True,7.3e-05,1.25,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m085,False,False,True,3.3e-05,2.23,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m090,True,True,True,7e-05,1.66,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m067,True,True,True,7.3e-05,7.33,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m091,True,True,True,7.3e-05,1.33,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m093,False,False,True,7.3e-05,1.1,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m089,False,False,True,3.9e-05,2.11,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m092,False,False,True,7.3e-05,1.63,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m069,False,True,False,6.1e-05,7.57,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m094,True,True,True,6.1e-05,1.47,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m096,True,True,True,7.3e-05,1.25,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m099,True,True,True,7.3e-05,1.27,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m095,False,False,True,4.7e-05,1.59,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m100,True,True,True,7.3e-05,1.04,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m097,False,False,True,4.7e-05,1.45,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m101,True,True,True,7.3e-05,1.15,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m102,False,False,True,5.2e-05,1.08,454,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m098,False,False,True,3.9e-05,2.07,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m105,False,False,True,6.1e-05,1.04,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m106,False,False,True,7.3e-05,1.04,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m104,True,True,True,7.3e-05,1.18,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m109,False,False,True,7.3e-05,0.98,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m103,True,True,True,7e-05,1.84,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m110,False,False,True,5.5e-05,1.09,484,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m108,True,True,True,9.1e-05,1.46,844,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m112,True,True,True,6.1e-05,1.03,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m113,True,True,True,7e-05,1.51,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m107,True,True,True,7.3e-05,2.66,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m114,True,True,True,7.3e-05,1.26,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m116,True,True,True,7.3e-05,1.0,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m111,False,False,True,7.3e-05,1.78,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m118,True,True,True,7e-05,1.03,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m115,True,True,True,7.3e-05,1.47,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m117,True,True,True,5.5e-05,1.5,484,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m120,False,False,True,6.1e-05,1.01,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m119,True,True,True,7.3e-05,1.19,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m123,False,False,True,6.1e-05,1.08,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m122,True,True,True,6.1e-05,1.3,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m121,False,False,True,3.9e-05,1.4,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m126,True,True,True,7.3e-05,0.99,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m125,False,False,True,3.9e-05,1.83,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m124,True,False,False,7.3e-05,1.84,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m129,True,True,True,7.3e-05,1.28,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m130,False,True,False,1.9e-05,1.15,127,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m127,True,True,True,7.3e-05,1.6,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m128,True,False,False,7.3e-05,1.48,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m132,False,False,True,3.9e-05,1.09,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m131,True,True,True,6.1e-05,1.44,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m135,False,False,True,3.9e-05,0.96,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m136,False,False,True,3.9e-05,1.03,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m137,True,True,True,7e-05,1.06,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m134,False,False,True,3.3e-05,1.47,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m133,True,True,True,7.6e-05,1.67,694,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m140,False,False,True,4.1e-05,1.04,343,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m138,False,False,True,6.1e-05,1.41,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m139,False,False,True,3.3e-05,1.47,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m143,True,True,True,7.3e-05,1.14,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m144,True,True,True,7e-05,1.24,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m145,True,True,True,7.3e-05,1.1,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m147,False,False,True,3.3e-05,1.32,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m142,True,True,True,5.2e-05,1.92,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m141,True,True,True,7.6e-05,2.16,694,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m148,True,True,True,7.3e-05,1.44,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m149,False,False,True,3.9e-05,1.35,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m146,False,False,True,4.1e-05,2.27,343,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m150,False,False,True,7.3e-05,1.3,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m152,False,False,True,5.2e-05,1.02,454,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m151,True,True,True,5.2e-05,1.54,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m158,True,True,True,6.1e-05,1.04,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m154,True,True,True,7.3e-05,1.82,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m153,True,True,True,6.1e-05,2.06,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m155,True,True,True,7.3e-05,1.99,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m160,False,False,True,3.3e-05,1.15,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m157,True,True,True,7.3e-05,1.55,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m156,True,True,True,7.9e-05,1.67,724,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m159,True,True,True,6.1e-05,2.23,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m161,False,True,False,3.9e-05,1.33,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m164,False,False,True,3.9e-05,1.06,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m167,False,False,True,7.3e-05,1.16,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m165,True,True,True,7.3e-05,1.42,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m166,True,True,True,7.3e-05,1.43,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m162,True,True,True,7.3e-05,2.09,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m168,False,False,True,7.3e-05,1.24,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m171,False,False,True,3.9e-05,1.07,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m170,True,True,True,7e-05,1.34,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m172,True,True,True,7.3e-05,0.98,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m163,True,True,True,4.9e-05,2.6,424,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m169,True,True,True,6.1e-05,1.57,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m174,True,True,True,7.3e-05,1.39,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m177,True,True,True,7e-05,0.98,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m173,False,False,True,7.3e-05,1.98,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m179,False,False,True,7.3e-05,1.22,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m175,False,True,False,3.9e-05,1.54,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m178,True,True,True,7.3e-05,1.34,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m176,True,True,True,8.2e-05,1.56,754,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m180,False,False,True,6.1e-05,1.43,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m182,True,True,True,8.2e-05,1.12,754,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m181,False,False,True,7.3e-05,1.47,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m185,False,False,True,3.9e-05,1.28,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m186,False,False,True,4.3e-05,1.42,362,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m184,False,False,True,3.9e-05,1.62,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m187,True,True,True,6.1e-05,1.52,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m190,False,True,False,4.6e-05,1.21,394,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m189,False,False,True,9.1e-05,1.46,844,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m188,True,True,True,7.3e-05,2.42,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m183,True,True,True,7.3e-05,2.93,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m194,True,True,True,7e-05,1.11,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m191,True,True,True,7.3e-05,1.62,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m193,False,False,True,4.7e-05,1.42,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m196,False,False,True,7.3e-05,0.95,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m192,True,True,True,6.1e-05,1.91,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m198,True,True,True,7.3e-05,1.37,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m197,False,False,True,3.1e-05,1.62,247,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m200,False,False,True,3.9e-05,1.51,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m199,True,True,True,7.3e-05,1.76,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m201,True,True,True,7.3e-05,1.67,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m203,True,True,True,7.3e-05,1.72,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m195,True,True,True,7.3e-05,3.02,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m205,True,True,True,7e-05,0.96,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m204,False,True,False,3.9e-05,1.35,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m202,True,True,True,6.1e-05,2.31,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m208,False,False,True,3.9e-05,1.44,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m207,False,False,True,3.5e-05,1.54,286,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m206,True,True,True,7.3e-05,2.06,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m212,False,False,True,7.3e-05,1.09,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m209,False,False,True,3.9e-05,1.72,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m213,False,False,True,3.9e-05,1.45,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m211,False,False,True,5.2e-05,1.79,454,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m210,True,True,True,6.7e-05,1.94,604,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m215,False,False,True,4.7e-05,1.26,401,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m216,True,True,True,7.3e-05,1.62,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m222,False,False,True,5.8e-05,1.03,514,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m220,False,True,False,3.9e-05,1.4,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m217,True,True,True,7.3e-05,2.16,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m218,True,True,True,7.3e-05,1.87,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m221,True,True,True,9.1e-05,2.23,844,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m223,False,False,True,3.7e-05,1.32,305,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m219,False,True,False,6.1e-05,2.71,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m226,False,False,True,5.2e-05,1.01,454,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m225,False,True,False,6.1e-05,1.29,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m224,True,True,True,5.5e-05,1.66,484,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m227,True,True,True,6.1e-05,1.84,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m229,True,True,True,7.3e-05,1.47,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m230,True,True,True,3.1e-05,1.25,250,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m231,False,False,True,7.3e-05,1.53,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m232,True,True,True,7e-05,1.7,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m233,True,True,True,3.9e-05,1.34,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m228,True,True,True,7.3e-05,2.19,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m234,False,False,True,7.3e-05,1.21,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m236,True,True,True,7e-05,1.94,634,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m240,True,True,True,7.6e-05,1.5,694,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m239,True,True,True,9.1e-05,1.79,844,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m241,False,False,True,3.5e-05,1.82,286,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m235,True,True,True,7.3e-05,2.75,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m238,False,False,True,1.9e-05,2.3,127,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m237,False,False,True,6.1e-05,2.77,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m214,True,True,True,6.1e-05,8.08,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m246,True,True,True,7.3e-05,1.26,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m242,False,False,True,3.5e-05,2.12,286,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m248,True,True,True,7.3e-05,1.17,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m244,True,True,True,3.4e-05,2.15,278,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m245,True,True,True,6.7e-05,1.85,604,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m243,True,True,True,6.1e-05,2.43,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m249,False,True,False,3.9e-05,1.42,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m247,False,False,True,6.7e-05,1.87,604,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m250,True,True,True,3.9e-05,0.97,324,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m251,True,True,True,7.3e-05,1.3,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m255,True,True,True,5.2e-05,1.2,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m254,True,True,True,7.3e-05,1.24,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m256,False,False,True,4.6e-05,1.48,396,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m253,False,False,True,6.1e-05,1.79,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m252,True,True,True,7.3e-05,2.19,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m258,False,False,True,6.1e-05,1.56,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m257,True,True,True,6.1e-05,1.9,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m259,False,False,True,3.3e-05,1.36,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m260,False,False,True,1.9e-05,1.19,127,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m263,False,False,True,6.1e-05,1.0,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m261,False,True,False,7.3e-05,1.97,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m262,True,True,True,7.3e-05,1.69,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m265,False,False,True,3.9e-05,1.48,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m264,True,True,True,9.1e-05,1.85,844,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m267,True,True,True,7.3e-05,1.76,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m266,True,True,True,7.3e-05,1.97,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m268,True,True,True,6.1e-05,1.65,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m269,False,False,True,7.3e-05,1.52,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m271,True,True,True,6.1e-05,1.37,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m270,True,True,True,6.4e-05,1.78,574,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m273,False,False,True,6.1e-05,1.31,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m272,False,False,True,3.9e-05,1.65,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m276,True,True,True,7.3e-05,1.14,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m274,True,True,True,5.2e-05,1.45,454,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m275,True,True,True,7.3e-05,1.69,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m277,False,False,True,7.3e-05,1.51,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m279,True,True,True,6.1e-05,1.16,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m281,False,False,True,1.9e-05,1.3,127,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m280,False,False,True,4.1e-05,1.37,343,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m284,False,False,True,6.1e-05,1.19,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m285,False,False,True,6.1e-05,1.3,544,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m283,False,False,True,3.9e-05,1.74,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m286,False,False,True,3.9e-05,1.28,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m278,True,True,True,6.1e-05,2.86,544,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m289,False,False,True,3.9e-05,1.28,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m287,True,True,True,7.3e-05,2.26,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m293,False,False,True,3.9e-05,1.22,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m292,False,False,True,3.7e-05,1.63,305,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m291,True,True,True,7.3e-05,2.29,664,13,"{""shows_prices"":true}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m290,False,False,True,9.1e-05,2.53,844,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m296,False,False,True,5.5e-05,2.17,484,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m299,False,False,True,3.9e-05,1.36,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m298,False,False,True,3.3e-05,1.55,266,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m297,False,False,True,3.9e-05,2.21,324,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m295,False,False,True,7.3e-05,2.62,664,13,"{""shows_prices"":false}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m294,True,True,True,7.3e-05,3.15,664,13,"{""shows_prices"":true}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m007,False,False,True,3.7e-05,0.98,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m008,False,False,True,3.7e-05,1.14,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m010,True,True,True,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": true
+}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m282,False,False,True,3.9e-05,7.33,324,13,"{""shows_prices"":false}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m011,True,True,True,3.7e-05,1.21,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m009,True,True,True,3.7e-05,1.32,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m012,True,True,True,3.7e-05,1.01,326,10,"{
+  ""shows_prices"": true
+}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m300,False,False,True,5.5e-05,2.27,484,13,"{""shows_prices"":false}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m014,True,True,True,3.7e-05,1.02,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m013,False,False,True,3.8e-05,1.27,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m016,True,True,True,3.8e-05,0.87,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m017,True,True,True,3.7e-05,1.06,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m015,False,False,True,3.8e-05,1.23,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m018,False,False,True,3.7e-05,0.97,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m019,False,False,True,3.7e-05,0.99,326,10,"{
+  ""shows_prices"": false
+}",
+"gpt-6-luna, no reasoning",openai/gpt-6-luna,none,m288,False,False,True,5.2e-05,7.86,454,13,"{""shows_prices"":false}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m020,True,True,True,3.7e-05,1.11,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m021,False,False,True,3.8e-05,1.19,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m022,False,False,True,3.8e-05,1.32,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m024,False,False,True,3.8e-05,1.1,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m023,False,False,True,3.7e-05,1.23,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m025,True,True,True,3.7e-05,1.27,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m026,True,True,True,3.8e-05,1.05,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m027,False,False,True,3.7e-05,1.29,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m028,True,True,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m030,False,False,True,3.7e-05,0.97,326,10,"{
+""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m032,False,False,True,3.7e-05,1.0,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m029,False,True,False,3.7e-05,1.33,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m031,True,True,True,3.8e-05,1.1,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m033,True,True,True,3.7e-05,1.17,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m036,False,False,True,3.7e-05,0.93,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m034,False,False,True,3.7e-05,1.33,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m035,False,True,False,3.7e-05,1.14,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m039,True,True,True,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m040,True,True,True,3.7e-05,1.08,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m037,False,False,True,3.8e-05,1.41,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m038,True,True,True,3.7e-05,1.33,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m041,True,True,True,3.7e-05,1.22,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m043,False,False,True,3.7e-05,1.01,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m042,True,True,True,3.7e-05,1.34,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m044,True,True,True,3.7e-05,1.23,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m048,False,False,True,3.7e-05,0.9,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m046,True,True,True,3.7e-05,1.11,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m047,True,True,True,3.7e-05,1.3,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m050,True,True,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m049,False,False,True,3.8e-05,1.17,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m045,True,True,True,3.7e-05,1.96,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m052,False,False,True,3.7e-05,1.07,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m051,True,True,True,3.7e-05,1.31,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m054,True,True,True,3.7e-05,1.05,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m053,False,False,True,3.7e-05,1.18,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m055,False,True,False,3.7e-05,1.2,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m056,True,True,True,3.8e-05,1.34,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m058,False,False,True,3.7e-05,1.21,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m057,False,True,False,3.7e-05,1.43,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m060,True,True,True,3.7e-05,1.04,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m059,True,True,True,3.8e-05,1.27,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m062,False,False,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m061,False,False,True,3.8e-05,1.42,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m063,False,False,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m064,False,False,True,3.7e-05,0.98,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m068,True,True,True,3.7e-05,1.1,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m067,True,True,True,3.8e-05,1.18,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m066,True,True,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m065,False,False,True,3.8e-05,1.27,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m069,False,True,False,3.7e-05,1.11,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m070,True,True,True,3.7e-05,1.07,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m071,False,False,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m072,False,False,True,3.8e-05,1.09,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m076,True,True,True,3.7e-05,1.12,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m073,False,False,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m075,True,True,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m074,False,False,True,3.8e-05,1.35,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m078,True,True,True,3.8e-05,1.22,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m079,True,True,True,3.8e-05,1.07,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m077,False,False,True,3.7e-05,1.52,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m082,True,True,True,3.7e-05,1.18,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m080,True,True,True,3.7e-05,1.66,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m084,True,True,True,3.7e-05,1.11,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m081,False,False,True,3.8e-05,1.36,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m085,False,False,True,3.8e-05,1.02,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m083,True,True,True,3.7e-05,1.36,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m086,False,False,True,3.7e-05,0.99,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m088,False,False,True,3.7e-05,0.85,326,10,"{
+""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m091,True,True,True,3.7e-05,0.91,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m090,True,True,True,3.7e-05,1.03,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m089,False,False,True,3.7e-05,1.1,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m087,False,False,True,3.8e-05,1.87,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m092,False,False,True,3.8e-05,1.09,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m094,True,True,True,3.7e-05,1.1,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m093,False,False,True,3.7e-05,1.23,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m097,False,False,True,3.7e-05,0.91,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m095,False,False,True,3.7e-05,1.24,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m098,False,False,True,3.8e-05,1.03,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m099,True,True,True,3.7e-05,1.03,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m096,True,True,True,3.7e-05,1.16,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m100,True,True,True,3.7e-05,1.13,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m101,True,True,True,3.7e-05,1.14,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m102,False,False,True,3.7e-05,1.22,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m103,True,True,True,3.7e-05,1.11,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m106,False,False,True,3.7e-05,1.04,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m104,True,True,True,3.7e-05,1.2,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m107,True,True,True,3.8e-05,1.08,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m109,False,False,True,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m110,False,False,True,3.7e-05,1.08,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m108,True,True,True,3.7e-05,1.37,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m105,False,False,True,3.7e-05,1.82,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m114,True,True,True,3.7e-05,1.02,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m113,True,True,True,3.7e-05,1.15,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m112,True,True,True,3.7e-05,1.23,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m111,False,False,True,3.8e-05,1.4,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m116,True,True,True,3.8e-05,1.09,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m115,True,True,True,3.7e-05,1.32,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m117,True,True,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m119,True,True,True,3.7e-05,1.04,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m118,True,True,True,3.7e-05,1.36,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m120,False,False,True,3.7e-05,0.97,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m122,True,True,True,3.8e-05,1.04,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m121,False,False,True,3.7e-05,1.25,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m125,False,False,True,3.7e-05,1.1,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m123,False,False,True,3.7e-05,1.38,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m127,True,True,True,3.7e-05,1.01,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m126,True,True,True,3.7e-05,1.04,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m124,True,True,True,3.7e-05,1.51,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m128,True,True,True,3.7e-05,1.13,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m130,False,False,True,3.7e-05,0.9,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m129,True,True,True,3.8e-05,1.05,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m132,False,False,True,3.7e-05,1.01,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m135,False,False,True,3.8e-05,0.82,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m131,True,True,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m133,True,True,True,3.7e-05,1.02,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m134,False,False,True,3.7e-05,1.13,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m136,False,False,True,3.8e-05,1.02,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m138,False,False,True,3.7e-05,0.97,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m137,True,True,True,3.5e-05,1.02,326,7,"{""shows_prices"": true}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m140,False,False,True,3.7e-05,1.01,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m139,False,False,True,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m141,True,True,True,3.7e-05,1.16,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m143,True,True,True,3.7e-05,1.02,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m145,True,True,True,3.7e-05,0.98,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m142,True,True,True,3.7e-05,1.33,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m146,False,False,True,3.8e-05,1.18,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m144,True,True,True,3.7e-05,1.31,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m147,False,False,True,3.7e-05,0.84,326,10,"{
+""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m150,False,False,True,3.7e-05,0.79,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m149,False,False,True,3.7e-05,0.88,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m148,True,True,True,3.7e-05,1.03,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m153,True,True,True,3.7e-05,1.11,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m151,True,True,True,3.8e-05,1.33,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m154,True,True,True,3.7e-05,1.14,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m152,False,False,True,3.7e-05,1.3,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m155,True,True,True,3.7e-05,1.07,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m157,True,True,True,3.7e-05,0.98,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m156,True,True,True,3.7e-05,1.0,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m159,True,True,True,3.7e-05,0.92,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m158,True,True,True,3.7e-05,1.53,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m160,False,False,True,3.8e-05,0.97,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m161,False,False,True,3.7e-05,1.04,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m162,True,True,True,3.7e-05,1.13,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m164,False,False,True,3.8e-05,0.99,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m165,True,True,True,3.8e-05,0.98,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m168,False,False,True,3.7e-05,0.82,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m166,True,True,True,3.7e-05,0.88,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m167,False,False,True,3.7e-05,0.95,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m169,True,True,True,3.7e-05,0.81,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m170,True,True,True,3.7e-05,0.97,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m171,False,False,True,3.7e-05,0.92,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m172,True,True,True,3.7e-05,0.97,326,12,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m175,False,False,True,3.8e-05,0.76,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m176,True,True,True,3.7e-05,0.86,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m173,False,False,True,3.7e-05,0.97,326,11,"{
+  ""shows_prices"": false
+}
+",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m174,True,True,True,3.7e-05,1.12,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m178,True,True,True,3.7e-05,0.74,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m177,True,True,True,3.8e-05,0.95,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m179,False,False,True,3.7e-05,0.92,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m182,True,True,True,3.7e-05,1.02,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m181,False,False,True,3.8e-05,1.04,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m180,False,False,True,3.7e-05,1.16,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m185,False,False,True,3.7e-05,0.84,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m184,False,False,True,3.7e-05,1.04,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m183,True,True,True,3.7e-05,1.15,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m186,False,False,True,3.7e-05,1.24,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m189,False,False,True,3.8e-05,0.81,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m187,True,True,True,3.7e-05,0.93,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m188,True,True,True,3.7e-05,0.93,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m190,False,True,False,3.7e-05,0.92,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m192,True,True,True,3.7e-05,1.26,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m191,True,True,True,3.7e-05,1.27,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m194,True,True,True,3.7e-05,1.03,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m195,True,True,True,3.7e-05,0.94,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m196,False,False,True,3.7e-05,0.95,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m193,False,False,True,3.8e-05,1.22,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m197,False,False,True,3.7e-05,0.86,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m199,True,True,True,3.8e-05,1.05,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m203,True,True,True,3.7e-05,0.93,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m200,False,False,True,3.7e-05,1.0,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m201,True,True,True,3.7e-05,0.98,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m198,True,True,True,3.8e-05,1.34,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m202,True,True,True,3.7e-05,1.07,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m163,True,True,True,3.7e-05,6.6,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m204,False,True,False,3.7e-05,1.23,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m205,True,True,True,3.6e-05,1.21,326,9,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m206,True,True,True,3.7e-05,0.97,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m207,False,False,True,3.7e-05,0.97,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m210,True,True,True,3.7e-05,0.92,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m208,False,False,True,3.8e-05,1.03,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m209,False,False,True,3.8e-05,1.07,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m212,False,False,True,3.7e-05,0.87,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m211,False,False,True,3.7e-05,1.05,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m214,True,True,True,3.8e-05,0.8,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m215,False,False,True,3.7e-05,0.85,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m217,True,True,True,3.7e-05,0.8,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m213,False,False,True,3.7e-05,0.91,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m216,True,True,True,3.7e-05,0.88,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m218,True,True,True,3.7e-05,0.9,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m219,False,True,False,3.7e-05,0.91,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m220,False,False,True,3.7e-05,0.89,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m222,False,False,True,3.8e-05,1.15,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m221,True,True,True,3.7e-05,1.21,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m225,False,True,False,3.8e-05,1.07,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m223,False,False,True,3.7e-05,1.15,326,11,"{
+  ""shows_prices"": false
+}
+",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m228,True,True,True,3.7e-05,0.86,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m226,False,True,False,3.7e-05,1.0,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m224,True,True,True,3.7e-05,1.22,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m227,True,True,True,3.8e-05,0.98,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m231,False,False,True,3.7e-05,0.85,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m233,True,True,True,3.7e-05,0.88,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m236,True,True,True,3.7e-05,0.79,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m230,True,True,True,3.7e-05,0.92,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m232,True,True,True,3.7e-05,0.95,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m235,True,True,True,3.7e-05,0.96,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m234,False,True,False,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m229,True,True,True,3.7e-05,1.16,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m238,False,False,True,3.7e-05,0.71,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m239,True,True,True,3.7e-05,0.72,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m237,False,False,True,3.7e-05,0.88,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m244,True,True,True,3.7e-05,0.72,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m240,True,True,True,3.7e-05,1.08,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m241,False,False,True,3.8e-05,1.05,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m242,False,False,True,3.7e-05,1.06,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m243,True,True,True,3.7e-05,1.07,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m246,True,True,True,3.7e-05,0.81,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m245,True,True,True,3.7e-05,0.85,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m248,True,True,True,3.7e-05,0.84,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m250,True,True,True,3.7e-05,0.75,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m249,False,True,False,3.8e-05,0.81,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m251,True,True,True,3.7e-05,0.7,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m247,False,False,True,3.7e-05,1.22,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m253,False,False,True,3.8e-05,0.86,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m252,True,True,True,3.7e-05,1.22,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m254,True,True,True,3.7e-05,0.95,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m255,True,True,True,3.7e-05,0.82,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m256,False,False,True,3.7e-05,0.79,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m258,False,False,True,3.7e-05,0.8,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m259,False,False,True,3.7e-05,0.86,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m257,True,True,True,3.7e-05,1.0,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m260,False,False,True,3.7e-05,0.8,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m263,False,False,True,3.7e-05,0.73,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m265,False,False,True,3.7e-05,0.68,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m261,False,True,False,3.7e-05,0.96,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m264,True,True,True,3.7e-05,0.83,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m262,True,True,True,3.7e-05,1.01,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m266,True,True,True,3.7e-05,0.83,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m267,True,True,True,3.7e-05,1.15,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m269,False,False,True,3.7e-05,0.86,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m270,True,True,True,3.7e-05,0.81,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m272,False,False,True,3.8e-05,0.78,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m268,True,True,True,3.8e-05,1.06,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m271,True,True,True,3.7e-05,0.89,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m274,True,True,True,3.7e-05,0.81,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m273,False,False,True,3.7e-05,1.34,326,11,"{
+  ""shows_prices"": false
+}
+",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m275,True,True,True,3.7e-05,0.8,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m276,True,True,True,3.7e-05,0.71,326,10,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m277,False,False,True,3.8e-05,0.79,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m279,True,True,True,3.8e-05,0.81,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m278,True,True,True,3.7e-05,0.86,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m280,False,False,True,3.7e-05,1.11,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m281,False,False,True,3.7e-05,0.93,326,10,"{
+""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m282,False,False,True,3.7e-05,0.73,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m283,False,False,True,3.8e-05,0.77,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m284,False,False,True,3.8e-05,0.74,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m285,False,False,True,3.8e-05,0.71,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m287,True,True,True,3.7e-05,0.8,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m286,False,False,True,3.7e-05,1.05,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m288,False,False,True,3.8e-05,0.74,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m290,False,True,False,3.7e-05,0.69,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m293,False,True,False,3.7e-05,0.68,326,11,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m289,False,False,True,3.7e-05,0.96,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m291,True,True,True,3.8e-05,0.83,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m294,True,True,True,3.8e-05,0.96,326,13,"{
+  ""shows_prices"": true
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m292,False,False,True,3.8e-05,1.25,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m295,False,False,True,3.7e-05,0.85,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m296,False,False,True,3.7e-05,0.86,326,12,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m297,False,False,True,3.7e-05,0.87,326,10,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m299,False,False,True,3.8e-05,0.74,326,13,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m298,False,False,True,3.7e-05,0.84,326,11,"{
+  ""shows_prices"": false
+}",
+gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,default,m300,False,False,True,3.7e-05,1.46,326,10,"{
+  ""shows_prices"": false
+}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m010,True,True,True,9.6e-05,0.88,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m008,False,False,True,0.000119,1.17,1138,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m007,False,False,True,6.2e-05,1.31,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m009,True,True,True,9.9e-05,1.38,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m012,True,True,True,9.9e-05,1.22,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m013,False,False,True,6.2e-05,1.26,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m011,True,True,True,9.9e-05,1.37,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m016,True,True,True,9.9e-05,0.96,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m018,False,False,True,0.000103,0.79,973,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m015,False,False,True,9.9e-05,1.34,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m017,True,True,True,0.000119,1.35,1138,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m019,False,False,True,8.4e-05,1.22,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m014,True,True,True,9.9e-05,1.83,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m021,False,False,True,6.2e-05,1.33,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m022,False,False,True,8.4e-05,0.85,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m024,False,False,True,6.2e-05,0.76,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m020,True,True,True,9.9e-05,1.57,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m027,False,False,True,9.9e-05,0.73,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m028,True,True,True,9.9e-05,0.87,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m023,False,True,False,6.2e-05,1.63,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m025,True,True,True,7.6e-05,1.28,703,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m031,True,True,True,9.9e-05,0.82,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m026,True,True,True,8.4e-05,1.33,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m029,False,True,False,8.7e-05,1.23,819,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m030,False,False,True,7.1e-05,1.32,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m032,False,False,True,9.9e-05,0.87,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m037,False,False,True,8.4e-05,0.75,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m034,False,False,True,8.4e-05,0.93,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m039,True,True,True,9.9e-05,0.77,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m035,False,True,False,9.9e-05,1.3,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m038,True,True,True,9.6e-05,1.0,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m036,False,False,True,9.9e-05,1.35,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m033,True,True,True,9.9e-05,1.58,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m040,True,True,True,9.9e-05,1.27,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m043,False,False,True,7.1e-05,0.77,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m045,True,True,True,8.4e-05,0.84,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m047,True,True,True,8.4e-05,0.67,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m041,True,False,False,7.9e-05,1.37,732,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m042,True,True,True,9.3e-05,1.48,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m046,True,True,True,9.6e-05,0.95,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m044,True,True,True,9.9e-05,1.24,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m052,False,False,True,6.2e-05,0.89,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m054,True,True,True,9.9e-05,0.84,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m048,False,False,True,6.2e-05,1.46,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m053,False,False,True,5.2e-05,0.9,468,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m055,False,False,True,9.9e-05,0.81,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m050,True,True,True,9.6e-05,1.42,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m049,False,False,True,9.9e-05,1.53,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m051,True,True,True,9.9e-05,1.53,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m057,False,True,False,0.000102,1.07,964,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m059,True,True,True,9.3e-05,1.03,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m056,True,True,True,9.9e-05,1.2,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m062,False,False,True,9.9e-05,0.99,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m058,False,False,True,7.1e-05,1.45,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m061,False,False,True,9.9e-05,1.17,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m060,True,True,True,9.9e-05,1.46,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m063,False,True,False,9e-05,1.35,848,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m065,False,False,True,0.000105,0.93,993,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m067,True,True,True,9.9e-05,0.81,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m068,True,True,True,8.4e-05,0.79,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m070,True,True,True,9.9e-05,0.81,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m066,True,True,True,9.9e-05,1.35,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m064,False,False,True,9.9e-05,1.46,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m071,False,False,True,9.3e-05,0.82,877,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m069,False,True,False,8.4e-05,1.41,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m075,True,True,True,9.6e-05,0.74,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m076,True,True,True,9.6e-05,0.71,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m074,False,False,True,6.2e-05,0.88,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m072,False,False,True,9.9e-05,1.37,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m073,False,False,True,3.8e-05,1.23,329,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m077,False,False,True,9e-05,1.21,848,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m078,True,True,True,9.9e-05,1.34,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m079,True,True,True,7.3e-05,1.09,674,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m082,True,True,True,9.6e-05,0.96,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m080,True,True,True,6.7e-05,1.22,616,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m084,True,True,True,9.6e-05,0.96,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m081,False,False,True,8.4e-05,1.26,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m083,True,True,True,9.6e-05,1.32,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m086,False,False,True,9.9e-05,0.92,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m090,True,True,True,9.6e-05,0.76,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m091,True,True,True,9.9e-05,0.71,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m089,False,False,True,6.2e-05,0.83,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m087,False,False,True,9.9e-05,1.19,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m085,False,False,True,5.6e-05,1.49,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m088,False,False,True,9.9e-05,1.28,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m093,False,False,True,9.9e-05,0.79,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m094,True,True,True,8.4e-05,0.74,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m092,False,False,True,9.9e-05,1.27,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m097,False,False,True,7.1e-05,0.79,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m098,False,False,True,6.2e-05,1.02,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m095,False,False,True,7.1e-05,1.24,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m096,True,True,True,9.9e-05,1.29,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m101,True,True,True,9.9e-05,0.65,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m102,False,False,True,7.6e-05,0.88,703,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m103,True,True,True,9.6e-05,0.94,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m099,True,True,True,9.9e-05,1.6,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m100,True,True,True,9.9e-05,1.43,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m106,False,False,True,9.9e-05,0.7,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m104,True,True,True,9.9e-05,0.98,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m105,False,False,True,8.4e-05,1.04,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m107,True,True,True,9.9e-05,0.99,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m109,False,False,True,9.9e-05,0.87,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m111,False,False,True,9.9e-05,0.77,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m113,True,True,True,9.6e-05,0.83,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m108,True,True,True,0.000119,1.29,1138,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m110,False,False,True,7.9e-05,1.3,732,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m112,True,True,True,8.4e-05,1.26,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m115,True,True,True,9.9e-05,0.96,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m117,True,True,True,7.6e-05,0.68,703,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m116,True,True,True,9.9e-05,0.89,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m114,True,True,True,9.9e-05,1.3,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m119,True,True,True,9.9e-05,0.76,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m118,True,True,True,9.6e-05,0.94,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m120,False,False,True,8.4e-05,0.86,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m121,False,False,True,6.2e-05,1.11,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m123,False,False,True,8.4e-05,1.15,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m122,True,True,True,8.4e-05,1.33,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m125,False,False,True,6.2e-05,1.14,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m126,True,True,True,9.9e-05,0.98,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m127,True,True,True,9.9e-05,1.0,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m128,True,True,True,9.9e-05,1.17,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m130,False,False,True,3.8e-05,0.83,329,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m134,False,False,True,5.6e-05,0.66,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m131,True,True,True,8.4e-05,0.86,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m124,True,True,True,9.9e-05,2.04,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m133,True,True,True,0.000102,0.9,964,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m129,True,True,True,9.9e-05,1.24,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m135,False,False,True,6.2e-05,0.74,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m132,False,False,True,6.2e-05,1.5,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m138,False,False,True,8.4e-05,0.76,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m136,False,False,True,6.2e-05,0.95,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m140,False,False,True,6.2e-05,0.69,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m137,True,True,True,9.6e-05,0.95,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m139,False,False,True,5.6e-05,1.29,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m142,True,True,True,7.6e-05,1.09,703,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m143,True,True,True,9.9e-05,0.83,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m146,False,False,True,6.2e-05,0.78,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m141,True,True,True,0.000102,1.85,964,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m144,True,True,True,9.6e-05,1.32,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m145,True,True,True,9.9e-05,1.31,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m149,False,False,True,6.2e-05,0.73,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m151,True,True,True,7.3e-05,1.13,674,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m148,True,True,True,9.9e-05,1.39,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m147,False,False,True,5.6e-05,1.82,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m152,False,False,True,7.6e-05,0.83,703,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m150,False,False,True,9.9e-05,1.33,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m153,True,True,True,8.4e-05,0.84,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m154,True,True,True,9.9e-05,0.89,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m155,True,True,True,9.9e-05,0.77,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m158,True,True,True,8.4e-05,0.72,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m159,True,True,True,8.4e-05,1.13,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m156,True,True,True,0.000102,1.33,964,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m160,False,False,True,5.6e-05,1.23,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m157,True,True,True,9.9e-05,1.48,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m162,True,True,True,9.9e-05,1.31,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m164,False,False,True,6.2e-05,1.25,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m165,True,True,True,9.9e-05,0.79,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m163,True,True,True,7e-05,1.75,645,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m161,False,False,True,6.2e-05,1.92,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m166,True,True,True,9.9e-05,0.86,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m168,False,False,True,9.9e-05,0.77,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m169,True,True,True,8.4e-05,0.85,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m167,False,False,True,9.9e-05,1.37,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m173,False,False,True,9.9e-05,0.86,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m175,False,True,False,6.2e-05,0.71,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m171,False,False,True,6.2e-05,0.98,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m174,True,True,True,9.9e-05,0.81,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m176,True,True,True,0.000108,0.78,1022,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m170,True,True,True,9.6e-05,1.33,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m172,True,True,True,9.9e-05,1.32,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m177,True,True,True,9.3e-05,1.03,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m180,False,False,True,8.4e-05,0.79,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m178,True,True,True,9.9e-05,0.83,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m183,True,True,True,9.9e-05,0.73,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m181,False,False,True,9.9e-05,1.31,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m182,True,True,True,0.000108,1.43,1022,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m187,True,True,True,8.4e-05,1.48,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m184,False,False,True,6.2e-05,1.93,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m189,False,False,True,0.000119,0.98,1138,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m179,False,False,True,9.9e-05,2.31,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m186,False,False,True,6.6e-05,1.77,601,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m185,False,False,True,6.2e-05,1.95,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m188,True,True,True,9.9e-05,1.65,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m190,False,True,False,6.7e-05,1.19,616,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m194,True,True,True,9.3e-05,0.81,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m192,True,True,True,8.4e-05,1.55,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m191,True,True,True,9.9e-05,1.56,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m199,True,True,True,9.9e-05,0.74,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m193,False,False,True,7.1e-05,1.56,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m196,False,False,True,9.9e-05,1.14,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m197,False,False,True,5.2e-05,1.13,468,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m195,True,True,True,9.9e-05,1.3,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m198,True,True,True,9.9e-05,1.51,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m204,False,True,False,6.2e-05,0.95,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m201,True,True,True,9.9e-05,0.96,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m203,True,True,True,9.9e-05,0.96,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m206,True,True,True,9.9e-05,0.95,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m200,False,False,True,6.2e-05,1.12,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m202,True,True,True,8.4e-05,1.52,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m205,True,True,True,9.6e-05,1.56,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m210,True,True,True,9.3e-05,0.87,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m208,False,False,True,6.2e-05,0.95,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m207,False,False,True,5.6e-05,1.47,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m209,False,False,True,6.2e-05,1.1,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m213,False,False,True,6.2e-05,0.8,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m211,False,False,True,7.3e-05,1.44,674,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m212,False,False,True,9.9e-05,1.57,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m214,True,True,True,8.4e-05,1.15,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m215,False,False,True,7.1e-05,0.94,658,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m218,True,True,True,9.9e-05,0.95,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m217,True,True,True,9.9e-05,1.15,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m216,True,True,True,9.9e-05,1.49,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m223,False,False,True,6e-05,1.11,544,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m220,False,False,True,6.2e-05,1.59,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m222,False,False,True,8.2e-05,1.37,761,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m221,True,True,True,0.000119,1.5,1138,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m225,False,True,False,8.4e-05,1.41,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m224,True,True,True,7.6e-05,1.59,703,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m219,False,True,False,8.4e-05,2.37,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m226,False,False,True,7.6e-05,1.74,703,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m227,True,True,True,8.4e-05,2.12,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m228,True,True,True,9.9e-05,2.01,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m230,True,True,True,5.3e-05,1.81,477,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m232,True,True,True,9.6e-05,1.41,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m233,True,True,True,6.2e-05,1.39,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m229,True,True,True,9.6e-05,2.1,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m231,False,False,True,9.9e-05,1.78,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m238,False,False,True,3.8e-05,0.66,329,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m234,False,False,True,9.6e-05,1.9,906,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m239,True,True,True,0.000119,1.27,1138,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m242,False,False,True,5.8e-05,0.75,525,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m237,False,False,True,8.4e-05,1.54,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m236,True,True,True,9.6e-05,1.64,906,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m241,False,False,True,5.6e-05,1.36,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m235,True,True,True,9.9e-05,1.75,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m240,True,True,True,0.000102,1.59,964,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m243,True,True,True,8.4e-05,1.17,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m244,True,True,True,5.4e-05,2.15,489,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m247,False,False,True,9.3e-05,1.87,877,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m245,True,True,True,9.3e-05,2.09,877,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m246,True,True,True,9.9e-05,1.98,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m249,False,True,False,6.2e-05,1.77,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m248,True,True,True,9.9e-05,1.84,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m251,True,True,True,9.9e-05,1.86,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m250,True,True,True,6.2e-05,2.3,563,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m253,False,False,True,8.4e-05,1.35,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m257,True,True,True,8.4e-05,1.62,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m259,False,False,True,5.6e-05,1.17,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m252,True,True,True,9.9e-05,1.77,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m256,False,False,True,6.9e-05,1.77,633,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m255,True,True,True,7.6e-05,2.22,703,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m254,True,True,True,9.9e-05,2.22,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m258,False,False,True,8.4e-05,1.86,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m260,False,False,True,3.8e-05,1.49,329,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m261,False,True,False,9.9e-05,1.51,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m267,True,True,True,9.9e-05,0.78,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m263,False,False,True,8.4e-05,1.42,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m264,True,True,True,0.000119,1.41,1138,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m262,True,True,True,9.9e-05,1.84,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m265,False,False,True,6.2e-05,1.39,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m266,True,True,True,9.9e-05,1.49,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m268,True,True,True,8.4e-05,0.91,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m271,True,True,True,8.4e-05,1.22,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m269,False,False,True,9.9e-05,1.36,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m270,True,True,True,8.7e-05,1.51,819,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m272,False,False,True,6.2e-05,1.52,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m275,True,True,True,9.9e-05,1.03,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m274,True,True,True,7.3e-05,1.46,674,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m273,False,False,True,8.4e-05,1.57,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m276,True,True,True,9.9e-05,1.44,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m278,True,True,True,8.4e-05,0.74,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m281,False,False,True,3.8e-05,0.75,329,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m279,True,True,True,8.4e-05,0.93,790,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m277,False,False,True,9.9e-05,1.27,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m282,False,False,True,6.2e-05,0.61,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m283,False,False,True,6.2e-05,0.72,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m284,False,False,True,8.4e-05,0.72,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m280,False,False,True,6.4e-05,1.36,582,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m288,False,False,True,7.3e-05,0.73,674,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m285,False,False,True,8.4e-05,1.3,790,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m290,False,False,True,0.000119,1.02,1138,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m287,True,True,True,9.9e-05,1.33,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m286,False,False,True,6.2e-05,1.5,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m292,False,False,True,6e-05,0.95,544,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m289,False,False,True,6.2e-05,1.45,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m294,True,True,True,9.9e-05,0.74,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m291,True,True,True,9.9e-05,1.39,935,11,"{""shows_prices"": true}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m297,False,False,True,6.2e-05,0.74,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m296,False,False,True,7.6e-05,0.78,703,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m293,False,False,True,6.2e-05,1.47,563,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m295,False,False,True,9.9e-05,1.07,935,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m300,False,False,True,7.6e-05,0.86,703,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m298,False,False,True,5.6e-05,1.24,506,11,"{""shows_prices"": false}",
+"claude-haiku-5.5, no reasoning",anthropic/claude-haiku-5.5,none,m299,False,False,True,6e-05,1.36,544,11,"{""shows_prices"": false}",

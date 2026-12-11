@@ -1,0 +1,2882 @@
+photo_id,item,price,section
+m001,BREAKFAST,,meal
+m001,CHICKEN club,,meal
+m001,CURRY club,,meal
+m001,LUNCH,,meal
+m001,STEAK club,,meal
+m002,Cooked Breakfast,12.5,Breakfast
+m002,Vegan Breakfast,12.5,Breakfast
+m002,Hercules,7.5,Brioche Specials
+m002,The Fix,8.0,Brioche Specials
+m002,The Veggie Fix,8.0,Brioche Specials
+m002,Bacon Butty,5.25,Butties
+m002,Egg & Bacon butty,5.5,Butties
+m002,Old English Sausage Butty,5.5,Butties
+m002,"Sausage, Egg & Bacon Butty",6.0,Butties
+m002,Avocado,2.5,Extras
+m002,Bacon,2.5,Extras
+m002,Egg,2.0,Extras
+m002,Grilled Halloumi,2.5,Extras
+m002,Grilled field Mushrooms,2.0,Extras
+m002,Hash browns,2.0,Extras
+m002,Salmon,3.0,Extras
+m002,Sausage,2.0,Extras
+m002,Tomatoes,2.5,Extras
+m002,Avocado & slow roasted tomatoes on toast,7.5,Specials
+m002,Breakfast Hash,8.5,Specials
+m002,Eggs on toast,6.5,Toast
+m002,Multi Seeded or White Bloomer,2.5,Toast
+m002,Overnight Oats,5.0,Toast
+m002,Toasted Teacake,2.5,Toast
+m008,AWARD WINNING WINES,,drink
+m008,CASK ALES,,drink
+m008,GLOBAL BEERS,,drink
+m008,LAVAZZA COFFEE,,drink
+m008,WORLD CLASS SPIRITS,,drink
+m008,FOOD SERVED ALL DAY,,food
+m009,Baked Potato,,Baked Potato
+m009,with cheddar cheese,3.2,Baked Potato
+m009,with coleslaw,2.82,Baked Potato
+m009,with cottage cheese,3.2,Baked Potato
+m009,with tuna,3.75,Baked Potato
+m009,Baked beans on toast,2.85,Other snacks
+m009,Toasted teacake & butter,1.25,Other snacks
+m009,slice of margherita,1.7,Pizza
+m009,slice of mushroom,1.7,Pizza
+m009,whole pizza mush,9.25,Pizza
+m009,whole pizza plain,8.4,Pizza
+m009,Salad with cottage cheese,5.45,Salads
+m009,Salad with smoked salmon,5.45,Salads
+m009,Pasta,,Sandwiches
+m009,Soup,,Sandwiches
+m009,Vegetarian burger,,Vegetarian burger
+m009,egg mayo,2.64,baguette
+m009,tuna mayo,3.98,baguette
+m009,Baguettes,,baguettes
+m009,Cheddar Cheese & Tomato,4.25,baguettes
+m009,Cream Cheese,3.98,baguettes
+m009,Smoked Salmon,4.25,baguettes
+m009,Baked with butter,2.87,baked potato
+m009,Extra filling beans or colslaw 72,,baked potato
+m009,Extra filling cheese or tuna 1.40,1.4,baked potato
+m009,with beans,2.2,baked potato
+m009,Breakfast Sandwich,,breakfast sandwich
+m009,"Lightly toasted bagel with a firm cooked egg, make it special with a slice of cheese",2.8,breakfast sandwich
+m009,cappuccino,2.2,drink
+m009,coffee,1.8,drink
+m009,coffee mocha,2.4,drink
+m009,decaff,2.0,drink
+m009,hot chocolate,2.3,drink
+m009,latte,2.2,drink
+m009,lemon tea,1.8,drink
+m009,pot of tea,1.7,drink
+m009,strong one 4oz,1.8,drink
+m009,strong one 4oz,2.0,drink
+m009,Chilli Latte Iced Coffee,3.25,drinks
+m009,Cup of Milk,2.5,drinks
+m009,Espresso The Dark,2.4,drinks
+m009,add a flavour shot to any coffee,0.95,drinks
+m009,"vanilla, caramel, hazelnut 30p",0.3,drinks
+m009,Falafel,,falafel
+m009,Fresh cooked falafel (5 pieces) served with hummous & pitta bread & salad garnish,5.45,falafel
+m009,"Strawberry, Vanilla, Chocolate, Banana, Mint",2.85,milk shakes
+m009,all our shakes are made with 1 Scoop of ice cream,,milk shakes
+m009,extra portion jam,0.3,other snack
+m009,Apple pie & ice cream,1.25,other snacks
+m009,Other snacks,,other snacks
+m009,Toast 2 slices butter & jam,2.65,other snacks
+m009,"You are welcome to chose any type of cake to enjoy with your coffee, at the shop price plus v.a.t",,other snacks
+m009,Spaghetti or Spiral with choice of either Tomato sauce or Cheese & Mushroom sauce,3.6,pasta
+m009,"Extra Toppings 50p each sliced red onion, sliced bell peppers, sliced tomato, Only available on whole pizzas.",0.5,pizza
+m009,Pizza,,pizza
+m009,"Salad with lettuce tomato, cucumber, coleslaw, cream cheese, salad dressing and choice of bun or bagel",3.5,salad
+m009,Chopped herring salad...,5.55,salads
+m009,"Greek salad with onion, peppers",5.45,salads
+m009,Salad with egg mayo,3.7,salads
+m009,Salad with hot oven baked crunchy breaded haddock...,5.99,salads
+m009,Salads,,salads
+m009,cheddar cheese,3.4,sandwich
+m009,cheddar cheese & tomato,3.4,sandwich
+m009,egg mayo,2.35,sandwich
+m009,tuna mayo,3.84,sandwich
+m009,with cream cheese,3.4,sandwich
+m009,Cheddar Cheese,4.2,sandwiches
+m009,Chopped Herring,1.92,sandwiches
+m009,Salad (t.c....,3.4,sandwiches
+m009,Sandwiches,,sandwiches
+m009,Smoked Salmon,4.2,sandwiches
+m009,"Our own recipe soups, full of goodness, always made fresh, served with bread of your choice",3.6,soup
+m009,toasted cheese,3.45,toasted sandwich
+m009,toasted cheese & tomato,3.45,toasted sandwich
+m009,toasted cheese bagel,3.45,toasted sandwich
+m009,toasted cheese baguette,3.45,toasted sandwich
+m009,toasted tuna melt,3.95,toasted sandwich
+m009,Toasted Sandwiches,,toasted sandwiches
+m009,Toasted bagel tuna melt,3.45,toasted sandwiches
+m009,With or without onion,3.85,toasted sandwiches
+m009,"Served in a lightly toasted bun with hummous, dill pickle & slice of tomato",3.48,vegetarian burger
+m010,BOTTLED WATER,1.5,drink
+m010,COFFEE,3,drink
+m010,TEA,2,drink
+m010,VARIOUS CANS OF SOFT DRINKS,2,drink
+m010,BEEF,8.5,main
+m010,CHICKEN,7.5,main
+m010,MIXED,9.5,main
+m010,PORK,7.5,main
+m010,PRAWN,8.5,main
+m010,THAI STYLE COCONUT RICE,4,main
+m010,TOFU,7.5,main
+m010,VEGETABLES,7,main
+m010,EGG FRIED RICE,4.0,rice dish
+m010,FRIED RICE,,rice dish
+m010,KHAO PAD KRAPOW,,rice dish
+m010,"PLAIN BOILED RICE NOODLES, OR EGG NOODLES",2.5,rice dish
+m010,SOM TAM LAO,9.0,salad
+m010,SOM TAM THAI,9.0,salad
+m010,BOILED JASMINE RICE,2.5,side
+m010,CHICKEN,8.0,side
+m010,FRIED EGG,1,side
+m010,LAAB,,side
+m010,PORK,8.0,side
+m010,GUAY TIEW,,soup dish
+m010,RAD NA,,soup dish
+m010,TOM KHA,,soup dish
+m010,TOM YUM,7.5,soup dish
+m011,Beef Udon,7.8,main
+m011,Chicken Udon,7.8,main
+m011,Duck Udon,8.1,main
+m011,King Prawn Udon,8.1,main
+m011,Meatball with black bean sauce,7.2,main
+m011,Meatball with black pepper sauce,7.2,main
+m011,Meatball with honey chilli sauce,7.2,main
+m011,Meatball with peking sauce,7.2,main
+m011,Mixed Vegetable Udon (v),7.4,main
+m011,Mushroom Udon (v),7.0,main
+m011,New SuperFry Udon (Mixed meat),8.7,main
+m011,Roast Pork Udon,7.8,main
+m012,Any Curry Calzone,8.95,calzone
+m012,Any Curry Calzone,10.95,calzone
+m012,Meaty Calzone,9.5,calzone
+m012,Meaty Calzone,11.9,calzone
+m012,Scottish Calzone,9.5,calzone
+m012,Scottish Calzone,11.0,calzone
+m012,Spicy Chicken,7.9,calzone
+m012,Spicy Chicken,8.9,calzone
+m012,Veg Calzone,7.9,calzone
+m012,Veg Calzone,9.9,calzone
+m012,Carrot Cake,2.9,dessert
+m012,Cheese Cake,3.5,dessert
+m012,Chocolate Cake,2.5,dessert
+m012,Bottles 2L,3.0,drink
+m012,Cans 330ml,1.2,drink
+m012,Coke / Diet Coke / 7UP / Fanta / Irn Bru / Diet Irn Bru / Pepsi,,drink
+m012,Coke / Diet Coke / 7UP / Irn Bru / Diet Irn Bru,,drink
+m012,Red Bull,2.0,drink
+m012,Still Water,1.0,drink
+m012,Cheese Pizza,,kids_menu
+m012,Chicken Nuggets,,kids_menu
+m012,Chips & Cheese,,kids_menu
+m012,Donner,,kids_menu
+m012,Fish Fingers,,kids_menu
+m012,Kids Burger,6.5,kids_menu
+m012,Garlic Nan With Any Curry & Cheese,,pizza
+m012,Nan Pizza,10.95,pizza
+m012,Extra Meat or Veg Topping,0.8,pizza_topping
+m012,Extra Meat or Veg Topping,0.9,pizza_topping
+m012,Extra Meat or Veg Topping,1.9,pizza_topping
+m012,Stuffed Crust (with cheese) ADD,2.0,pizza_topping
+m012,Stuffed Crust (with cheese) ADD,2.5,pizza_topping
+m012,Stuffed Crust (with cheese) ADD,3.5,pizza_topping
+m012,Bacon & Cheese,,starter
+m012,Chicken Tikka & Cheese,6.9,starter
+m012,Donner Meat & Cheese,,starter
+m012,Smoked Sausages & Cheese,7.9,starter
+m012,Spicy Chicken & Cheese,,starter
+m012,Vegetable & Cheese,,starter
+m012,Chicken Pakora Wrap,4.9,wrap
+m012,Chicken Tikka,5.95,wrap
+m012,Donner Meat,5.5,wrap
+m012,Mix Wrap,6.5,wrap
+m012,Spicy Chicken,5.95,wrap
+m012,Spicy Chicken Donner Meat,6.5,wrap
+m012,Vegetable Pakora Wrap,4.5,wrap
+m014,Americano,3.15,coffee
+m014,Americano,3.35,coffee
+m014,Cappuccino,3.15,coffee
+m014,Cappuccino,3.35,coffee
+m014,Espresso,3.0,coffee
+m014,Filter,3.5,coffee
+m014,Flat White,3.3,coffee
+m014,Guest Espresso,3.5,coffee
+m014,Latte,3.15,coffee
+m014,Latte,3.35,coffee
+m014,Piccolo,3.5,coffee
+m014,BLOOD ORANGE,,drink
+m014,ICED TEA,3.5,drink
+m014,LEMON & GINGER,,drink
+m014,MATCHA,3.5,drink
+m014,Caramel,,drinks
+m014,Hazelnut,,drinks
+m014,Syrups,0.5,drinks
+m014,Cream,0.5,extras
+m014,Decaf Shot,0.5,extras
+m014,Extra Shot,0.5,extras
+m014,Guest Shot,0.5,extras
+m014,Marshmallows,0.5,extras
+m014,Oatly,0.5,extras
+m014,Apple Juice,,for the kids
+m014,Babycino,1.5,for the kids
+m014,Hot Chocolate,1.5,for the kids
+m014,Orange Juice,,for the kids
+m014,Vimto,1.5,for the kids
+m014,Classic,3.0,hot chocolate
+m014,Classic,3.2,hot chocolate
+m014,Mocha,3.7,hot chocolate
+m014,Americano,3.5,iced
+m014,Chocolate,3.2,iced
+m014,Cold Brew,3.5,iced
+m014,Latte,3.5,iced
+m014,Mocha,3.5,iced
+m014,Apple Juice,2.0,in the fridge
+m014,Coke,,in the fridge
+m014,Diet Coke,1.7,in the fridge
+m014,Lemonade,1.5,in the fridge
+m014,Orange Juice,2.0,in the fridge
+m014,Sparkling,1.8,in the fridge
+m014,Still Water,,in the fridge
+m014,Peri Peri Wedges with Garlic Mayo,3.5,meal deal
+m014,Chocolate,3.9,milkshake
+m014,ESPRESSO,4.9,milkshake
+m014,Strawberry,3.9,milkshake
+m014,VANILLA,,milkshake
+m014,Vanilla,2.9,milkshake
+m014,Blendsmiths Latte,,other drinks
+m014,Chai Latte,3.0,other drinks
+m014,Dirty Chai Latte,3.5,other drinks
+m014,Turmeric Beetroot,3.0,other drinks
+m014,Sugar Free,0.6,syrups
+m014,Apple & Blackcurrent,,tea
+m014,Breakfast - Earl Grey,,tea
+m014,Chamomile,,tea
+m014,Green Tea - Red Berry,,tea
+m014,Loose Leaf,3.0,tea
+m014,Redbush - Peppermint,,tea
+m014,Tetley Decaf,,tea
+m014,Yorkshire,,tea
+m016,Hot Chocolate,3.0,Chocolate
+m016,White Hot Chocolate,3.0,Chocolate
+m016,Caffe Latte,3.2,Coffee
+m016,Caffe Mocha,3.65,Coffee
+m016,Cappuccino,3.1,Coffee
+m016,ADD CREAM,0.7,Milkshake
+m016,Coke,2.5,Soft Drinks
+m016,Diet Coke,2.5,Soft Drinks
+m016,Orange Fanta,2.5,Soft Drinks
+m016,Gingerbread,0.8,Syrup
+m016,Hazelnut,0.8,Syrup
+m016,Marshmallow,0.8,Syrup
+m016,Peanut butter,0.8,Syrup
+m016,Speculoos,0.8,Syrup
+m016,Vanilla,0.8,Syrup
+m016,Chocolate Sauce,0.5,Toppings
+m016,Nutella,0.5,Toppings
+m016,amaretto,0.8,Toppings
+m016,marshmallows,0.8,Toppings
+m016,Lime Soda (Large),3.95,blended drink
+m016,Lime Soda (Regular),4.0,blended drink
+m016,Lime Soda (Small),3.0,blended drink
+m016,Peach & Mango Cooler,3.55,blended drink
+m016,Peach & Mango Cooler (Large),4.55,blended drink
+m016,Peach & Mango Cooler (Regular),4.0,blended drink
+m016,Raspberry & Pomegranate Lemonade (Large),3.9,blended drink
+m016,Raspberry & Pomegranate Lemonade (Regular),3.5,blended drink
+m016,Raspberry & Pomegranate Lemonade (Small),3.0,blended drink
+m016,Rhubarb Lemonade (Large),3.95,blended drink
+m016,Rhubarb Lemonade (Regular),3.6,blended drink
+m016,Rhubarb Lemonade (Small),2.9,blended drink
+m016,Americano,2.9,coffee
+m016,Espresso,2.2,coffee
+m016,Espresso (Double),2.4,coffee
+m016,Flat White,3.1,coffee
+m016,Macchiato,2.5,coffee
+m016,Macchiato (Double),3.1,coffee
+m016,Orange Fanta (2),2.5,drink
+m016,Soft Drinks (Bottle),,drink
+m016,Sparkling,1.5,drink
+m016,Still,1.5,drink
+m016,Milkshakes (Large),4.95,milkshake
+m016,Milkshakes (Regular),4.4,milkshake
+m016,Milkshakes (Small),3.8,milkshake
+m016,Cream,0.7,side
+m016,Flake,0.5,side
+m016,Salty Caramel,0.8,syrup
+m016,Special Teas (Mug),2.55,tea
+m016,Welsh Brew Tea (Single Pot),2.9,tea
+m016,Welsh Brew Tea (Two),3.7,tea
+m016,Salty Caramel Sauce,0.5,topping
+m017,Panini,4.5,main
+m017,Tiger Bread Sarni,3.5,main
+m017,Tiger Bread Toastie,4.25,main
+m017,Bara Gala Baguette,4.5,salad
+m017,Salad Bowl (1 filling),5.5,salad
+m017,Tortilla Wrap,3.5,salad
+m017,Tortilla Wrap (toasted),4.0,salad
+m017,Extra Items,0.5,side
+m017,Extra Items,1.5,side
+m020,Add extras for £1 each.,,Breakfast
+m020,Add fillings of toasted white or brown bread with strawberry jam or marmalade,,Breakfast
+m020,Add snaps. Add extras for £1 each.,,Breakfast
+m020,Add £6 | 2 fillings £6.50 | 3 fillings £7,,Breakfast
+m020,Avocado and Poached Egg on Toast,9.0,Breakfast
+m020,Bacon & Maple Syrup or Strawberries & Nutella,,Breakfast
+m020,Berry Porridge,7.0,Breakfast
+m020,Berry or Tropical,,Breakfast
+m020,Breakfast Roll,,Breakfast
+m020,Breakfast Smoothie,5.0,Breakfast
+m020,English,9.0,Breakfast
+m020,Fried egg and avocado with a sprinkle of flakes on white or brown toast,,Breakfast
+m020,"Fried egg from poached, scrambled or fried egg with white or brown toast",,Breakfast
+m020,Full English,11.0,Breakfast
+m020,Garden English (v),11.0,Breakfast
+m020,Pancake Stack,8.0,Breakfast
+m020,Poached Egg Toast,7.0,Breakfast
+m020,Porridge,3.0,Breakfast
+m020,Porridge oats topped with berries and maple syrup,,Breakfast
+m020,Vegetarian English,9.0,Breakfast
+m020,Chicken Nuggets & Chips,8.5,Children's Menu
+m020,Fish Fingers & Chips*,8.5,Children's Menu
+m020,Ham or Cheese Sandwich & Crisps,6.5,Children's Menu
+m020,"Ham, Egg & Chips*",8.5,Children's Menu
+m020,Sausage & Chips*,8.5,Children's Menu
+m020,Chips,4.0,Extras
+m020,Homemade Coleslaw,2.5,Extras
+m020,Onion Rings,4.0,Extras
+m020,Sweet Potato Fries,5.0,Extras
+m020,Cheese & Beans,9.95,Jacket Potatoes
+m020,Chicken Curry,10.95,Jacket Potatoes
+m020,Coronation Chicken,10.95,Jacket Potatoes
+m020,Ham & Cheese,9.95,Jacket Potatoes
+m020,Prawns with Marie Rose Sauce,10.95,Jacket Potatoes
+m020,Tuna Mayo,9.95,Jacket Potatoes
+m020,"Bacon with Cheese Sauce, Mozzarella & Chives",8.0,Loaded Fries
+m020,Pulled Pork,10.0,Loaded Fries
+m020,"Steak with Peppercorn Sauce, Parmesan & Onion Rings",12.0,Loaded Fries
+m020,"with Nacho Cheese Sauce, Mozzarella & Crispy Onions",,Loaded Fries
+m020,Homemade Soup of the day,8.0,Lunch
+m020,Made Welsh Cawl (gf available),10.0,Lunch
+m020,Served with cheddar and a soft white or brown roll,,Lunch
+m020,Served with croutons and a soft white or brown roll,,Lunch
+m020,3 Bean Chilli (ve),13.95,Main Meals
+m020,All Day Breakfast,13.95,Main Meals
+m020,Battered Cod,14.95,Main Meals
+m020,Chicken Burger,13.95,Main Meals
+m020,Chicken Curry,13.95,Main Meals
+m020,"Gammon, Egg, Peas & Chips",14.95,Main Meals
+m020,"Ham, Egg & Chips",13.95,Main Meals
+m020,Homemade Lasagne (ve available),13.95,Main Meals
+m020,Homemade Pie of the day,13.95,Main Meals
+m020,Hunter's Chicken,13.95,Main Meals
+m020,I make it half & half add £1,,Main Meals
+m020,Quiche of the day,11.95,Main Meals
+m020,Scampi,14.95,Main Meals
+m020,"chicken breast topped with bacon and cheese, smothered in BBQ sauce and served with peas and chips",,Main Meals
+m020,"served with bacon, bbq sauce, chips and onion rings",,Main Meals
+m020,"served with peas, chips & gravy",,Main Meals
+m020,"served with peas, chips and salad garnish",,Main Meals
+m020,served with rice and tortilla chips,,Main Meals
+m020,served with rice or chips and mango chutney,,Main Meals
+m020,served with salad and chips,,Main Meals
+m020,served with salad or chips,,Main Meals
+m020,BBQ Chicken & Cheese,10.95,Paninis
+m020,BBQ Pulled Pork & Cheese,10.95,Paninis
+m020,"Bacon, Brie & Cranberry",10.95,Paninis
+m020,Cheese & Caramelised Onion Chutney (v),9.95,Paninis
+m020,"Chorizo, Mozzarella & Tomato Salsa",9.95,Paninis
+m020,"Ham, Cheese & Pineapple",9.95,Paninis
+m020,"Mozzarella, Tomato & Pesto (v)",9.95,Paninis
+m020,Tuna Melt,9.95,Paninis
+m020,Chicken Caesar Salad (add bacon £1),12.95,Salads
+m020,"Falafel, Beetroot & Hummus Salad (ve)",11.95,Salads
+m020,Ham & Cheese Salad,11.95,Salads
+m020,Martha's Kitchen Platter,12.95,Salads
+m020,"Pembrokeshire ham, cheese, scotch egg, pork pie, salad, pickles, chutney and a bread roll",,Salads
+m020,Cheese & Caramelised Onion Chutney (v),8.5,Sandwiches & Baguettes
+m020,Coronation Chicken,9.0,Sandwiches & Baguettes
+m020,Fish Fingers,10.5,Sandwiches & Baguettes
+m020,Grilled Steak,10.5,Sandwiches & Baguettes
+m020,Ham & Cheese,8.5,Sandwiches & Baguettes
+m020,Ham Salad,8.5,Sandwiches & Baguettes
+m020,Prawns with Marie Rose Sauce,9.0,Sandwiches & Baguettes
+m020,Tuna Mayo (melt if toasted),9.0,Sandwiches & Baguettes
+m020,served on a toasted roll with lettuce and tartare sauce,,Sandwiches & Baguettes
+m020,with caramelised onion and mushrooms,,Sandwiches & Baguettes
+m020,Side salad,3.0,extra
+m025,Buckwheat,,choose your stack
+m025,Buttermilk,,choose your stack
+m025,Low Fat,,choose your stack
+m025,Non-Gluten,,choose your stack
+m025,Protein,,choose your stack
+m025,/Scoop,2.75,ice cream
+m025,Chocolate,,ice cream
+m025,Coconut,,ice cream
+m025,Honeycomb,,ice cream
+m025,Lemon Sorbet,,ice cream
+m025,Lotus Biscoff,,ice cream
+m025,Salted Caramel,,ice cream
+m025,Strawberry,,ice cream
+m025,Vanilla,,ice cream
+m025,BBQ Pulled Pork,3.5,savory
+m025,BBQ Sauce,1.75,savory
+m025,Baked Beans,2,savory
+m025,Chipotle Mayo,1.75,savory
+m025,Crème Fraîche,2,savory
+m025,Feta,2,savory
+m025,Fried Egg,2,savory
+m025,Hash Brown,2,savory
+m025,Hot Honey,1.75,savory
+m025,Hot Sauce,1.75,savory
+m025,House Slaw,2,savory
+m025,Lorne Sausage,3,savory
+m025,Moroccan Spiced Veg Ragu,3,savory
+m025,Mozzarella,2,savory
+m025,Pickled Gherkin,1.5,savory
+m025,Pickled Red Onion,1.5,savory
+m025,Sautéed Mushrooms,2.75,savory
+m025,Scottish Smoked Salmon,4,savory
+m025,Smashed Avocado,2.95,savory
+m025,Smoked Streaky Bacon,3.5,savory
+m025,Warm Pesto,2,savory
+m025,Whipped Maple Butter,1.75,savory
+m025,Double,5.5,select a size
+m025,Short,8.25,select a size
+m025,Single,2.75,select a size
+m025,Almond,1.75,sweet
+m025,Apple & Cinnamon,2.5,sweet
+m025,Banana,2.25,sweet
+m025,Biscoff Spread,2.5,sweet
+m025,Blueberries,2.5,sweet
+m025,Caramel Sauce,1.75,sweet
+m025,Chantilly Cream,2.25,sweet
+m025,Chocolate Chips,2,sweet
+m025,Chocolate Sauce,1.75,sweet
+m025,Greek Yoghurt,2,sweet
+m025,Maple Syrup,2.75,sweet
+m025,Mascarpone,2.5,sweet
+m025,Meringue Pieces,2,sweet
+m025,Nutella,2.5,sweet
+m025,Oreo Crumb,2,sweet
+m025,Peanut Butter,2.5,sweet
+m025,Raspberries,2.5,sweet
+m025,Raspberry Sauce,1.75,sweet
+m025,Salted Caramel Sauce,1.75,sweet
+m025,Strawberries,2.75,sweet
+m025,Toffee Sauce,1.75,sweet
+m025,White Chocolate Sauce,1.75,sweet
+m028,APPLE FIZZ,4.5,drink
+m028,"DROP BEAR 0.5% CANS (Tropical IPA, New World Lager)",4.25,drink
+m028,ELDERFLOWER SPRITZ,4.5,drink
+m028,"G WYNT Y DDRAIG (Mango 3.4%, Strawberry & Lime 3.4%)",7,drink
+m028,"GETHIN'S CYDER (Original 6%, Penny Farthing 5%)",6.1,drink
+m028,LEMON & PASSIONFRUIT ICED TEA,5,drink
+m028,NO-JITO (Choose from Classic or Blackberry),5,drink
+m028,PEACH ICED TEA,5,drink
+m028,"RED HOG 0% CIDER (Summer Berries, Medium Dry Apple)",5.5,drink
+m028,RIVERSIDE SUNSET,4.5,drink
+m031,Hercules,7.5,Brioche Specials
+m031,The Veggie Fix,8.0,Brioche Specials
+m031,Bacon,2.5,Extras
+m031,Hash browns,2.0,Extras
+m031,Avocado & slow roasted tomatoes on toast,7.5,Specials
+m031,Overnight Oats,5.0,Toast
+m031,Bacon,5.25,main
+m031,Egg & Bacon,5.5,main
+m031,Sausage,5.5,main
+m031,"Sausage, Egg & Bacon",6.0,main
+m031,The Fix,8.5,main
+m031,The Fix Fry,11.0,main
+m031,The Vegan Fix,7.5,main
+m031,The Vegan Fry,11.0,main
+m031,Gluten free bread,0.5,side
+m031,"Jam, marmalade, honey, nutella, peanut extras",0.5,side
+m031,Spiced Grilled Halloumi,2.5,side
+m031,Teacake,2.5,side
+m031,White Bloomer or Multiseed,2.5,side
+m033,Cappuccino,2.5,drink
+m033,Chamomile Tea,2.5,drink
+m033,Coconut Milk,0.5,drink
+m033,Decaf options,0.5,drink
+m033,English Breakfast Tea,2.8,drink
+m033,Flat White,1.3,drink
+m033,Green & Peach Tea,2.5,drink
+m033,Hot Chocolate,2.6,drink
+m033,Latte,2.2,drink
+m033,Oat Milk,0.5,drink
+m033,Peppermint Tea,3.0,drink
+m033,Red Fruits Tea,3.0,drink
+m033,Soy Milk,0.5,drink
+m033,Syrups,0.5,drink
+m035,Banana Fritters,4.0,dessert
+m035,Pineapple Fritters,4.0,dessert
+m035,Battered Sausage,5.5,main
+m035,Beef Chop Suey,7.5,main
+m035,Beef Chow Mein,7.8,main
+m035,Beef Curry,7.5,main
+m035,Beef Fu Yung,7.5,main
+m035,Beef In Peking Sauce,7.5,main
+m035,Beef King Pao,7.5,main
+m035,Beef With Black Bean Sauce,7.5,main
+m035,Beef With Garlic & Chilli Sauce,7.5,main
+m035,Beef With Ginger & Spring Onion,7.5,main
+m035,Beef With Green Pepper,7.5,main
+m035,Beef With Mushrooms,7.5,main
+m035,Beef With Oyster Sauce,7.5,main
+m035,Beef With Szechuan Sauce,7.5,main
+m035,Burgers & Chips,6.0,main
+m035,Char Siu Pork Chop Suey,7.5,main
+m035,Char Siu Pork Chow Mein,7.8,main
+m035,Char Siu Pork Curry,7.5,main
+m035,Char Siu Pork In Peking Sauce,7.5,main
+m035,Char Siu Pork King Pao,7.5,main
+m035,Char Siu Pork With Black Bean Sauce,7.5,main
+m035,Char Siu Pork With Garlic & Chilli Sauce,7.5,main
+m035,Char Siu Pork With Ginger & Spring Onion,7.5,main
+m035,Char Siu Pork With Green Pepper,7.5,main
+m035,Char Siu Pork With Mushrooms,7.5,main
+m035,Char Siu Pork With Oyster Sauce,7.5,main
+m035,Char Siu Pork With Szechuan Sauce,7.5,main
+m035,Chicken & Mushroom Pie,7.5,main
+m035,Chicken & Sweetcorn Pie,7.5,main
+m035,Chicken Chop Suey,7.5,main
+m035,Chicken Chow Mein,7.8,main
+m035,Chicken Curry,7.5,main
+m035,Chicken Fu Yung,7.5,main
+m035,Chicken In Peking Sauce,7.5,main
+m035,Chicken King Pao,7.5,main
+m035,Chicken Omelette,7.5,main
+m035,Chicken With Black Bean Sauce,7.5,main
+m035,Chicken With Garlic & Chilli Sauce,7.5,main
+m035,Chicken With Ginger & Spring Onion,7.5,main
+m035,Chicken With Green Pepper,7.5,main
+m035,Chicken With Mushrooms,7.5,main
+m035,Chicken With Oyster Sauce,7.5,main
+m035,Chicken With Szechuan Sauce,7.5,main
+m035,Duck Chop Suey,8.5,main
+m035,Duck Chow Mein,8.8,main
+m035,Duck Curry,8.5,main
+m035,Duck In Peking Sauce,8.5,main
+m035,Duck King Pao,8.5,main
+m035,Duck With Black Bean Sauce,8.5,main
+m035,Duck With Garlic & Chilli Sauce,8.5,main
+m035,Duck With Ginger & Spring Onion,8.5,main
+m035,Duck With Green Pepper,8.5,main
+m035,Duck With Mushrooms,8.5,main
+m035,Duck With Oyster Sauce,8.5,main
+m035,Fried Chicken,7.0,main
+m035,King Prawn Chop Suey,9.5,main
+m035,King Prawn Chow Mein,9.8,main
+m035,King Prawn Curry,9.5,main
+m035,King Prawn Fu Yung,9.5,main
+m035,King Prawn In Peking Sauce,9.5,main
+m035,King Prawn King Pao,9.5,main
+m035,King Prawn Omelette,9.5,main
+m035,King Prawn With Black Bean Sauce,9.5,main
+m035,King Prawn With Garlic & Chilli Sauce,9.5,main
+m035,King Prawn With Ginger & Spring Onion,9.5,main
+m035,King Prawn With Green Pepper,9.5,main
+m035,King Prawn With Mushrooms,9.5,main
+m035,King Prawn With Oyster Sauce,9.5,main
+m035,King Prawn With Szechuan Sauce,9.5,main
+m035,Minced Beef & Onion Pie,7.5,main
+m035,Mixed Vegetable Curry,7.0,main
+m035,Mixed Vegetable Fu Yung,7.0,main
+m035,Mixed Vegetables With Szechuan Sauce,7.0,main
+m035,Mushroom Fu Yung,7.0,main
+m035,Mushroom Omelette,7.0,main
+m035,Plain Omelette,6.0,main
+m035,Salt & Chilli Chicken,8.5,main
+m035,Salt & Chilli Duck,9.5,main
+m035,Salt & Chilli King Prawns,10.5,main
+m035,Salt & Chilli Mixed Vegetables,7.0,main
+m035,Salt & Chilli Tofu,7.0,main
+m035,Sausage & Chips,5.5,main
+m035,Shrimp Omelette,7.0,main
+m035,Singapore Curry,8.0,main
+m035,Special Curry,9.0,main
+m035,Special Fu Yung,7.5,main
+m035,Special Salt & Chilli Dishes,10.0,main
+m035,Sweet & Sour Chicken Cantonese Style,8.0,main
+m035,Sweet & Sour King Prawn Cantonese Style,9.5,main
+m035,Sweet & Sour Mixed Vegetable,7.5,main
+m035,Sweet & Sour Pork Cantonese Style,8.0,main
+m035,Sweet & Sour Special,9.0,main
+m035,C2 - For Three Persons,45.5,set meal
+m035,A1 - FOR ONE PERSON,14.2,set menu
+m035,A2 - FOR ONE PERSON,14.2,set menu
+m035,B1 - FOR TWO PERSONS,27.5,set menu
+m035,B2 - FOR TWO PERSONS,30.0,set menu
+m035,C1 - FOR THREE PERSONS,41.5,set menu
+m035,Boiled Rice,3.0,side
+m035,Chips,3.0,side
+m035,Curry Sauce,3.0,side
+m035,Egg Fried Rice,3.5,side
+m035,Fried Mixed Vegetables,3.5,side
+m035,Fried Mushrooms,3.0,side
+m035,Fried Onions,3.0,side
+m035,Gravy Sauce,3.0,side
+m035,Prawn Crackers,2.5,side
+m035,Salt & Chilli Chips,4.0,side
+m035,Sweet & Sour Sauce,3.0,side
+m035,Aromatics Chicken,5.5,starter
+m035,Chicken Nuggets,4.8,starter
+m035,Chicken Satay,5.5,starter
+m035,Crispy Aromatic Duck,7.8,starter
+m035,Crispy Chicken Balls,4.8,starter
+m035,Crispy Spring Rolls (V),4.5,starter
+m035,Fried Prawn Crackers,2.5,starter
+m035,Sweet & Sour Sauce,3.8,starter
+m037,Jenever,,drink
+m037,coffee,,drink
+m037,soft drinks,,drink
+m037,tea,,drink
+m037,wine,,drink
+m037,"Platters of meat, cheese",,food
+m039,BRAMBLE,12,COCKTAILS
+m039,ESPRESSO MARTINI,12,COCKTAILS
+m039,MARGARITA,12,COCKTAILS
+m039,MOJITO,12,COCKTAILS
+m039,NEGRONI,12,COCKTAILS
+m039,OLD FASHIONED,12,COCKTAILS
+m039,PORNSTAR MARTINI,12,COCKTAILS
+m039,APEROL SPRITZ,12,SPRITZ
+m039,HUGO SPRITZ,12,SPRITZ
+m039,LIMONCELLO SPRITZ,12,SPRITZ
+m039,PINKY SPRITZ,12,SPRITZ
+m040,"BREW ONE, VIC!",4.0,CASK
+m040,GODIVA,4.0,CASK
+m040,NEW ZEALAND IPA,4.6,CASK
+m040,PLATINUM BLONDE,4.4,CASK
+m040,RICH STOUT,4.2,CASK
+m040,RULE OF THREE,4.0,CASK
+m040,Cider,4.9,KEG
+m040,KALEIDOSCOPE,5.8,KEG
+m040,KELLERBIER,5.2,KEG
+m040,Lager Hell,4.9,KEG
+m040,PALE ALE,5.8,KEG
+m040,WDIA PALE ALE,6.2,KEG
+m041,Pastel de Nata,,dessert
+m041,Americano,,drink
+m041,Cappuccino,,drink
+m041,Chamomile Tea,,drink
+m041,Coconut Milk,0.5,drink
+m041,Cortado,,drink
+m041,Decaf options,0.5,drink
+m041,Double Espresso,,drink
+m041,English Breakfast Tea (decaf available),,drink
+m041,Espresso,,drink
+m041,Flat White,,drink
+m041,Green & Peach Tea,,drink
+m041,Hot Chocolate,,drink
+m041,Latte,,drink
+m041,Oat Milk,0.5,drink
+m041,Peppermint Tea,,drink
+m041,Red Fruits Tea,,drink
+m041,Soy Milk,0.5,drink
+m041,Syrups,0.5,drink
+m042,BIG TASTY BURGER,5.99,burger
+m042,DELUX BURGER,5.99,burger
+m042,MASSIVE BURGER,8.99,burger
+m042,RINGO BURGER,5.99,burger
+m042,XPRESS BURGER,6.99,burger
+m042,BEN & JERRY'S ICE CREAM,2.99,dessert
+m042,CHEESECAKE,4.99,dessert
+m042,FUDGE CAKE,4.99,dessert
+m042,OREO MONO,4.99,dessert
+m042,RED VELVET,4.99,dessert
+m042,TURKISH BAKLAVA,4.99,dessert
+m042,1.5LTR BOTTLE,3.1,drink
+m042,CAN,1.35,drink
+m042,KIDS MEAL 1,5.99,kids meal
+m042,KIDS MEAL 2,5.99,kids meal
+m042,KIDS MEAL 3,5.99,kids meal
+m042,MEAL DEAL 1,22.99,meal deal
+m042,MEAL DEAL 2,26.99,meal deal
+m042,MEAL DEAL 3,29.99,meal deal
+m042,MEAL DEAL 5,16.99,meal deal
+m042,MEAL DEAL 6,7.99,meal deal
+m042,MEAL DEAL 7,15.99,meal deal
+m042,BANANA,,milkshake
+m042,BLUEBERRY BUBBLEGUM,,milkshake
+m042,EXTRA TOPPINGS,1.0,milkshake
+m042,FERRERO ROCHER,,milkshake
+m042,FLAKE,,milkshake
+m042,KINDER,,milkshake
+m042,OREO,,milkshake
+m042,STRAWBERRY,,milkshake
+m042,PARTY MEAL,99.99,party meal
+m042,CALABRESE,8.99,pasta
+m042,CHILLI BEEF PASTA,8.99,pasta
+m042,GREEK STYLE PASTA,8.99,pasta
+m042,PENNE CHICKEN,8.99,pasta
+m042,XPRESS SPECIAL PASTA,8.99,pasta
+m042,CHEESY FRIES,3.99,sides
+m042,CURLY FRIES,3.99,sides
+m042,DIPS,1.2,sides
+m042,FRIES,2.5,sides
+m042,GARLIC MUSHROOM,4.99,sides
+m042,GREEK STYLE SALAD,4.99,sides
+m042,HASH BROWNS 4PCS,3.5,sides
+m042,JALAPEÑO FLAMERS,4.99,sides
+m042,MOZZARELLA STICKS,4.99,sides
+m042,ONION RINGS 10PCS,2.99,sides
+m042,POTATO WEDGES,3.99,sides
+m042,10 NUGGETS,4.99,tasty chicken
+m042,5 HOT WINGS,4.99,tasty chicken
+m042,6 NUGGETS,3.99,tasty chicken
+m042,8 HOT WINGS,6.99,tasty chicken
+m042,CHICKEN POPCORN,4.99,tasty chicken
+m042,CHICKEN STRIPS 3PCS,4.99,tasty chicken
+m042,CHICKEN WRAP,4.99,tasty chicken
+m045,Green Apple,,fruit tea
+m045,Honeydew,,fruit tea
+m045,Lychee,,fruit tea
+m045,Passion,,fruit tea
+m045,Peach,,fruit tea
+m045,Strawberry,,fruit tea
+m045,Brown Sugar,,milk tea
+m045,Jasmine,,milk tea
+m045,Mango,,milk tea
+m045,Matcha,,milk tea
+m045,Mocha,,milk tea
+m045,Rose,,milk tea
+m045,Taro,,milk tea
+m045,Aero Mint,,milkshake
+m045,Bubble Gum,,milkshake
+m045,Chocolate,,milkshake
+m045,Ferrero Rocher,,milkshake
+m045,Kinder Bueno,,milkshake
+m045,Kit Kat,,milkshake
+m045,Lotus Biscoff,,milkshake
+m045,Oreo,,milkshake
+m045,Reese's,,milkshake
+m045,Snickers,,milkshake
+m045,Terry's Orange,,milkshake
+m046,CHEESE FATAYER,5.49,main
+m046,CHICKEN FATAYER,6.49,main
+m046,LAMB FATAYER,6.49,main
+m046,LOADED CHEETOS CHICKEN FLAMIN FRIES,5.49,starter
+m046,LOADED CHICKEN FIERY CHEESEY NACHOS,5.49,starter
+m046,NAWAAB EXPLOSIVE BOX,11.99,starter
+m050,ALMOND CROISSANT,3.4,Pastries
+m050,CROISSANT,3.9,Pastries
+m050,PAIN AU CHOCOLAT,3.9,Pastries
+m050,SCONE,4.0,Pastries
+m050,BELGIAN CHOCOLATE TIFFIN,2.95,Traybakes
+m050,BISCOFF CINNAMON BUN (VEGAN),3.95,Traybakes
+m050,CARROT & PISTACHIO CAKE,4.2,Traybakes
+m050,"CHOCOLATE BROWNIE (GF, VEGAN)",2.95,Traybakes
+m050,EMPIRE BISCUIT,3.5,Traybakes
+m050,PLUM FRANGIPINE TARTS,3.85,Traybakes
+m050,SPICED PEAR AND ALMOND CAKE(GF),3.95,Traybakes
+m050,TRIPLE CHOCOLATE BROWNIE (GF),3.65,Traybakes
+m051,Cheese,2.5,baked potato
+m051,Cheese & Onion,3.0,baked potato
+m051,Extra Cheese,1.0,baked potato
+m051,Extra Meat Toppings,1.0,baked potato
+m051,Extra Vegetable Toppings,0.5,baked potato
+m051,Spicy Chicken,4.0,baked potato
+m051,Spicy Mince,4.0,baked potato
+m051,Tuna Mayonnaise,4.0,baked potato
+m051,Extra,4.9,main
+m051,Fried Onions,5.9,main
+m051,Fried Onions,7.8,main
+m051,Mushrooms,5.9,main
+m051,Mushrooms,7.99,main
+m051,Mushrooms,5.99,main
+m051,Mushrooms,6.0,main
+m051,Mushrooms,7.9,main
+m051,Onions,4.9,main
+m051,"Onions, Mushrooms",3.0,main
+m051,"Onions, Mushrooms",8.9,main
+m051,"Onions, Mushrooms",5.5,main
+m057,Waffle Cones,,cone
+m057,Large,4.3,cone size
+m057,Ocarro,,cone size
+m057,Regular,3.4,cone size
+m057,Almond & Rhubard,,flavour
+m057,Apple & Raspberry,,flavour
+m057,Apple Pie,,flavour
+m057,Banana,,flavour
+m057,Blueberry & Apple Crumble,,flavour
+m057,Boozy Raisin,,flavour
+m057,Chocolate,,flavour
+m057,Chocolate Chip Cookie Dough,,flavour
+m057,Chocolate Orange,,flavour
+m057,Coffee Toffee,,flavour
+m057,Honeycomb,,flavour
+m057,Lemon & Blueberry,,flavour
+m057,Mango,,flavour
+m057,Mango Passionfruit,,flavour
+m057,Mediterranean Vanilla,,flavour
+m057,Mint Choc Chip,,flavour
+m057,Orange & Mango Sorbet,,flavour
+m057,Orange Raspberry,,flavour
+m057,Pineapple,,flavour
+m057,Raspberry Heldel,,flavour
+m057,Raspberry Ripple,,flavour
+m057,Raspberry Sorbet,,flavour
+m057,Salted Butter Caramel,,flavour
+m057,Salted Caramel,,flavour
+m057,Strawberry,,flavour
+m057,Strawberry Cheesecake,,flavour
+m057,Vegan Mango,,flavour
+m057,Vegan Passionfruit,,flavour
+m057,Vegan Raspberry,,flavour
+m057,White Chocolate,,flavour
+m057,Wild Strawberry,,flavour
+m059,Afternoon Tea,,food
+m060,A Sort-of-Chip Barm - Potato Rösti & Fried Eggs on Sourdough (try this with ketchup) (V),8.0,main
+m060,"Balsamic Marinated Seared Bavette Steak, Wild Mushroom & Sage Bruschetta, Fried Hen's Egg, Truffled Oil & Soft Herbs",18.0,main
+m060,Dry Cured Bacon & Fried Free Range Egg Sandwich on Sourdough or Focaccia,8.0,main
+m060,"English Halloumi, Cherry Tomato & Chilli Chutney on Sourdough Toast with Buttered Tenderstem Broccoli, Hot Honey, Fried Hen's Egg, Pink Pickled Shallots, Baby Peppers & Crispy Kale (V)",14.5,main
+m060,"Fennel and Citrus Cured Salmon Benedict, Poached Hen's Eggs, Dill Oil Hollandaise, Pickled Shallots, Crispy Capers, House Focaccia",16.0,main
+m060,French Toast made with Our House Baked Brioche with either:,,main
+m060,"Green Eggs - Free Range Poached Eggs with Crushed Chilli Avocado, Baby Spinach, Coriander Oil, Toasted Seeds on Sourdough Toast (V)",11.25,main
+m060,Mushroom & Fried Free Range Egg Sandwich on [venue] Handmade Focaccia (V),8.0,main
+m060,"Savoury Buttered Brioche, Crispy Spiced Chicken, Chipotle Mayonnaise, Charred Lime, Fried Hen's Eggs, House Slaw, Maple Chilli Dressing",18.0,main
+m060,"Seasonal Berry Compote, Vanilla Mascarpone, Blackberry Purée & Maple Granola (V)",14.0,main
+m060,"Smoked Maple Glazed Bacon Joint Benedict, Poached Hen's Eggs, Chive Hollandaise, Pickled Cucumbers, Crispy Crackling, House Focaccia",14.5,main
+m060,"Streaky Bacon, Blueberries & Maple Syrup",14.0,main
+m060,"Sweetcorn Fritters & Crushed Avocado, Poached Egg, Spiced Sweetcorn Salsa & Red Pepper Ketchup (V) (GF)",14.5,main
+m060,"The [venue] Fry - Free Range Eggs (any way), Dry Cured Back & Streaky Bacon, [venue] Sausage, House Baked Beans, Roasted Mushroom & Tomato, Potato Rösti, Sourdough Toast",14.5,main
+m060,"The [venue] Veggie/Vegan Breakfast - Free Range Eggs (any way) or Vegan Smashed Tofu, Sweetcorn Fritter, House Baked Beans, Smashed Avocado, Roasted Mushrooms & Tomatoes, Potato Rösti, Sourdough Toast (V) (VV)",14.0,main
+m060,"Tropical Overnight Oats with Chia Seeds, Passionfruit Gel, Macerated Pineapple, Fresh Raspberries & Maple Roasted Seeds (VV)",8.0,main
+m060,"[venue] Maple Granola with Seasonal Berry Compote, Blueberry Purée, Yoghurt (V)",8.5,main
+m060,[venue] Sausage & Fried Free Range Egg Sandwich on Sourdough or Focaccia,8.0,main
+m060,"2 Sausage, 2 Bacon, 2 Black Pudding, Chorizo",5.0,side
+m060,"Add ons - 2 Eggs, 2 Rösti, 2 Mushrooms, 2 Tomatoes, 2 Mini Fritters / 3 Avocado / 3.5",,side
+m060,"Fennel and Citrus Cured Salmon, Halloumi",5.0,side
+m060,add Chorizo / Maple Cured Streaky Bacon,4.0,side
+m060,add Streaky Bacon / Chorizo / Fennel and Citrus Cured Salmon,5.0,side
+m062,Margherita Pizza,,main
+m062,Garlic Bread with Cheese,,side
+m063,Bacon Butty,3.5,main
+m063,Bacon and Egg Roll,3.5,main
+m063,Beef,6.0,main
+m063,Beef Lasagne,6.0,main
+m063,Burger,4.0,main
+m063,Cheese Sandwich,3.0,main
+m063,Cheeseburger,4.5,main
+m063,Chicken,6.0,main
+m063,Chicken Salad,5.0,main
+m063,Chicken Sandwich,3.5,main
+m063,Chicken Tikka,6.0,main
+m063,Chilli,4.0,main
+m063,Chilli and Chips,5.5,main
+m063,Chilli and Rice,5.5,main
+m063,Chips and Curry,5.5,main
+m063,Cod Roe,5.5,main
+m063,Curry,4.0,main
+m063,Egg Roll,3.0,main
+m063,Faggot,4.0,main
+m063,Faggots,4.0,main
+m063,Fish,5.5,main
+m063,Fish Butty,4.0,main
+m063,Fish Finger Sandwich,4.0,main
+m063,Fish and Chips,7.5,main
+m063,Full English Breakfast,7.5,main
+m063,Ham Salad,5.0,main
+m063,Ham Sandwich,3.0,main
+m063,Jacket Potato,5.0,main
+m063,Omelette,5.0,main
+m063,Pie,6.0,main
+m063,Pies,6.0,main
+m063,Prawn Salad,5.5,main
+m063,Prawn Sandwich,3.5,main
+m063,Salad Rolls,4.5,main
+m063,Sausage,4.0,main
+m063,Sausage Butty,3.5,main
+m063,Sausage and Egg Roll,3.5,main
+m063,Sausages,4.0,main
+m063,Scampi,7.5,main
+m063,Small English Breakfast,5.5,main
+m063,Special Salad,5.5,main
+m063,Tuna Salad,5.0,main
+m063,Tuna Sandwich,3.0,main
+m063,Bacon,2.0,side
+m063,Beans,2.5,side
+m063,Bread and Butter,1.5,side
+m063,Cheesy Chips,3.5,side
+m063,Chips,2.5,side
+m063,Egg,1.0,side
+m063,Gravy,1.0,side
+m063,Mushrooms,1.5,side
+m063,Peas,2.5,side
+m063,Rice,2.0,side
+m063,Sausage,1.5,side
+m063,Toast,1.5,side
+m066,Bhoona,8.5,popular curries
+m066,Dhansak,,popular curries
+m066,Dopiaza,,popular curries
+m066,Madras,,popular curries
+m066,Patia,,popular curries
+m066,Rogan Josh,,popular curries
+m066,Vindaloo,,popular curries
+m066,Aloo Gobi,,vegetable curries
+m066,Aloo Palak,,vegetable curries
+m066,Masala Channa,7.9,vegetable curries
+m066,Mix Vegetable Curry,,vegetable curries
+m066,Paneer Pardesi,,vegetable curries
+m066,Tarka Daal,,vegetable curries
+m066,Vegetable Bhoona,,vegetable curries
+m066,Vegetable Korma,,vegetable curries
+m067,"Chocolate marquise, cherry sauce",,dessert
+m067,"Christmas pudding, brandy sauce.",,dessert
+m067,"Tropical fruit tart, Mario's salted caramel ice cream.",,dessert
+m067,"Zingy gin torte, Brecon gin syrup, toffee gel & dark chocolate pencil.",,dessert
+m067,"Chargrilled 8oz sirloin steak au poivre, garlic and rosemary parmentier potatoes, watercress.",4.5,main
+m067,"Pan roasted lemon and herb crusted salmon fillet, leek and cockle risotto.",,main
+m067,"Paupiette of Pembrokeshire turkey stuffed with pork, sage and onion sausage meat and cranberry sauce mix, wrapped in streaky smoked bacon served with carrot puree, Christmas vegetables, turkey jus.",,main
+m067,"Slow braised pork belly, creamy mash potato, apple puree, buttered green beans, pork and cider jus.",,main
+m067,"Sweet potato, chestnut & cranberry filo parcel, sautéed sprouts, tomato jus.",,main
+m067,"Welsh cheese board, celery, grape, house chutney and crackers",8.0,side
+m067,"Game and apricot terrine, cranberry chutney, toasted sour dough.",,starter
+m067,"Roasted carrot and sweet potato soup, toasted pumpkin seed, toasted ciabatta.",,starter
+m067,"Smoked salmon pin wheels, lemon poached prawns, rocket and cucumber salad, lime vinaigrette.",,starter
+m067,Walnut and red currant pate. julienne winter vegetable salad. crisp bread,,starter
+m068,ice,,drink
+m070,SHOCKING THURSDAY (8pcs),10.99,main
+m070,SPICY WIGNS DEAL (10pcs),4.99,main
+m070,SPICY WIGNS DEAL (20pcs),9.99,main
+m070,STRIPS WEDNESDAY (10pcs),8.99,main
+m070,USA FAMILY BUCKET (10pcs),27.99,main
+m070,USA FAMILY BUCKET (12pcs),24.0,main
+m070,USA FAMILY BUCKET (14pcs),30.99,main
+m070,USA FAMILY BUCKET (8pcs),20.0,main
+m075,FAMILY MUNCH BOX'D,29.95,main
+m075,HUNGRY MUNCHBOX'D,10.95,main
+m075,KIDS MEAL 1,4.0,main
+m075,KIDS MEAL 2,4.0,main
+m075,KIDS MEAL 3,4.0,main
+m075,LOADED MUNCHBOX'D,15.95,main
+m075,MINI MUNCHBOX'D,8.95,main
+m076,Fibbers Irish Breakfast,14.0,breakfast
+m076,Fried Brioche Bread,12.5,breakfast
+m076,Toasted Sourdough & Eggs,9.5,breakfast
+m076,Biscoff & Bailey's Cheesecake,7.5,dessert
+m076,Chocolate Heaven,,dessert
+m076,Ice Cream,2.0,dessert
+m076,Irish Crumble,7.95,dessert
+m076,Sticky Toffee Pudding,7.5,dessert
+m076,Beef Brisket,,lunch
+m076,Beef Burger,,lunch
+m076,Chicken Burger,,lunch
+m076,Crispy Fried Chicken,,lunch
+m076,Haddock,,lunch
+m076,Beef & Guinness Steak Pie,17.5,main
+m076,Beef Brisket,17.5,main
+m076,Caesar Salad,10.5,main
+m076,Chicken Burger,13.5,main
+m076,Cod,17.5,main
+m076,Fibbers Signature Spice Bag,15.5,main
+m076,Fibbers Smash Burger,13.5,main
+m076,Fibbers Smash Cheese Burger,14.5,main
+m076,Fish & Chips,16.5,main
+m076,Mac (v),15.0,main
+m076,Pork Belly,17.5,main
+m076,Schnitzel,17.5,main
+m076,Steak Fritte,19.5,main
+m076,Tikka,17.5,main
+m076,Vegan Burger,14.5,main
+m076,Vegan Curry (v),14.5,main
+m076,Cajun Fries (v),5.0,side
+m076,Cauliflower Cheese (v),5.5,side
+m076,Cheesy Chips (v),5.0,side
+m076,Dressed Salad (v),4.5,side
+m076,Fries (v),4.5,side
+m076,Loaded Fries,6.5,side
+m076,Mac & Cheese (v),5.5,side
+m076,Onion Rings (v),5.0,side
+m076,Pot of Curry Sauce,3.0,side
+m076,Beef Brisket,10.5,starter
+m076,Chicken Satay,8.5,starter
+m076,Chowder,7.5,starter
+m076,Cockles & Mussels,8.5,starter
+m076,Corn Ribs (v),7.5,starter
+m076,Croquettes,7.5,starter
+m076,Ham Hough,8.5,starter
+m076,Nachos,8.5,starter
+m076,Soup of the Day,5.75,starter
+m076,Spring Rolls,8.5,starter
+m076,Vegan Wings (v),7.5,starter
+m076,Wings,7.5,starter
+m076,Fibbers Sunday Roast,17.5,sunday
+m076,Sides,,sunday
+m076,Vegan Sunday Roast,17.5,sunday
+m078,Strawberry Sando Burger,8.5,dessert
+m079,Lime Soda Large,4.55,Blended Drinks
+m079,Lime Soda Regular,4.0,Blended Drinks
+m079,Lime Soda Small,3.0,Blended Drinks
+m079,Peach & Mango Cooler Large,4.55,Blended Drinks
+m079,Peach & Mango Cooler Regular,4.0,Blended Drinks
+m079,Peach & Mango Cooler Small,3.55,Blended Drinks
+m079,Raspberry & Pomegranate Lemonade Large,3.9,Blended Drinks
+m079,Raspberry & Pomegranate Lemonade Regular,3.5,Blended Drinks
+m079,Raspberry & Pomegranate Lemonade Small,3.0,Blended Drinks
+m079,Rhubarb Lemonade Large,3.95,Blended Drinks
+m079,Rhubarb Lemonade Regular,3.5,Blended Drinks
+m079,Rhubarb Lemonade Small,2.9,Blended Drinks
+m079,Hot Chocolate,3.0,Chocolate
+m079,White Hot Chocolate,3.0,Chocolate
+m079,Caffe Latte,3.2,Coffee
+m079,Caffe Mocha,3.65,Coffee
+m079,Cappuccino,3.1,Coffee
+m079,Espresso - Double,2.6,Coffee
+m079,Macchiato,3.1,Coffee
+m079,Milkshakes Large,4.95,Milkshakes
+m079,Milkshakes Regular,4.4,Milkshakes
+m079,Milkshakes Small,3.8,Milkshakes
+m079,Bottled Water Sparkling,1.5,Soft Drinks
+m079,Bottled Water Still,1.5,Soft Drinks
+m079,Coke,2.5,Soft Drinks
+m079,Diet Coke,2.5,Soft Drinks
+m079,Fruit shoots,1.5,Soft Drinks
+m079,Oasis,2.5,Soft Drinks
+m079,Orange Fanta,2.5,Soft Drinks
+m079,Gingerbread,0.8,Syrup
+m079,Hazelnut,0.8,Syrup
+m079,Marshmallow,0.8,Syrup
+m079,Peanut butter,0.8,Syrup
+m079,Sally Caramel,0.8,Syrup
+m079,Speculoos,0.8,Syrup
+m079,Vanilla,0.8,Syrup
+m079,Special Teas Mug,2.55,Tea
+m079,Welsh Brew Tea Single pot,2.9,Tea
+m079,Welsh Brew Tea Tea for two,3.7,Tea
+m079,Chocolate Sauce,0.5,Toppings
+m079,Nutella,0.5,Toppings
+m079,Sally Caramel Sauce,0.5,Toppings
+m079,amaretto,0.8,Toppings
+m079,marshmallows,0.8,Toppings
+m079,Americano,2.9,coffee
+m079,Espresso,2.2,coffee
+m079,Flat White,3.1,coffee
+m079,Cream,0.7,side
+m079,Flake,0.5,side
+m080,Hot Chocolate,4.75,chocolate & chai
+m080,Karak Chai,4.75,chocolate & chai
+m080,Ultimate Hot Chocolate,5.25,chocolate & chai
+m080,Affogato,5.75,coffee
+m080,Americano,3.75,coffee
+m080,Cafe Bombon,3.5,coffee
+m080,Cafe Latte,4.25,coffee
+m080,Cafe Mocha,4.5,coffee
+m080,Cappuccino,4.25,coffee
+m080,Espresso,2.5,coffee
+m080,Espresso,2.95,coffee
+m080,Flat White,3.95,coffee
+m080,Hot Saffron Latte,5.95,coffee
+m080,Iced Cafe Latte,4.5,coffee
+m080,Iced Pistachio Spanish Latte,5.5,coffee
+m080,Iced Saffron Spanish Latte,5.5,coffee
+m080,Macchiato,2.75,coffee
+m080,Oat milk,0.4,make it yours
+m080,"Vanilla, caramel or hazelnut syrup",0.75,make it yours
+m080,Apple Juice,3.5,soft drinks
+m080,Cola,2.95,soft drinks
+m080,Lemonade,2.95,soft drinks
+m080,Mineral Water,2.5,soft drinks
+m080,Orange Juice,3.5,soft drinks
+m080,Red Bull,3.75,soft drinks
+m080,English Breakfast,3.5,teas & infusions
+m080,Fresh Leaf Mint Tea,3.5,teas & infusions
+m080,Jasmine Green Tea,3.5,teas & infusions
+m080,Lemongrass & Ginger,3.5,teas & infusions
+m080,Peppermint Tea,3.5,teas & infusions
+m080,Supreme Earl Grey,3.5,teas & infusions
+m082,7 UP,1.0,drink
+m082,DIET PEPSI,1.0,drink
+m082,PEPSI,1.0,drink
+m082,RIO,1.0,drink
+m082,RUBICON,1.0,drink
+m082,TANGO,1.0,drink
+m082,WATER,1.0,drink
+m082,BBQ,0.5,sauce
+m082,BBQ,1.0,sauce
+m082,DIPP'D SAUCE,1.0,sauce
+m082,DIPP'D SAUCE,2.0,sauce
+m082,GARLIC MAYO,0.5,sauce
+m082,GARLIC MAYO,1.0,sauce
+m082,GRAVY,1.0,sauce
+m082,GRAVY,2.0,sauce
+m082,HOT CHILLI SAUCE,0.5,sauce
+m082,HOT CHILLI SAUCE,1.0,sauce
+m082,HOUSE SAUCE,1.0,sauce
+m082,HOUSE SAUCE,2.0,sauce
+m082,MAYO OR KETCHUP,0.5,sauce
+m082,MAYO OR KETCHUP,1.0,sauce
+m082,NACHO CHEESE,1.0,sauce
+m082,NACHO CHEESE,2.0,sauce
+m082,CHILLI CHEESE BITES (4PC),2.5,side
+m082,CURLY FRIES,2.95,side
+m082,HALLOUMI STICKS,2.5,side
+m082,HASH BROWNS (3PC),2.5,side
+m082,LARGE FRIES,3.0,side
+m082,MAC N CHEESE (3 PC),2.5,side
+m082,MOZZARELLA STICKS (4PC),2.5,side
+m082,ONION RINGS (6PC),2.5,side
+m082,REGULAR FRIES,2.0,side
+m082,SWEET POTATO FRIES,2.95,side
+m083,APPLE & PLUM CRUMBLE WITH SALTED CARAMEL ICE CREAM.,,dessert
+m083,DESSERT,,dessert
+m083,BALLER,7.5,main
+m083,"BUTTER FRIED SLAB OF BRIOCHE, FRIED CHICKEN, RED ONION PICKLES, HOUSE HOT SAUCE AND GARLIC MAYO.",,main
+m083,CARDIAC ATTACK,,main
+m083,"DOUBLE PATTY, DOUBLE BACON, DOUBLE CHEESE, BURGER SAUCE AND ALL THE FIXINGS.",,main
+m083,"STUFFED FRENCH TOAST w/ BANANA, SALTED CARAMEL, CRUNCHY PEANUT BUTTER & HOT BANANA SYRUP.",,main
+m083,"STUFFED FRENCH TOAST w/ CANDIED BACON, MATURE CHEDDAR AND SOUR CREAM & CHIVE",,main
+m083,SWEET LORD CHEESUS,7.5,main
+m083,TRIPLE DOUBLE,,main
+m083,ROAST TOMATO & BASIL. - SERVED WITH SOURDOUGH,,starter
+m083,SOUP,,starter
+m090,AFTERNOON TEA,14.95,afternoon tea
+m090,ADDITIONAL FILLING,0.9,breakfast
+m090,BIG BREAKFAST,8.05,breakfast
+m090,BIG VEGGIE BREAKFAST,8.05,breakfast
+m090,BREAKFAST ROLL,3.1,breakfast
+m090,TOAST WITH BEANS OR EGG,3.8,breakfast
+m090,TOAST WITH BUTTER OR JAM,2.15,breakfast
+m090,AMERICANO,2.65,drink
+m090,"CANS, WATER, DRINKS FROM",1.65,drink
+m090,CAPPUCCINO,2.95,drink
+m090,CHAI LATTE,3.3,drink
+m090,ESPRESSO,2.4,drink
+m090,FLAT WHITE,2.95,drink
+m090,FLAVOURED SYRUP,0.65,drink
+m090,Go Large,0.55,drink
+m090,HERBAL/SPECIALITY TEA,2.85,drink
+m090,HOT CHOCOLATE,3.3,drink
+m090,ICED COFFEE,3.8,drink
+m090,LATTE,2.95,drink
+m090,MACCHIATO,2.75,drink
+m090,MOCHA,3.25,drink
+m090,TEA,2.5,drink
+m090,MEAT,1.1,extra filling
+m090,VEG OR SALAD,0.65,extra filling
+m090,1 FILLING,3.1,filled roll
+m090,2 FILLINGS,4,filled roll
+m090,ADD SOUP TO ANY SANDWICH FOR,2.2,lunch favourite
+m090,BAKED POTATO WITH 1 FILLING,5.95,lunch favourite
+m090,HOMEMADE SOUP WITH CRUSTY BREAD,3.5,lunch favourite
+m090,MACARONI CHEESE,6.05,lunch favourite
+m090,THE FELLS GOURMET BEEF BURGER,7.15,lunch favourite
+m090,VEGGIE BURGER,7.15,lunch favourite
+m090,DOUBLE SCOOP,3.6,"milkshakes, smoothies, ice cream"
+m090,FRUIT SMOOTHIE,3.95,"milkshakes, smoothies, ice cream"
+m090,ICE CREAM CONES & TUBS:,,"milkshakes, smoothies, ice cream"
+m090,ICE CREAM FLOAT,3.85,"milkshakes, smoothies, ice cream"
+m090,ICE CREAM MILKSHAKE,3.95,"milkshakes, smoothies, ice cream"
+m090,"MARSHMALLOWS, CREAM OR FLAKE",0.5,"milkshakes, smoothies, ice cream"
+m090,SINGLE SCOOP,2.35,"milkshakes, smoothies, ice cream"
+m090,"BACON, LETTUCE & TOMATO",6.15,sandwich
+m090,BRIE & CRANBERRY (ADD BACON £0.90),5.45,sandwich
+m090,"FISH FINGERS ON A BRIOCHE ROLL WITH TOMATO, LETTUCE & TARTARE SAUCE",,sandwich
+m090,"HAGGIS, CHEDDAR CHEESE & CHILLI JAM",6.8,sandwich
+m090,"HONEY ROAST HAM, CHEDDAR & BRANSTON PICKLE",5.45,sandwich
+m090,HUMMUS & ROASTED MEDITERRANEAN VEGETABLES,5.45,sandwich
+m090,"MEXICAN CHICKEN, ROAST VEG, CHEDDAR & LETTUCE",6.15,sandwich
+m090,"TOASTED CLUB SANDWICH - CHICK MAYO, BACON, CHEDDAR, LETTUCE, TOMATO & RED ONION",7.4,sandwich
+m090,TUNA MAYO & MELTED CHEDDAR CHEESE,6.5,sandwich
+m092,Christmas pudding with brandy sauce,,dessert
+m092,Ginger bread cheesecake,,dessert
+m092,Tiramisu,,dessert
+m092,Roast beef,,main
+m092,Roast turkey,,main
+m092,Vegan option,,main
+m092,Parsnip,,side
+m092,Pig in blanket,,side
+m092,Roast potatoes,,side
+m092,Seasonal vegetables,,side
+m092,Stuffing,,side
+m094,AERO MINT COOKIE DOUGH,5.99,cookie dough
+m094,KINDER COOKIE DOUGH,5.99,cookie dough
+m094,LOTUS BISCOFF COOKIE DOUGH,5.99,cookie dough
+m094,MILK CHOC COOKIE DOUGH,4.99,cookie dough
+m094,TERRY'S ORANGE COOKIE DOUGH,5.99,cookie dough
+m094,CARAMEL BISCOFF,5.99,waffles
+m094,CHOCOLATE BROWNIE,4.99,waffles
+m094,COOKIES & CREAM,5.99,waffles
+m094,FANTASTIC FOUR,6.99,waffles
+m094,STRAWBERRY DELIGHT,6.99,waffles
+m094,THE CANADIAN,4.99,waffles
+m103,Upgrade to a milkshake,3.0,drink
+m103,0161 SPICY DIP'D Classic crispy batter'd chicken then dipp'd in the famous Manc spicy dipped,6.49,starter
+m103,1 PIECE,1.95,starter
+m103,12 TENDERS,12.49,starter
+m103,12 WINGS,9.95,starter
+m103,2 PIECE,3.45,starter
+m103,3 TENDERS,4.49,starter
+m103,3 WINGS,2.49,starter
+m103,5 PIECE,5.95,starter
+m103,5 TENDERS,5.95,starter
+m103,5 WINGS,4.95,starter
+m103,6 wings / 4 tenders meal,,starter
+m103,9 TENDERS,9.95,starter
+m103,9 WINGS,7.95,starter
+m103,BBQ'D Classic crispy batter'd chicken then dipp'd in our smoky bbq dip topped with sesame seeds,6.95,starter
+m103,CLASSIC Our classic crispy batter fry'd,5.95,starter
+m103,KPOP'D Classic batter'd chicken dipped in our north Asian Korean dip topped with spring onions and sesame seeds,6.95,starter
+m103,MADRAS MANGO'D Classic crispy batter'd chicken then dipp'd in our homemade south Asian madras / dip. Topped with sesame seeds and garnished with coriander,6.95,starter
+m104,BEEF BUTTY,10.0,main
+m104,"CHEESE, ONION AND ZATAAR PIE",14.0,main
+m104,CHICKEN MUSAKHAN,15,main
+m104,HUMMUS 'YOUR WAY',7.5,main
+m104,SOUP OF THE DAY,7.5,main
+m104,TABOON BREAD,,main
+m104,THE BURGER,14,main
+m104,The Meat,13.5,main
+m104,The Vegan,12.5,main
+m104,The Veggie,12.5,main
+m104,Falafel,5.95,mezze
+m104,Grilled halloumi,4.5,mezze
+m104,Little Hummus,4.5,mezze
+m104,Manakish,4.8,mezze
+m104,Mshat,5.95,mezze
+m104,Olives,3.95,mezze
+m104,Side salad,5.0,mezze
+m104,Spicy harissa potatoes,5.0,mezze
+m104,Warm taboon bread,4.0,mezze
+m104,House fries,4,sides
+m104,Truffle parmesan fries,5,sides
+m104,Zataar fries,4.5,sides
+m104,BAKLAVA FRENCH TOAST,10.5,starter
+m104,BENNIES,,starter
+m104,BREAKFAST MUFFIN,6.5,starter
+m104,BUBBLE AND SQUEAK,8.5,starter
+m104,GRANOLA BOWL,7.0,starter
+m104,HALLOUMI HASH,10.5,starter
+m104,MUM'S LAVA TOAST,6.5,starter
+m104,SHAKSHUKA,9.0,starter
+m104,SHAWARMA HASH,11.5,starter
+m104,SHROOMS ON TOAST,10.5,starter
+m104,STEAK AND EGGS,16.0,starter
+m104,TABOON ROLL,,starter
+m104,TOASTED SOURDOUGH,,starter
+m106,MOODY COW BISTRO AT MOODY MEADOWS,,bistro
+m106,COFFEE BAR,,cafe
+m106,CROSSGATES CAFE,,cafe
+m106,STATION CAFE,,cafe
+m106,THE OWLS NEST,,cafe
+m106,WATERS EDGE CAFE,,cafe
+m106,Teifi Chips,,food
+m106,THE OLD RAILWAY LINE GARDEN CENTRE,,garden centre
+m106,TALYBONT STORES,,stores
+m107,Coffee or Tea with any one of the following Choices.,,Breakfast at [venue]
+m107,"Croissant, Butter And Jam",,Breakfast at [venue]
+m107,Extra Butter 30p,,Breakfast at [venue]
+m107,Only,3.0,Breakfast at [venue]
+m107,Toasted Bagel with Cream Cheese.,,Breakfast at [venue]
+m107,Toasted teacake with Butter and Jam,,Breakfast at [venue]
+m107,With Hot Chocolate,,Breakfast at [venue]
+m107,Extra £1.40,,Cooked Eggs
+m107,Scrambled/Omelette,4.0,Cooked Eggs
+m107,With Cheese,,Cooked Eggs
+m107,5 Pieces served Humous and Pita Bread and salad garnish,4.2,Falafel
+m107,Baked Beans on Toast,3.5,Other Snacks
+m107,Toasted Teacake and butter,1.6,Other Snacks
+m107,"Bun, Bagel, Bread",4.2,Salads
+m107,"Greek Salad with Olives, Peppers, Feta Cheese, Red Onion",,Salads
+m107,Salad with Chopped Herring,6.5,Salads
+m107,Salad with Cottage Cheese,6.5,Salads
+m107,Salad with Egg Mayo,6.0,Salads
+m107,"Salad with Lettuce, Tomato, Cucumber, Coleslaw, CreamCheese, Salad Dressing and Choice",,Salads
+m107,Salad with Smoked Salmon,6.5,Salads
+m107,Salad with Tuna,4.2,Salads
+m107,"Served in a lightly Toasted Bun with Humous, Pickle, Slice of Tomato",5.0,Vegetarian burger
+m107,Vegetarian burger,,Vegetarian burger
+m115,APA,4.4,CASK
+m115,BELMA,3.9,CASK
+m115,CENTENNIAL,4.6,CASK
+m115,GALAXY,4.0,CASK
+m115,HERE AMI JUST WONDERING,4.4,CASK
+m115,PALE,4.1,CASK
+m115,BRITISH LAGER,5.2,KEG
+m115,Cider,4.9,KEG
+m115,HOOP,5.4,KEG
+m115,Lager Hell,4.9,KEG
+m115,SMALL MAN'S WETSUIT,5.0,KEG
+m115,YAKIMA VALLEY,6.2,KEG
+m116,"8oz chargrilled Ribeye steak, chimichurri sauce, dressed watercress & double cooked chips",18.95,[venue] classics
+m116,"Cwrw battered Cod, double cooked chips, mushy peas, tartare sauce, charred lemon",11.0,[venue] classics
+m116,"Portabella burger, sundried tomato pesto, brioche bun, oven baked potato wedges (VG, V)",11.0,[venue] classics
+m116,"Spicy buttermilk chicken, [venue] slaw, double cooked chips",14.0,[venue] classics
+m116,"[venue] Celtic pride Beef burger topped with Cwrw rarebit, streaky bacon with double cooked chips & tomato & chorizo chutney",11.0,[venue] classics
+m116,Corn tortilla with [venue] slaw & mole poblano (V) (VG),10.5,main course
+m116,"Half roasted rainbow carrots, radish & toasted walnut, green goddess dressing",10.5,main course
+m116,"Pan roasted duck breast, celeriac purée, rainbow carrots, english baby potatoes, fondant & red wine reduction",14.5,main course
+m116,"Pan roasted fillet of beef, lemon, tomato salad, celeriac purée, red wine reduction",14.0,main course
+m116,"Pan roasted salmon, samphire, charred lemon, spring onion, dill, tomato & chorizo butter",16.75,main course
+m116,"Baked cucumber & Toasted ciabatta, house chutney, celery sticks, pickled onion, olives (V) (allow 15 mins)",11.75,sharers
+m116,Cheesy Garlic Ciabatta (V),4.95,sharers
+m116,"Toasted ciabatta, mixed olives, balsamic vinegar & olive oil (V)",4.25,sharers
+m116,Welsh Rarebit on toasted ciabatta,4.95,sharers
+m116,"[venue] charcuterie board, selection of cured meats, 4oz iron steak, chimichurri sauce, pickled onions, house chutneys, toasted ciabatta (allow 15 mins)",15.95,sharers
+m116,"Chefs side salad (V,VG)",3.5,side orders
+m116,Cwrw battered onion rings,3.5,side orders
+m116,Double cooked chips,3.0,side orders
+m116,Double cooked chips topped with parmesan & truffle oil,4.95,side orders
+m116,Herb New potatoes (V),3.5,side orders
+m116,[venue] Slaw,3.0,side orders
+m116,[venue] seasonal veg (V),3.5,side orders
+m116,"Ham hock & pea croquettes, spinach purée",5.0,starters
+m116,"Slow roasted tomato & crème fraîche panna cotta, basil oil crumb",6.5,starters
+m116,"Thai red fishcakes, lime yogurt",7.0,starters
+m116,"Warm chicken terrine, beetroot & black pudding, strawberry conserve",7.0,starters
+m116,"Welsh gin & beetroot cured gravlax, avocado mousse, shaved cucumber, dill",6.5,starters
+m116,"Avocado, cucumber, cherry tomato salad, balsamic glaze (V,VG)",11.0,summer salads
+m116,"Half roasted rainbow carrots, radish & toasted walnut, green goddess dressing",11.5,summer salads
+m116,"Melon, Parma ham & mozzarella with mint dressing",16.95,summer salads
+m116,"Melon, Parma ham & mozzarella with mint dressing",11.0,summer salads
+m118,1 PIECE CHICKEN,1.9,chicken and wings
+m118,12 PIECE HOT WINGS,10.5,chicken and wings
+m118,3 MINI BONELESS,2.99,chicken and wings
+m118,3 PIECE CHICKEN,5.9,chicken and wings
+m118,3 PIECE HOT WINGS,2.5,chicken and wings
+m118,4 MINI BONELESS,3.99,chicken and wings
+m118,5 NUGGETS (South Indian Flavoured),3.5,chicken and wings
+m118,6 PIECE HOT WINGS,4.8,chicken and wings
+m118,"3 MINI BONELESS, FRIES AND DRINK",5.99,combos
+m118,3 PIECE CHICKEN AND FRIES,6.99,combos
+m118,"3 PIECE CHICKEN, FRIES AND DRINK",7.99,combos
+m118,3 PIECE HOTWINGS AND FRIES,2.99,combos
+m118,"5 NUGGETS, FRIES AND DRINK",5.5,combos
+m118,"6 PIECE HOTWINGS, FRIES AND DRINK",6.5,combos
+m118,"10 PIECE CHICKEN, 15 HOTWINGS, 4 FRIES AND 2 BOTTLE OF DRINKS",41.99,sharing combos
+m118,"10 PIECE CHICKEN, 4 FRIES AND BOTTLE OF DRINK",22.5,sharing combos
+m118,"12 HOTWINGS, 2 FRIES AND 2 DRINKS",12.5,sharing combos
+m118,"6 PIECE CHICKEN, 12 HOTWINGS, 4 FRIES AND BOTTLE OF DRINKS",26.5,sharing combos
+m118,"6 PIECE CHICKEN, 2 FRIES AND BOTTLE OF DRINK",15.5,sharing combos
+m122,Chicken Karahi (per Kg),20.0,main
+m122,Chicken Tomato Karahi (per Kg),25.0,main
+m122,Lamb Boneless Karahi (per Kg),30.0,main
+m122,Lamb Butter Karahi (per Kg),30.0,main
+m122,Lamb Chilli Karahi (per Kg),30.0,main
+m122,Lamb Karahi (per Kg),26.0,main
+m122,Lamb Tomato Karahi (per Kg),30.0,main
+m122,Lamb Zatooni Karahi (per Kg),32.0,main
+m124,"Brandenburg Dresden, Frankfurt on-Oder Jena Karl-Marx Stadt, Leipzig, Potsdam",,beer
+m124,De La Maison,3.5,beer
+m124,"Frankfurt-on-Main Aachen Bonn Cologne Duisburg, Essen Wuppertal Coblenz Trier, Worms",,beer
+m124,"Freiburg-im-Breisgau Heidelberg Mannheim, Ulim Augsburg Nuremberg, Regensburg (Ratisbon), Würzburg",,beer
+m124,Lübeck,,beer
+m126,Pineapple Fritter,0.8,dessert
+m126,330ml Cans,1.0,drink
+m126,500ml Bottles,1.3,drink
+m126,Cartons,0.8,drink
+m126,"Chocolate, Banana, Strawberry",1.4,drink
+m126,Coffee,1.0,drink
+m126,Large Bottles,2.0,drink
+m126,Merry Mates,0.6,drink
+m126,Milkshakes,1.2,drink
+m126,Mineral Water,0.8,drink
+m126,Slush Puppy Large,1.4,drink
+m126,Slush Puppy Small,1.2,drink
+m126,Tea,0.8,drink
+m126,1/4 Chicken,3.3,main
+m126,Battered Jumbo,1.5,main
+m126,Battered Small,1.0,main
+m126,Beefburger no roll,1.2,main
+m126,Burger in Batter no roll,1.1,main
+m126,Chicken Curry,2.8,main
+m126,Chicken Nuggets x8,3.0,main
+m126,Cod Bite,1.1,main
+m126,Cod Roe,0.8,main
+m126,Fish Cakes,1.1,main
+m126,Haddock,4.4,main
+m126,Hot Dogs,2.4,main
+m126,Jumbo Sausage,1.5,main
+m126,Large Cod,4.4,main
+m126,Plaice,4.4,main
+m126,Savaloy,1.5,main
+m126,Scampi,3.0,main
+m126,Small Cod,3.8,main
+m126,Small Sausage,1.0,main
+m126,Veggie Burger (not in roll),1.2,main
+m126,Veggie Cheese Burger,2.3,main
+m126,Beef & Onion,2.2,pie
+m126,Cheese & Onion Pasty,1.9,pie
+m126,Chicken & Mushroom,2.2,pie
+m126,Corned Beef Pasty,1.9,pie
+m126,Cornish Pasty,1.9,pie
+m126,Sausage Rolls,1.4,pie
+m126,Steak & Kidney,2.2,pie
+m126,Cheese & Chips,2.8,side
+m126,Chip Roll,2.4,side
+m126,Cone of Chips,1.6,side
+m126,Large Chips,2.4,side
+m126,Pancake Rolls,1.2,side
+m126,Small Chips,1.8,side
+m131,American Waffle,4.95,dessert
+m131,Brownie,4.95,dessert
+m131,Cookie Dough,4.75,dessert
+m131,French Toast,4.95,dessert
+m131,Heaven's Chocolate Orange,10.95,dessert
+m131,I'll Have What She's Having,9.75,dessert
+m131,Lotus Biscoff,8.75,dessert
+m131,Lotus Biscoff,8.25,dessert
+m131,Pudding Cake,4.75,dessert
+m131,Royale,9.75,dessert
+m131,Saffron,9.25,dessert
+m131,"Vanilla, Pistachio & Rose",8.5,dessert
+m131,"White Chocolate, Raspberry & Coconut",9.75,dessert
+m133,BEETROOT AVOCADO TOAST,10.0,brunch
+m133,EGGS BENEDICT,9.99,brunch
+m133,EGGS BENEDICT BACON,,brunch
+m133,EGGS BENEDICT SMOKED SALMON,11.99,brunch
+m133,GOATS CHEESE & BEET SALAD,7.99,brunch
+m133,IT'S A WRAP,10.99,brunch
+m133,OVOS ROTOS,9.99,brunch
+m133,SCRAMBLED EGGS,8.99,brunch
+m133,TH3 GUYS BREAKFAST,12.99,brunch
+m133,THREE EGG OMELETTE,9.99,brunch
+m133,VEGGIE BREAKFAST,13.5,brunch
+m133,CLASSIC TOMATO,6.99,bruschetta
+m133,CREAM CHEESE & SALMON,7.99,bruschetta
+m133,GOATS CHEESE & PEAR,8.5,bruschetta
+m133,MIX IT UP,8.99,bruschetta
+m133,SMASHED AVOCADO,7.5,bruschetta
+m133,CAJUN CHICKEN BURGER,12,from the grill
+m133,STEAK & EGGS,15,from the grill
+m133,TH3 GUYS STEAK,12,from the grill
+m133,Mixed salad,3.99,sides
+m133,Skinny fries,3.5,sides
+m133,Tuna Pate or beet hummus w/ toast,4.5,sides
+m133,PANCAKE STACKS,8.99,something sweet
+m133,RABANADAS,9.99,something sweet
+m133,STUFFED CROISSANTS,2.99,something sweet
+m133,YOGHURT & ACAI BOWL,8.99,something sweet
+m133,CHICKEN MELT,7,tostas
+m133,TOMATO & MOZZARELLA,7,tostas
+m133,TOSTA MISTA,6,tostas
+m133,TUNA MELT,6,tostas
+m137,CHERRY ICED LATTE,4.5,COFFEE
+m137,COLD BREW,3.8,COFFEE
+m137,ESPRESSO TONIC,4.2,COFFEE
+m137,SALTED MAPLE LATTE,4.5,COFFEE
+m137,ICED TEA,4.0,ICED TEA
+m137,PEACH ICED TEA,4.5,ICED TEA
+m137,STRAWBERRY ICED TEA,4.5,ICED TEA
+m137,ICED CHERRY MATCHA LATTE,5.0,MATCHA
+m137,ICED STRAWBERRY MATCHA LATTE,5.0,MATCHA
+m137,MATCHA LEMONADE,4.5,MATCHA
+m137,PEACH MATCHA LEMONADE,5.0,MATCHA
+m137,STRAWBERRY MATCHA LEMONADE,5.0,MATCHA
+m137,BLACKBERRY & BLUEBERRY,4.5,SMOOTHIES
+m137,MANGO & PASSIONFRUIT,4.5,SMOOTHIES
+m137,SUMMER FRUITS,4.5,SMOOTHIES
+m138,Emma & The,,live music
+m138,The Shiverin' Sheiks,,live music
+m141,CANS,2.0,drink
+m141,WATER,1.5,drink
+m141,'TIJ' CHICKEN TENDERS,8.0,side
+m141,ADD side of PARMESAN FRIES,3.5,side
+m141,ARANCINI AL RAGU,7.0,side
+m141,ARANCINI AL SPINACI,7.0,side
+m141,CARBO TENDERS,9.0,side
+m141,CRISPY ITALIAN RAVIOLI,7.5,side
+m141,MAC & CHEESE BITES,6.5,side
+m141,MOZZA STICKS,6.0,side
+m142,Americano / 2.40,,drink
+m142,Blackcurrant,,drink
+m142,Cortado,2.8,drink
+m142,Dunham Masala Chai,,drink
+m142,"Espresso, Americano",2.6,drink
+m142,Fresh Brew Filter,2.6,drink
+m142,Homemade Lemonade,,drink
+m142,"Hot Chocolate, Chai Latte",3.2,drink
+m142,Irish Cream Cherry Coven,,drink
+m142,"Latte, Cappuccino, Flat White",3,drink
+m142,Lemon & Ginger,,drink
+m142,Mango,,drink
+m142,Pepermint Wellness,,drink
+m142,Peppermint,,drink
+m142,Pour Filter,,drink
+m142,Red Latte,3,drink
+m142,Rooibos,,drink
+m142,Rooibos Spiced Punch,,drink
+m142,Sencha Green,,drink
+m142,Spiced Chai,,drink
+m142,Cream Cheese,,food
+m142,Smoked Salmon,,food
+m142,Breakfast,,meal_time
+m143,Alice's Clotted Cream Tea,12.95,afternoon tea
+m143,Mad Hatter Kids Tea,6.95,afternoon tea
+m143,The Queen of Hearts Tea,12.95,afternoon tea
+m143,"Bacon, Chips & Beans (GFO)",6.95,children's
+m143,"Bacon, Sausage, Egg Beans & Toast",5.5,children's
+m143,Character Lunch Box (GFO),5.95,children's
+m143,Crumpets with butter,2.75,children's
+m143,"Goujon Fish Fingers, Chips & Beans (GFO)",5.95,children's
+m143,Homemade Pie of the day,6.5,children's
+m143,Mini Breakfast (GFO) (under 16 years only),4.95,children's
+m143,"Pork Sausages, Chips & Beans (GFO)",5.5,children's
+m143,Sandwiches / Toastie (GFO),4.5,children's
+m143,Fentimans,2.7,cold drinks
+m143,Americano,2.1,drink
+m143,Bottled Drinks,2.4,drink
+m143,Cappuccino,2.1,drink
+m143,Delux Shake,4.5,drink
+m143,Espresso,1.9,drink
+m143,Flat White,2.1,drink
+m143,Fresh Orange or Apple Juice,1.8,drink
+m143,Fruit Shoots,1.5,drink
+m143,Hot Chocolate,2.4,drink
+m143,Ice Cream Milkshakes,3.5,drink
+m143,Iced Coffees,2.95,drink
+m143,Latte,1.9,drink
+m143,Breakfast Tea,2.65,drinks
+m143,Flavoured Syrups,2.2,drinks
+m143,Fruit Teas,,drinks
+m143,Mocha,1.9,drinks
+m143,Soya Milk / Almond Milk,2.2,drinks
+m143,BBQ Chicken & Bacon Melt,9.5,main
+m143,Cod 'n' Chips,8.95,main
+m143,Healthy Salad,8.5,main
+m143,Lemon Tree Homemade Pie,9.95,main
+m143,Simple Classics,8.75,main
+m144,"Cakes, Scones, Tea Cakes & Pastries available daily",,dessert
+m144,Double Scoop Ice Cream Cone or Tub,4.35,dessert
+m144,Fruit Smoothie,4.25,dessert
+m144,Ice Cream Float,4.1,dessert
+m144,Ice Cream Milkshake,4.1,dessert
+m144,Ice Cream Sundae,5.95,dessert
+m144,"Marshmallows, Whipped Cream, Flake Sauce & Sprinkles",0.5,dessert
+m144,Single Scoop Ice Cream Cone or Tub,2.85,dessert
+m144,Americano,2.95,drink
+m144,Apple or Orange Carton,1.65,drink
+m144,Babyccino,1.5,drink
+m144,Cappuccino,3.35,drink
+m144,Capri Sun,1.7,drink
+m144,Chai Tea Latte,3.55,drink
+m144,Cortado,2.95,drink
+m144,Cream,0.5,drink
+m144,"Decaf Coffee, Decaf Tea & Skimmed Milk available.",,drink
+m144,Espresso,2.65,drink
+m144,Extra Shot,0.55,drink
+m144,Flat White,3.45,drink
+m144,Flavoured Syrups,0.65,drink
+m144,Glass Breakfast Juice,1.95,drink
+m144,Go Large,0.55,drink
+m144,Herbal Tea,3.0,drink
+m144,Hot Chocolate,3.5,drink
+m144,Iced Coffee,3.85,drink
+m144,Kids Hot Chocolate,2.65,drink
+m144,Latte,3.35,drink
+m144,Machiatto,2.95,drink
+m144,Marshmallows,0.5,drink
+m144,Mineral Water,2.4,drink
+m144,Mocha,3.5,drink
+m144,Oasis,2.4,drink
+m144,San Pellegrino Cans,2.5,drink
+m144,Simply Fruity,1.7,drink
+m144,Soft Drink Cans,2.3,drink
+m144,Soya or Oat Milk,0.45,drink
+m144,Tea,2.75,drink
+m144,Filled Breakfast Rolls,3.25,main
+m144,Large Bavarian Croissant,4.15,main
+m144,Pot of Tea or Regular Coffee,17.5,main
+m144,The Fells Full Scottish,9.9,main
+m144,The Fells Veggie Breakfast,9.9,main
+m144,Toasted Teacake,3.05,main
+m144,White or Brown Italian Bloomer Toast,3.1,main
+m144,Cooked Chicken Pieces,2.35,side
+m144,Doggiccino,0.85,side
+m144,Square Sausage,1.2,side
+m144,Water & Biscuits,,side
+m145,Buffalo & Blue Cheese,10.0,main
+m145,Double Smash Angus Burger,12.5,main
+m145,Milk Fried Chicken Burger,8.5,main
+m145,Smash Angus Burger,10.5,main
+m145,Chicken Nuggets,4.5,side
+m145,Hot n Spicy Chicken,4.5,side
+m145,Salted Fries,4.5,side
+m145,Southern Fried Chicken,4.5,side
+m148,AMERICANO,2.7,coffee
+m148,CAPPUCCINO,3.0,coffee
+m148,CAPPUCCINO,3.2,coffee
+m148,DOUBLE ESPRESSO,1.5,coffee
+m148,FLAT WHITE,2.8,coffee
+m148,GOAT MILK,0.3,coffee
+m148,HOT CHOCOLATE,3.0,coffee
+m148,LATTE,3.0,coffee
+m148,LATTE,2.9,coffee
+m148,MOCHA,3.2,coffee
+m148,SYRUP,0.7,coffee
+m148,Iced Chai,3.7,drink
+m148,Iced Chocolate,3.8,drink
+m148,Iced Coffee,3.7,drink
+m148,Iced Dirty Chai,4.2,drink
+m148,Iced Mocha,4.1,drink
+m148,Cheese & onion,,main
+m148,Ham & Cheese,,main
+m148,Sausage bap with brown sauce,,main
+m148,APPLE OR CRANBERRY,2.5,soft drinks
+m148,COKE,1.5,soft drinks
+m148,DIET COKE,1.5,soft drinks
+m148,FANTA SPRITE,1.5,soft drinks
+m148,FRUIT JUICE,1.8,soft drinks
+m148,"LEMONADE, RASPBERRY, MANGO, ELDERFLOWER",2.5,soft drinks
+m148,SPARKLING WATER,2.0,soft drinks
+m148,CAMOMILE,,tea
+m148,EARL GREY,,tea
+m148,ENGLISH BREAKFAST,,tea
+m148,LEMON & GINGER,,tea
+m148,MIXED BERRIES,,tea
+m148,PEPPERMINT,,tea
+m148,TEA,2.5,tea
+m148,GOAT'S CHEESE SUNDRIED TOMS & GARLIC MAYO,,toasties
+m153,Chargha,9.0,starter
+m153,Deghi Chargha,8.0,starter
+m153,Lahori Fish (per KG) on the Bone,20.0,starter
+m157,Cappuccino,2.9,drink
+m157,Coffee (cup),2.7,drink
+m157,Coffee (mug),3.2,drink
+m157,Coke/Diet Coke,2.2,drink
+m157,Espresso,2.8,drink
+m157,Fanta,2.2,drink
+m157,Hot Chocolate,2.8,drink
+m157,Latte,2.8,drink
+m157,Milk,2.4,drink
+m157,Milkshake,2.5,drink
+m157,Orange Juice,2.2,drink
+m157,Pot of Tea for one,2.8,drink
+m157,Slush (large),3.2,drink
+m157,Slush (small),2.9,drink
+m157,Sparkling/Still Water,2.2,drink
+m157,Sprite,2.2,drink
+m157,"Strawberry, Banana or Chocolate",,drink
+m157,Burger & Chips,8.3,main
+m157,Chips,8.5,main
+m157,Chips,8.2,main
+m157,Chips,9.0,main
+m157,Chips,9.3,main
+m157,Chips with salad and mayo,8.0,main
+m157,Fish & Chips,10.9,main
+m157,Fish & Peas,12.4,main
+m157,Fish & Peas,12.0,main
+m157,Fish & Peas,9.6,main
+m157,Fish & Peas,10.9,main
+m157,"Fish, Chips & Peas",12.4,main
+m157,"Fish, Chips, Crumbs, Chips & Peas",12.4,main
+m157,"Fish, Chips, Peas",9.5,main
+m157,Mini Fillets,7.0,main
+m157,Beans,8.1,side
+m157,Chips & Beans,9.0,side
+m157,Peas,8.4,side
+m158,Add a flavour syrup,0.5,drink
+m158,Americano,2.0,drink
+m158,Babyccino,1.2,drink
+m158,"Bottle Green: Elderflower, Cox's Apple, Fentimans: Victorian Lemonade, Curiosity Cola, Dandelion & Burdocks, Ginger Beer",1.4,drink
+m158,Bottles,,drink
+m158,Cans,,drink
+m158,Cappuccino,2.4,drink
+m158,Chocolate,2.5,drink
+m158,"Coke, Diet Coke, Sprite, apple/orange Tango",1.4,drink
+m158,Decaffeinated tea,2.0,drink
+m158,Deluxe hot chocolate,3.5,drink
+m158,Espresso,1.8,drink
+m158,"Everyday Brew, Earl Grey, Chamomile Flowers, Green Tea with Mint, Lemon & Ginger, Peppermint Leaves, Chai Tea, Superfruit",2.2,drink
+m158,Extra shot of espresso,,drink
+m158,Flat white,2.2,drink
+m158,Frappuccino,4.0,drink
+m158,Hot chocolate,2.8,drink
+m158,J20,2.2,drink
+m158,Latte,2.4,drink
+m158,Mocha,2.4,drink
+m158,Pot of tea for one,1.8,drink
+m158,"Still, sparkling & flavoured",1.4,drink
+m158,Teapigs.,,drink
+m158,Water,,drink
+m159,Lindemans Apple,,drink
+m159,Lindemans Cassis,,drink
+m159,Lindemans Cuvee Rene Kriek,,drink
+m159,Lindemans Cuvee Rene Oude Gueuze,,drink
+m159,Lindemans Framboise,13.5,drink
+m159,Lindemans Kriek,,drink
+m159,Lindemans Pecheresse,13.5,drink
+m159,Petrus,,drink
+m162,"""Salacious & Clandestine""",,drink
+m162,Incognito,11,drink
+m163,Beef In Black Pepper Sauce,,main
+m163,Beef with Green Pepper In Blackbean Sauce,,main
+m163,Char Slu (Roast Pork),,main
+m163,Chicken Curry,,main
+m163,Chicken In Hot & Spicy Sauce,,main
+m163,Chicken Sweet & Sour,,main
+m163,Deep Fried Crispy Chicken In Chilli Sauce,,main
+m163,Deep Fried Crispy Shredded Beef In Chilli Sauce,,main
+m163,Duck In Cantonese Sauce,,main
+m163,King Prawn In Hot & Spicy Sauce,,main
+m163,King Prawn with Broccoll In Oyster Sauce,,main
+m163,Kung Po Sauce,,main
+m163,Special In Cantonese Sauce,,main
+m163,Special In Garlic Sauce,,main
+m163,Special In Hot & Spicy Sauce,,main
+m163,Special In Satay Sauce,,main
+m163,Sweet & Sour Chicken,,main
+m163,Set Meal A Min. For 2 Persons,19.8,set meal
+m163,Set Meal B Min. For 2 Persons,28.0,set meal
+m163,Set Meal C Min. For 2 Persons,30.0,set meal
+m163,Chow Fried Rice,,side
+m163,Egg Fried Rice or Chips,,side
+m163,Young Chow Fried Rice,,side
+m163,1/4 Crispy Duck with Pancakes,,starter
+m163,Barbecued Spare Ribs with Sauce,,starter
+m163,Chicken & Sweet Corn Soup,,starter
+m163,Chicken Spring Rolls,,starter
+m163,Hot & Sour Soup,,starter
+m163,Prawn Toast & Seaweed,,starter
+m163,Salt & Pepper Chicken,,starter
+m163,Salt & Pepper Chicken Wings,,starter
+m165,Biscoff Latte,4.5,coffee
+m165,Espresso,3.3,coffee
+m165,Hot Chocolate,3.5,coffee
+m165,Salted Caramel Latte,4.5,coffee
+m165,Americano,3.0,drink
+m165,Cappuccino,3.5,drink
+m165,Cortado,3.4,drink
+m165,Flat white,3.5,drink
+m165,Latte,3.5,drink
+m165,Mocha,4.0,drink
+m165,Tea,3.0,drink
+m165,Blueberry Matcha,4.8,matcha
+m165,Matcha,4.0,matcha
+m165,Salted pistachio and Vanilla,4.5,matcha
+m165,Strawberry and White chocolate,4.5,matcha
+m169,BIG CHEESY NACHOS (V),11.0,appetizer
+m169,BUFFALO CAULIFLOWER (VG),7.0,appetizer
+m169,BUTTERMILK FRIED CHICKEN,,appetizer
+m169,CRISPY PRAWNS,9.5,appetizer
+m169,GARLIC PIZZA BREAD (VG),5.5,appetizer
+m169,JALAPEÑO POPPERS (V),5.5,appetizer
+m169,LOADED POTATO SKINS (V),8.5,appetizer
+m169,PRETZEL BITES (V),5.0,appetizer
+m169,FIFTY STATE BRUNCH,17.0,brunch
+m169,VEGGIE BRUNCH (V),14.25,brunch
+m169,WEST COAST AVO TOAST (V),12.0,brunch
+m169,ALL AMERICAN BURGER,16.25,burger/sandwich
+m169,CRISPY C.L.B SANDWICH,17.55,burger/sandwich
+m169,FABLE BURGER (VG),16.25,burger/sandwich
+m169,MAC & CHEESE BURGER (V),17.25,burger/sandwich
+m169,NY PASTRAMI SANDWICH,17.55,burger/sandwich
+m169,PHILLY CHEESESTEAK PO BOY,18.25,burger/sandwich
+m169,SOUTHERN CHICKEN STACK,16.8,burger/sandwich
+m169,TEXAN BEEF,17.8,burger/sandwich
+m169,BBQ CHICKEN,16.3,chicken/ribs
+m169,BUFFALO CHICKEN & WAFFLES,15.8,chicken/ribs
+m169,HALF RACK OF RIBS,19.25,chicken/ribs
+m169,CHEESE & TOMATO PIZZA (V),7.0,kids menu
+m169,CHICKEN SALAD (NG),7.0,kids menu
+m169,"CHICKEN, RICE & BROCCOLI (NG)",7.0,kids menu
+m169,KIDS BEEF BURGER,7.0,kids menu
+m169,KIDS MUSHROOM BURGER (VG),7.0,kids menu
+m169,MAC & CHEESE (V),7.0,kids menu
+m169,"SALMON, RICE & BROCCOLI (NG)",7.0,kids menu
+m169,CAJUN BLACKENED SALMON (NG),19.0,main
+m169,COBB(ISH) SALAD (V)(NG),11.3,main
+m169,FLORIDA SALAD (VG)(NG),11.0,main
+m169,HOUSE-MADE FISH & CHIPS,17.25,main
+m169,JAMBALAYA,14.8,main
+m169,MAC & CHEESE (V),11.3,main
+m169,SANFORDS LOADED DOG,16.25,main
+m169,AMERICAN HOT,14.8,pizza
+m169,BBQ CHICKEN,14.8,pizza
+m169,CHICKEN & MUSHROOM,14.8,pizza
+m169,CLASSIC CHEESE (V),13.3,pizza
+m169,MUSHROOM FEAST (VG),14.1,pizza
+m172,Alice's Clotted Cream Tea,,afternoon tea
+m172,Mad Hatter Kids Tea,7.95,afternoon tea
+m172,The Queen of Hearts Tea,14.95,afternoon tea
+m172,Americano,1.9,drink
+m172,Bottled Drinks,2.5,drink
+m172,Breakfast Tea,2.4,drink
+m172,Cappuccino,2.1,drink
+m172,Delux Shake,4.75,drink
+m172,Espresso,1.9,drink
+m172,Fentiman's,2.95,drink
+m172,Flat White,2.1,drink
+m172,Flavoured Syrups,,drink
+m172,Fresh Orange or Apple Juice,2.2,drink
+m172,Fruit Shoots,1.75,drink
+m172,Fruit Teas,2.85,drink
+m172,Hot Chocolate,2.6,drink
+m172,Ice Cream Milkshakes,3.95,drink
+m172,Iced Coffees,3.5,drink
+m172,Latte,2.8,drink
+m172,Mocha,,drink
+m172,Soya Milk / Almond Milk / Oat Milk,,drink
+m174,Hulk Smash!,8.0,main
+m174,Kingsway Karbonara,8.0,main
+m174,Return of the Mac,8.0,main
+m174,The Godfather,8.0,main
+m174,The Simple One,8.0,main
+m176,"Apple & Cinnamon Crumble, Ice-Cream or Pouring Cream",7.95,dessert
+m176,"Dark Cherry Bakewell, Fruit Compote, Ice-Cream",7.95,dessert
+m176,"Sticky Toffee Pudding, Toffee Sauce, Ice-Cream",7.95,dessert
+m176,"Strawberry and white chocolate Brulé, fruit, shortbread",7.95,dessert
+m176,"Crispy Buffalo Chicken Wrap, Salad, Crispy Onions, Garlic & Herb Ranch Sauce, Fries",17.0,main
+m176,"Honey Glazed Bacon Chop, Peppercorn Sauce, Savoy Cabbage, Chunky Chips, Fried Egg",18.0,main
+m176,"Pan seared salmon, asparagus & pea risotto, herb oil",18.0,main
+m176,"[venue] fish pie, herb crumb, green vegetable medley",18.5,main
+m176,"Chicken Tenders, Salad, Garlic & Herb Ranch",7.95,starter
+m176,"Pesto Wild Mushrooms, Toasted Sourdough",7.95,starter
+m176,"Prawn Salad, Gem Lettuce, Marie Rose Sauce, Cucumber Ribbon",7.95,starter
+m176,"Soup Of the Day, Rustic Bread",7.95,starter
+m177,Crispy Sesame Chicken Salad,16.5,salad
+m177,"Feta, Olive & Sun Blush Tomatoes Salad",12.0,salad
+m177,"Harissa Spiced Halloumi, & Chickpea Salad",15.0,salad
+m177,"King Prawn, Chorizo & Avocado Salad",16.95,salad
+m177,Teriyaki Beef Salad,16.5,salad
+m177,Chicken & Bacon Mayonnaise Baguette,12.5,sandwich
+m177,Lancashire Cheese,9.2,sandwich
+m177,North Atlantic Prawn & Marie Rose,10.95,sandwich
+m177,Pulled Beef Brisket,10.5,sandwich
+m177,Tuna Crunch,9.75,sandwich
+m177,Vegan Sandwich,9.75,sandwich
+m177,Add Soup to any Sandwich,3.5,side
+m177,Asparagus & Chorizo,7.95,starter
+m177,Baked King Prawns,8.95,starter
+m177,"Carrot, Cauliflower & Red Onion Bhaji",7.95,starter
+m177,Chicken Liver Parfait,7.95,starter
+m177,Crispy Salt & Pepper Chicken Wings,7.95,starter
+m177,Goats Cheese Crotin,7.5,starter
+m177,Roast Mutton Crispy Pork Belly,7.95,starter
+m177,"Salmon, Haddock & Prawn Thai Style Fishcake",8.5,starter
+m177,Soup of the Day,7.5,starter
+m177,"Sun Blush Tomato, Avocado & Red Onion Bruschetta",7.5,starter
+m178,Affogato,3.5,drink
+m178,Latte,2.7,drink
+m183,Cake,1.6,dessert
+m183,Beef & Mushroom Pie,2.5,main
+m183,Beef & Onion Pie,4.6,main
+m183,Beef Omelette,7.1,main
+m183,Beef Pasty,2.3,main
+m183,Beef in Peking Sauce,7.3,main
+m183,Beef in Szechuan Sauce,7.3,main
+m183,Cheese Omelette,7.1,main
+m183,Chicken & Kidney Pie,2.5,main
+m183,Chicken Batter,2.5,main
+m183,Chicken Omelette,7.1,main
+m183,Chicken Wings,5.0,main
+m183,Chicken in Peking Sauce,7.3,main
+m183,Chicken in Szechuan Sauce,7.0,main
+m183,Crispy Duck,6.4,main
+m183,King Prawn,7.0,main
+m183,King Prawn in Peking Sauce,7.0,main
+m183,King Prawn in Szechuan Sauce,7.0,main
+m183,Mushroom Omelette,6.2,main
+m183,Omelette,7.4,main
+m183,Peking Duck,7.0,main
+m183,Plain Omelette,6.5,main
+m183,Prawn Omelette,7.1,main
+m183,Shredded Beef,7.2,main
+m183,Tofu,7.2,main
+m183,Vegetables in Peking Sauce,6.3,main
+m183,Vegetables in Szechuan Sauce,6.3,main
+m183,2 x Yung Chow Fried Rice,,set menu
+m183,A1 - FOR ONE PERSON,14.2,set menu
+m183,A2 - FOR ONE PERSON,14.2,set menu
+m183,B1 - FOR TWO PERSONS,27.5,set menu
+m183,B2 - FOR TWO PERSONS,30.0,set menu
+m183,BBQ Spare Ribs,,set menu
+m183,Beef Curry,,set menu
+m183,Beef in Szechuan Sauce,,set menu
+m183,C1 - FOR THREE PERSONS,41.5,set menu
+m183,Chicken with Mushrooms,,set menu
+m183,Crispy Shredded Beef in Peking Sauce,,set menu
+m183,Fried Rice,,set menu
+m183,One Large Pancake Roll,,set menu
+m183,Prawn Crackers,,set menu
+m183,Roast Pork with Green Peppers in Black Bean Sauce,,set menu
+m183,Sesame Prawn Toast,,set menu
+m183,Sweet & Sour Chicken Balls (4),,set menu
+m183,Sweet & Sour Chicken Balls (8),,set menu
+m183,Two Pancake Rolls,,set menu
+m183,Yung Chow Fried Rice,,set menu
+m183,Bamboo Shoots & Water Chestnuts,4.9,side
+m183,Bean Sprouts,4.9,side
+m183,Egg Fried Rice,3.2,side
+m183,Egg Fried Rice,4.4,side
+m183,Fried Rice,4.2,side
+m183,Lge (Jumbo),1.9,side
+m183,Lge (Jumbo) Nuggets (6),3.0,side
+m183,Lge (Jumbo) in Batter,1.6,side
+m183,Mixed Vegetables,4.9,side
+m183,Mushrooms,4.7,side
+m183,Noodles,4.7,side
+m183,Noodles,2.8,side
+m183,Onions,4.7,side
+m187,Chicken Balmoral,11.95,main
+m187,Classic Mince and Tatties,8.95,main
+m187,"Haggis, Neeps & Tatties",9.95,main
+m187,Mac and Cheese,8.5,main
+m187,Caesar Salad,7.95,side
+m188,Brown Butter and Tahini Brownie,7.5,dessert
+m188,Caramelised Lemon Tart,8,dessert
+m188,Middle Eton Mess,7.5,dessert
+m188,Pistachio Basque Cheesecake,7,dessert
+m188,STP,8,dessert
+m188,Bratwurst,,main
+m188,Cheese Onion and Zaatar Pie,,main
+m188,Chicken Supreme,,main
+m188,Grilled Rack of Lamb,,main
+m188,"Broccoli, garlic butter, pecorino",6,side
+m188,"Cauliflower cheese, tahini, zaatar",6.5,side
+m188,Garlic creamed spinach,6,side
+m188,Gordal olives,5,side
+m188,"Patatas bravas, sea salt and tajin spice",6,side
+m188,"Truffle mac and cheese, gratin tops",6.5,side
+m188,Truffle mashed potatoes,6,side
+m188,"Warm sourdough, homemade butter",4.5,side
+m188,2 Courses,28,starter
+m188,3 Courses,32,starter
+m188,"Braised featherblade croquettes, roasted garlic emulsion, chili",9,starter
+m188,"Feta filo cigars, crème fraîche, harissa",7,starter
+m188,"Soup, focaccia",7.5,starter
+m188,"Tiger prawns in a garlic, chilli and lemon butter",10,starter
+m189,Burger,,main
+m189,Chicken Legs,,main
+m189,Pizza,,main
+m190,Free Prawn Crackers,,side
+m190,Free Prawn Crackers and Vegetable Spring Rolls,,side
+m192,Breakfast Special,3.4,breakfast
+m192,1/4 lb Burger & Chips,4.5,burgers
+m192,1/4 lb Cheese Burger & Chips,4.7,burgers
+m192,Chicken burger &chips (with salad & mayo),5.0,burgers
+m192,"Quarter pounder burger (with salad, mayo & chips)",4.9,burgers
+m192,Veggie burger & chips (with salad & mayo),5.0,burgers
+m192,"Chicken nuggets, chips & peas",5.1,chicken
+m192,"Chicken, chips & peas",6.7,chicken
+m192,"Cod, chips & peas",7.1,fish
+m192,"Fish cake, chips & peas",4.3,fish
+m192,"Haddock, chips & peas",7.1,fish
+m192,"Plaice in batter, chips & peas",7.1,fish
+m192,"Plaice in breadcrumbs, chips & peas",7.1,fish
+m192,"Scampi, chips & peas",6.7,fish
+m192,Beans,4.0,jacket potatoes
+m192,Butter,3.0,jacket potatoes
+m192,Cheese,4.0,jacket potatoes
+m192,Cheese & beans,4.6,jacket potatoes
+m192,Cheese & ham,4.6,jacket potatoes
+m192,Cheese & onion,4.0,jacket potatoes
+m192,Coleslaw,4.0,jacket potatoes
+m192,Curry,4.0,jacket potatoes
+m192,"Tuna, mayo & sweetcorn",5.0,jacket potatoes
+m192,Bacon & chips,4.7,other meals
+m192,"Bacon, egg & chips",5.1,other meals
+m192,Beans & chips,4.1,other meals
+m192,Chicken curry & chips,5.3,other meals
+m192,Curry & chips,4.1,other meals
+m192,Egg & chips,4.7,other meals
+m192,"Egg, beans & chips",4.6,other meals
+m192,"Faggots, peas, gravy & chips",5.5,other meals
+m192,Gravy & chips,4.1,other meals
+m192,Ham & chips,4.1,other meals
+m192,"Ham, egg & chips",4.7,other meals
+m192,Large chip roll,3.5,other meals
+m192,Large hotdog & chips,4.6,other meals
+m192,"Pasty, chips, peas & gravy",5.7,other meals
+m192,Pie & Chips,4.4,other meals
+m192,"Pie, chips, peas & gravy",5.7,other meals
+m192,Small chip roll,3.1,other meals
+m192,Spring roll & chips,4.5,other meals
+m192,Sausage & Chips,4.7,sausages
+m192,"Sausage roll, chips & gravy",5.4,sausages
+m192,"Sausage, beans & chips",5.1,sausages
+m192,"Sausage, chips, peas & gravy",5.6,sausages
+m192,"Sausage, egg & chips",5.0,sausages
+m192,"Sausage, egg, chips & beans",5.6,sausages
+m192,Cod & chips,6.6,senior citizens
+m192,"Cod & chips served with peas, bread & butter & a tea or coffee",,senior citizens
+m194,BUBBLE TEA,,drink
+m194,Berry Go Round,,drink
+m194,CHOOSE YOUR BOBA: Strawberry or Blueberry,,drink
+m194,"CHOOSE YOUR SYRUP: Mango, Passionfruit or Lychee",,drink
+m194,COKE FLOAT,4.5,drink
+m194,Caramel,4.95,drink
+m194,Espresso,4.55,drink
+m194,ICE CREAM SHAKES CHOOSE YOUR OWN FLAVOUR,4.5,drink
+m194,ICED AMERICANO,2.95,drink
+m194,ICED COFFEE FLOATS,,drink
+m194,ICED LATTE,3.25,drink
+m194,ICED TEA ASK YOUR SERVER FOR TODAYS SPECIAL,2.85,drink
+m194,Mocha,4.95,drink
+m194,Pash 'n' Shoot,,drink
+m194,SMOOTHIES MADE WITH AN APPLE BASE,4.5,drink
+m194,Strawberry Split,,drink
+m195,MY THE HELLENIC HULK,13.0,main
+m195,OPA-CINI BALLS,7.0,main
+m195,POSEIDON'S PICNIC,14.0,main
+m199,JAZZ SUPPER CLUB 3 COURSE DINNER,18.0,event
+m199,8oz char grilled steak burger,,main
+m199,Evan-Evans beef sandwich,,main
+m199,Welsh sausage sandwich,,main
+m199,Crispy Cwrw tater tots,,side
+m199,Hand cut chips,,side
+m199,Peppercorn / garlic butter sauce,2.5,side
+m199,Pesto dressed chips,,side
+m199,attered vegetables,,side
+m199,"cucumber, olive & thyme salad",3.55,side
+m199,mushroom jus / red wine jus sauce,2.5,side
+m201,Beach Lager,3.9,beer
+m201,Hammerhead,7.2,beer
+m201,Radler - Lemon & Passionfruit,4.8,beer
+m201,Sesh wax,6.8,beer
+m201,Son of a Beach,6.0,beer
+m201,Yeah Mango,7.7,beer
+m201,Rhubarb Cider,4.1,cider
+m202,Lamb Handi,,main
+m203,Banana,,gelato
+m203,Belgian Chocolate,,gelato
+m203,Caribbean Coconut,,gelato
+m203,Cocoa Hazelnut,,gelato
+m203,Cookies & Cream,,gelato
+m203,Madagascan Vanilla,,gelato
+m203,Pistachio,,gelato
+m203,Rose,,gelato
+m203,Stracciatella,,gelato
+m203,Strawberries & Cream,,gelato
+m203,Vegan Vanilla,,gelato
+m203,White Chocolate,,gelato
+m203,1 Scoop,3.25,sorbet
+m203,2 Scoops,4.75,sorbet
+m203,3 Scoops,6.25,sorbet
+m203,4 Scoops,7.5,sorbet
+m203,Mango,,sorbet
+m203,Raspberry,,sorbet
+m205,BREAKFAST ROLL,4.25,breakfast
+m205,GRANOLA BOWL,5.95,breakfast
+m205,VEGGIE BREAKFAST ROLL,4.25,breakfast
+m205,BANH MI,6.95,sandwich
+m205,CAPRESE,6.95,sandwich
+m205,HAM + CHEESE TOASTIE,5.95,sandwich
+m205,MEDITERRANEAN,6.95,sandwich
+m205,RED PEPPER,6.95,sandwich
+m205,REUBEN,6.95,sandwich
+m205,SPICY CHICKEN CLUB,6.95,sandwich
+m205,VEGAN CAPRESE,6.95,sandwich
+m205,BUTTERNUT SQUASH & SWEET POTATO,5.95,soup
+m205,INDIAN CHICKPEA & COCONUT,5.95,soup
+m210,Classic Crust,,main
+m210,Stuffed Cheese Crust,,main
+m210,Thin Crust,,main
+m214,Extra Toppings,0.5,dessert
+m214,Ice Cream,,dessert
+m214,Strawberry Delight Waffle,6.99,dessert
+m214,Ferrero Rocher Milkshake (16oz),6.49,drink
+m216,Bad Boy,15,main
+m216,Bad Boy,12,main
+m216,Buffalo,7,main
+m216,Chick it out,7,main
+m216,Crunchy Chik,11,main
+m216,Empire,11,main
+m216,Hot chick,7,main
+m216,Jersey Royale,11,main
+m216,Kentucky,6,main
+m216,Manhattan,10,main
+m216,Slew down,7,main
+m216,The Big One,15,main
+m216,The Empire Burger,14,main
+m216,The Mexican,7,main
+m218,Americano,3.0,coffee
+m218,Babyccino,,coffee
+m218,Cappuccino,3.2,coffee
+m218,Caramel Frappuccino,,coffee
+m218,Espresso,2.8,coffee
+m218,Flat white,,coffee
+m218,Iced Coffee,,coffee
+m218,Latte,3.2,coffee
+m218,Deluxe Hot Chocolate,5.0,hot chocolate
+m218,Hot Chocolate,4.0,hot chocolate
+m218,White Hot Chocolate,4.5,hot chocolate
+m218,Bubble Tea,5.0,soft drinks
+m218,Fruit Coolers,3.95,soft drinks
+m218,Iced Tea Peach or Watermelon,3.95,soft drinks
+m218,Martha's Milkshakes,5.5,soft drinks
+m218,Decaffeinated Tea,2.75,tea
+m218,Flavoured Tea,2.75,tea
+m218,Pot of Tea for one,2.5,tea
+m221,BLUE MONDAY,12,beef burgers
+m221,KEVIN BACON,11,beef burgers
+m221,LOW & SLOW,13,beef burgers
+m221,SMOKY ROBINSON,13,beef burgers
+m221,THE DAM BURGER,10,beef burgers
+m221,THE GLASGOW SWISS,11,beef burgers
+m221,BARE NAKED LADY,10,chicken burgers
+m221,CLUCK IN SMOKE,13,chicken burgers
+m221,SANDER'S SANDO,10,chicken burgers
+m221,SWISS CHICK,11,chicken burgers
+m221,TOO DAM HOT,12,chicken burgers
+m221,ADD - Grilled Buttermilk Chicken,4,house salad
+m221,ADD - Grilled Halloumi,4,house salad
+m221,ADD - Steak,5,house salad
+m221,DRESSINGS - Garlic & Herb Mayo,,house salad
+m221,DRESSINGS - House Vinaigrette,,house salad
+m221,DRESSINGS - Ranch,,house salad
+m221,HOUSE SALAD,8,house salad
+m221,DON'T HAVE A COW,12,meat-free
+m221,FAKE IT 'TIL YOU MAKE IT,10,meat-free
+m221,NO CLUCKS GIVEN,11,meat-free
+m221,2 for £7 / 3 for £9,,tacos
+m221,BUFFALO CAULIFLOWER,,tacos
+m221,CRISPY KING PRAWN,,tacos
+m221,GARLIC CORIANDER & LIME CHICKEN,,tacos
+m221,HALLOUMI & ROAST PEPPER WITH CHIMICHURRI,,tacos
+m221,LOW & SLOW BRISKET,,tacos
+m221,TACOS,,tacos
+m221,CRISPY KING PRAWNS,5,wee bites
+m221,HUMMUS,4.5,wee bites
+m221,ITALIAN MEATBALLS,5,wee bites
+m221,NACHOS,4.5,wee bites
+m221,TOMATO SOUP,4.5,wee bites
+m221,DAM CAULIFLOWER WINGS,6,wings n things
+m221,OG RECIPE BONELESS WINGS,6,wings n things
+m224,Bad Boy,11,main
+m224,Beef Burgers...,,main
+m224,Beef Sizzler,7,main
+m224,Beef Stacker,8,main
+m224,Buffalo,7,main
+m224,Buffalo Chicken,8,main
+m224,Check it out,11,main
+m224,Cheetos Crunch,7,main
+m224,Chick ago,7,main
+m224,Chicken Burgers...,,main
+m224,Chicken Sizzler,8,main
+m224,Combo Boxes...,,main
+m224,Crunchy Chik,7,main
+m224,Empire,11,main
+m224,Heatwave,9,main
+m224,Herbivores,7,main
+m224,Holy Guacamole,9,main
+m224,Hot chick,7,main
+m224,Jersey Royale,11,main
+m224,Manhattan,10,main
+m224,Meathead,8,main
+m224,Original,7,main
+m224,Pepperoni Philly Steak,9,main
+m224,Philly Steaks...,,main
+m224,Slow down,7,main
+m224,Special Burgers...,,main
+m224,Sticky Bun,7,main
+m224,Teriyaki Philly Steak,9,main
+m224,The Big One,11,main
+m224,The Empire burger,15,main
+m224,The Mexican,11,main
+m224,Toro Bravo,7,main
+m224,Yolk 'o Hama,8,main
+m224,Beef Cheese Steak Fries,9,side
+m224,Cheese Overload,9,side
+m224,Chicken Cheesesteak Fries,9,side
+m224,Loaded Fries...,,side
+m224,Mixed Cheese Steak Fries,9,side
+m224,Red Bull Gourmet Fries,9,side
+m224,Smokin,9,side
+m225,2 Bacon,1.5,main
+m225,2 Bacon,1.2,main
+m225,"2 Bacon, 2 Sausage, Egg, Toast, Beans or Tarte",3.95,main
+m225,2 Sausages,1.7,main
+m225,2 Sausages,1.5,main
+m225,Bacon,2.7,main
+m225,Bacon & Beans,2.5,main
+m225,Bacon & Cheese,3.0,main
+m225,Bacon & Chips,2.5,main
+m225,Bacon & Chips,3.0,main
+m225,Bacon & Egg,2.5,main
+m225,Bacon & Egg,3.0,main
+m225,Bacon & Sausage,2.5,main
+m225,Bacon & Tomato,3.0,main
+m225,Bacon or Sausage,1.5,main
+m225,Bacon or Sausage,2.0,main
+m225,"Bacon, Egg & Beans",3.95,main
+m225,"Bacon, Egg & Chips",3.95,main
+m225,"Bacon, Egg & Sausage",3.0,main
+m225,"Bacon, Egg, Beans & Sausage",2.5,main
+m225,"Bacon, Egg, Beans & Sausage",3.5,main
+m225,Baked Beans,0.7,main
+m225,Baked Beans,0.5,main
+m225,"Beans, Egg & Chips",3.95,main
+m225,Bread & Butter,1.0,main
+m225,Bread & Butter,0.5,main
+m225,Bread & Butter & Hash Brown,,main
+m225,Burger & Chips,3.0,main
+m225,Cheese & Beans,2.5,main
+m225,Cheese & Chips,2.5,main
+m225,Cheese & Egg,2.7,main
+m225,Cheese & Salad,2.7,main
+m225,Cheese & Tomato,2.7,main
+m225,Chicken,3.0,main
+m225,Chicken Nuggets & Chips,3.0,main
+m225,Corned Beef,2.7,main
+m225,Corned Beef,2.5,main
+m225,Corned Beef & Beans,2.95,main
+m225,Corned Beef & Chips,2.95,main
+m225,Corned Beef & Onion,3.0,main
+m225,Egg,2.0,main
+m225,Egg & Bacon,2.0,main
+m225,Egg & Beans,2.5,main
+m225,Egg & Chips,2.5,main
+m225,Egg & Sausage,2.0,main
+m225,Egg & Sausage,2.5,main
+m225,Fish Fingers & Chips,3.0,main
+m225,Fried Bread,1.0,main
+m225,Fried Bread,0.5,main
+m225,"Fried Bread, Toast or 2 Rolls",2.5,main
+m225,Fried Breads,1.2,main
+m225,Fried Egg,1.0,main
+m225,Full Breakfasts,3.95,main
+m225,Ham,2.5,main
+m225,Ham & Beans,2.5,main
+m225,Ham & Cheese,2.7,main
+m225,Ham & Cheese,3.0,main
+m225,Ham & Chips,3.0,main
+m225,Ham & Chips,2.5,main
+m225,Ham & Egg,3.0,main
+m225,Ham & Salad,3.0,main
+m225,Hash Brown,0.7,main
+m225,Hash Brown,0.5,main
+m225,Jacket Potatoes & Beans,3.5,main
+m225,Jacket Potatoes & Cheese,3.5,main
+m225,Jacket Potatoes & Chilli Beef,4.2,main
+m225,Jacket Potatoes & Chilli Veg,4.0,main
+m225,Jacket Potatoes & Ham,3.95,main
+m225,Jacket Potatoes & Prawn,4.0,main
+m225,Jacket Potatoes & Tuna,3.95,main
+m225,Kids Meals,,main
+m225,Mushrooms,0.7,main
+m225,Mushrooms,0.5,main
+m225,Pasty & Chips,3.95,main
+m225,Pie & Chips,3.95,main
+m225,Prawn,2.7,main
+m225,Prawn,3.0,main
+m225,Prawn & Beans,3.0,main
+m225,Prawn & Chips,3.0,main
+m225,Prawn & Mayo,3.0,main
+m225,Prawn & Sweetcorn,3.0,main
+m225,Rolls,,main
+m225,Sandwiches,,main
+m225,Sausage & Beans,2.5,main
+m225,Sausage & Chips,2.5,main
+m225,Sausage & Egg,2.5,main
+m225,Sausage & Egg,3.0,main
+m225,"Sausage, Egg & Beans",3.95,main
+m225,"Sausage, Egg & Chips",3.95,main
+m225,Sausages & Chips,3.0,main
+m225,"Sausages, Egg & Beans",3.95,main
+m225,"Sausages, Egg & Chips",3.95,main
+m225,To include a choice of chips or a pot of peas,,main
+m225,Toast & Butter,1.0,main
+m225,Toast & Butter,0.5,main
+m225,Toasted Sandwich,,main
+m225,Tuna,2.7,main
+m225,Tuna & Beans,2.95,main
+m225,Tuna & Chips,2.95,main
+m225,Tuna & Sweetcorn,3.0,main
+m225,Egg,1.0,side
+m225,Garlic Bread,2.0,starter
+m225,Soup of the Day,2.5,starter
+m226,Cakes,,dessert
+m226,Croissants,,dessert
+m226,Homemade Pastries,,dessert
+m226,Homemade Tartes,,dessert
+m226,Americano,,drink
+m226,Bot,,drink
+m226,Cappuccino,,drink
+m226,Chateau bottled,,drink
+m226,Coffees (freshly ground)  'The best,,drink
+m226,Espresso,,drink
+m226,Estate Wines,,drink
+m226,Filter,,drink
+m226,Full Bar,,drink
+m226,Gtey cup!) Coffee in town! - Daily Telegraph,,drink
+m226,Hot Choc,,drink
+m226,Latte,,drink
+m226,Liquor,,drink
+m226,Mocha,,drink
+m226,Speciality Teas,,drink
+m226,Baguini,,main
+m226,Beef & Ale Pie,,main
+m226,Bumper Squid,,main
+m226,Burger,,main
+m226,Children's Menu Portions,,main
+m226,Cod,,main
+m226,Crab,,main
+m226,Crabsalad,,main
+m226,Cumberland,,main
+m226,Dishes,,main
+m226,Dover,,main
+m226,Fish,,main
+m226,Fish & Chip,,main
+m226,Fish Parmesen,,main
+m226,Free Range Chicken,,main
+m226,Fresh Fisher Seafoods!,,main
+m226,Fresh Local Meats & Poultry!,,main
+m226,Glamorgan (Vegetarian),,main
+m226,Gluten Free,,main
+m226,Gran Malay,,main
+m226,Hake,,main
+m226,Halibut,,main
+m226,Homemade,,main
+m226,Homemade Soups,,main
+m226,Homemade by our butcher. Natural Skins. No colouring. No preservatives.,,main
+m226,Homemades,,main
+m226,Hussar,,main
+m226,King Prawn,,main
+m226,King Scallops,,main
+m226,Lemon Sole,,main
+m226,Lobster,,main
+m226,Local Beef,,main
+m226,Local Temp,,main
+m226,Mint,,main
+m226,Monkfish,,main
+m226,Mussl,,main
+m226,Noodles,,main
+m226,Oxybiser,,main
+m226,Oyster,,main
+m226,Pates,,main
+m226,Pies,,main
+m226,Piquant Pep,,main
+m226,Prawns,,main
+m226,Prime Fagot,,main
+m226,Roast,,main
+m226,Salmon,,main
+m226,Scallops,,main
+m226,Sea Bass,,main
+m226,Seafood,,main
+m226,Smoked Haddock's Dill,,main
+m226,Sole,,main
+m226,Swappe,,main
+m226,Tadbeloin,,main
+m226,The Best Fish Seafoods Restaurant,,main
+m226,The Lunchtime Sausage Shop!,,main
+m226,Traditional,,main
+m226,Vegan,,main
+m226,Vegetarian,,main
+m226,Vegetarian Coconut Curry,,main
+m226,Welsh Lamb,,main
+m226,Welsh Pork,,main
+m226,etc,,main
+m226,in the party of the country!,,main
+m226,Bread,,side
+m226,Butter,,side
+m226,Creamy Mash,,side
+m226,Fries (Nuggels),,side
+m226,Mushy Peas,,side
+m226,Onion Gravy,,side
+m226,Salads,,side
+m226,Seaweed,,side
+m226,Yes,,side
+m227,"1 DONER KEBAB, 1 CHICKEN DONER, 1 ALR BURGER, 1 CHICKEN BURGER, 3 CHIPS, 1 BOTTLE OF PEPSI, 1 COLESLAW",19.0,deal
+m227,"10 PCS CHICKEN, 2 CHIPS & 2 CANS OF PEPSI",15.0,deal
+m227,"10 PCS CHICKEN, 4 CHIPS, COLESLAW & BOTTLE OF PEPSI",18.5,deal
+m227,"12 PCS CHICKEN, 3 CHIPS & BOTTLE OF PEPSI",18.0,deal
+m227,"15 PCS CHICKEN, 3 CHIPS & BOTTLE OF PEPSI",20.0,deal
+m227,"15"" PIZZA WITH 3 TOPPINGS, 4 WINGS, 9"" GARLIC BREAD & 1 BOTTLE OF PEPSI",14.2,deal
+m227,"2 X 1/4 LB CHEESE BURGER OR CHICKEN FILLET BURGER, 2 FRIES, 2 CANS OF DRINK & 4 SPICY CHICKEN WINGS",11.9,deal
+m227,"8 PCS CHICKEN, 2 CHIPS & 2 CANS OF PEPSI",13.0,deal
+m227,"8 PCS CHICKEN, 4 HOT WINGS, 3 CHIPS, COLESLAW & BOTTLE OF PEPSI",17.5,deal
+m227,"BUY ANY 12"" PIZZA & 9"" GARLIC BREAD WITH CHEESE",,deal
+m227,"BUY ANY 15"" PIZZA & 9"" GARLIC BREAD WITH CHEESE",,deal
+m227,"BUY ANY 15"" PIZZA, 2 PCS CHICKEN, 4 WINGS, 2 CHIPS & 2 CANS OF PEPSI",18.5,deal
+m227,"BUY ANY 9"" PIZZA, 2 PCS CHICKEN, 3 TOPPINGS, 2 CHIPS & 2 CANS OF PEPSI",,deal
+m227,CHICKEN DEAL 1,17.5,deal
+m227,CHICKEN DEAL 2,18.5,deal
+m227,CHICKEN DEAL 3,13.0,deal
+m227,CHICKEN DEAL 4,15.0,deal
+m227,CHICKEN DEAL 5,18.0,deal
+m227,CHICKEN DEAL 6,20.0,deal
+m227,FAMILY FEAST,14.2,deal
+m227,FREE,,deal
+m227,MIXED FAMILY DEAL,19.0,deal
+m227,PARTY MEAL,11.9,deal
+m227,PIZZA DEAL 1,,deal
+m227,PIZZA DEAL 2,,deal
+m227,PIZZA DEAL 3,18.5,deal
+m227,PIZZA DEAL 4,,deal
+m227,1.5LTR BOTTLE,2.0,drink
+m227,CANS,0.8,drink
+m227,MILKSHAKE,1.2,drink
+m227,WATER,1.0,drink
+m227,1. 4 CHICKEN NUGGETS,3.7,kids meal
+m227,2. CHICKEN DIPPERS,3.7,kids meal
+m227,3. 1 PIECE CHICKEN,3.7,kids meal
+m227,4. CHICKEN POPCORN,3.7,kids meal
+m227,KEBAB MEAL WITH CONDI,4.3,kids meal
+m227,1 POT OF CURRY,1.0,side
+m227,1 POT OF GRAVY,1.0,side
+m227,1 POT OF SAUCE,1.0,side
+m227,12 ONION RINGS,3.0,side
+m227,15 NUGGETS,5.5,side
+m227,20 NUGGETS,6.5,side
+m227,6 NUGGETS,3.5,side
+m227,9 NUGGETS,4.5,side
+m227,BEANS,1.0,side
+m227,CHIPS & BEANS,3.5,side
+m227,CHIPS & CHEESE,2.7,side
+m227,CHIPS & CHEESE & BEANS,4.0,side
+m227,CHIPS & CHILLI SAUCE,3.2,side
+m227,CHIPS & COLESLAW,3.2,side
+m227,CHIPS & CURRY,3.2,side
+m227,CHIPS & GARLIC SAUCE,3.2,side
+m227,CHIPS & GRAVY,3.2,side
+m227,CHIPS & MAYONNAISE,2.7,side
+m227,"CHIPS, CHEESE & CURRY",4.2,side
+m227,"CHIPS, CHEESE & GRAVY",4.2,side
+m227,COLESLAW,1.0,side
+m227,SIDE SALAD,1.0,side
+m227,SPICY MUSHROOMS,3.0,side
+m228,Beef burger,5.0,Barm & Sandwiches
+m228,Cheese Burger,5.5,Barm & Sandwiches
+m228,Chicken Burger,5.0,Barm & Sandwiches
+m228,Chicken Tikka,5.0,Barm & Sandwiches
+m228,Egg and Cheese,5.0,Barm & Sandwiches
+m228,Egg sandwich,4.0,Barm & Sandwiches
+m228,Ham Barm,4.5,Barm & Sandwiches
+m228,Mexican Chicken,5.0,Barm & Sandwiches
+m228,Sausage,4.5,Barm & Sandwiches
+m228,Sausage and bacon,5.0,Barm & Sandwiches
+m228,"Sausage, bacon,egg",,Barm & Sandwiches
+m228,Tuna Maynes,5.0,Barm & Sandwiches
+m228,Xpress to go,5.5,Barm & Sandwiches
+m228,Zinger Burger,5.5,Barm & Sandwiches
+m228,Boiled Egg Salad,5.5,Salads
+m228,Chicken Salad,5.6,Salads
+m228,Season Salad,5.0,Salads
+m228,Tikka Salad,5.6,Salads
+m228,Tuna Salad,5.5,Salads
+m228,Chips and cheese,4.0,Sides
+m228,"Chips, cheese & Beans",6.0,Sides
+m228,Sausage & chips,5.0,Sides
+m228,Boiled egg wrap,5.0,Wraps
+m228,Mexican Chicken wrap,6.0,Wraps
+m228,Strips wrap,6.0,Wraps
+m229,BEEF,8.5,main
+m229,CHICKEN,7.5,main
+m229,GREEN CURRY,,main
+m229,JUNGLE CURRY,,main
+m229,MASSAMAN CURRY,,main
+m229,MIXED,9.5,main
+m229,PAD KEE MAO,,main
+m229,PAD KHING,,main
+m229,PAD KRAPOW,,main
+m229,PAD MED MAMUANG,,main
+m229,PAD NAM MUN HOY,,main
+m229,PAD PREAW WAN,,main
+m229,PAD PRIK THAI DUM,,main
+m229,PAD SEE EWW,,main
+m229,PAD THAI,,main
+m229,PANANG CURRY,,main
+m229,PORK,7.5,main
+m229,PRAWN,8.5,main
+m229,RED CURRY,,main
+m229,SINGAPORE NOODLES,,main
+m229,THAI CORNER PLA PAD KHING,9.5,main
+m229,THAI CORNER STICKY CHICKEN,7.5,main
+m229,THAI FRIED EGG NOODLES,,main
+m229,TOFU,7.5,main
+m229,TOM YUM,,main
+m229,VEGETABLES,7,main
+m229,YELLOW CURRY,,main
+m229,SOM TAM LAO,9.0,salad
+m229,SOM TAM THAI,9.0,salad
+m229,LAAB,,side
+m229,GUAY TIEW,,soup dish
+m229,RAD NA,,soup dish
+m229,TOM KHA,,soup dish
+m229,CHICKEN SATAY,,starter
+m229,DEEP FRIED CHICKEN WINGS,,starter
+m229,HOMEMADE CHICKEN SPRING ROLL,,starter
+m229,HOMEMADE SPICY BEEF SPRING ROLL,,starter
+m229,HOMEMADE VEGETABLE SPRING ROLL,,starter
+m229,MOO PING,,starter
+m229,PORK WONTON,,starter
+m229,PRAWN WONTON,,starter
+m229,TEMPURA PRAWN,,starter
+m229,TEMPURA VEGETABLES,,starter
+m229,THAI FISHCAKES,,starter
+m230,BBQ Sauce (Noodle Box Flavour),,main
+m230,Cantonese Sauce (Noodle Box Flavour),,main
+m230,Curry Sauce (Noodle Box Flavour),,main
+m230,Hot Spicy Sauce (Noodle Box Flavour),,main
+m230,Kung Po Sauce (Noodle Box Flavour),,main
+m230,"Mixed Meat, Beef, Chicken, Prawns, Ham, Char Sui, Veggie (Noodle Box)",,main
+m230,Noodle Box (Large),8.0,main
+m230,Noodle Box (Small),7.5,main
+m230,Salt & Pepper (Noodle Box Flavour),,main
+m230,Salt & Pepper Box,11.5,main
+m230,Satay Sauce (Noodle Box Flavour),,main
+m230,Sweet & Sour Sauce (Noodle Box Flavour),,main
+m230,Sweet Chilli (Noodle Box Flavour),,main
+m230,Chicken Balls,,side
+m230,Chicken Pieces,,side
+m230,Chicken Rolls,,side
+m230,Chicken Wings,,side
+m230,Chips,,side
+m230,Curry Sauce,,side
+m230,Vegetable Spring Rolls,,side
+m232,MASALA TEA,3.0,drink
+m232,2 THANDOORI AND NAAN BREAD,5.99,main
+m232,4 THANDOORI AND NAAN BREAD,8.99,main
+m232,BEEF AND RICE,12.5,main
+m232,BEEF KOTHU PPOROTTA,10.5,main
+m232,CHICKEN AND RICE,11.99,main
+m232,CHICKEN KOTHU POROTTA,9.5,main
+m232,EGG KOTHU POROTTA,8.5,main
+m232,PAAL POROTTA BEEF,15.0,main
+m232,PAAL POROTTA CHICKEN,14.0,main
+m232,POROTTA AND BEEF CURRY,11.5,main
+m232,POROTTA AND CHICKEN CURRY,10.5,main
+m232,1 POROTTA,1.5,side
+m232,NAAN BREAD,2.5,side
+m232,RICE BOX,7.0,side
+m234,Hawk - R. Bitter,4.0,drink
+m234,Hawk - Roller Bitter,4.0,drink
+m234,Kham - J.H.B,3.8,drink
+m234,Klins - Kaleidohop PA,5.0,drink
+m234,Rmey - Summer Breeze,3.7,drink
+m234,St - Drovers 80/-,4.0,drink
+m234,Town - Creme Bearlee,4.8,drink
+m236,CHEESE BURGER,4.5,burger
+m236,CRISPY CHICKEN BURGER,5.5,burger
+m236,MIGHTY BITE BURGER,7.5,burger
+m236,QUARTER POUNDER,5.2,burger
+m236,SPICY CHICKEN BURGER,5.5,burger
+m236,TWIN TOWE BURGER,8.5,burger
+m236,1 PIECE CHICKEN AND CHIPS,2.5,kids
+m236,2 PIECE HOTWINGS AND FRIES,2.4,kids
+m236,3 CHICKEN NUGGETS AND FRIES,3.5,kids
+m236,MINI WRAP,2.5,kids
+m236,5 1PIRI PIRI HOR WINGS,5.5,special
+m236,5 BBQ HOT WINGS,5.5,special
+m236,5 BUFFALO WINGS,5.5,special
+m236,MAC AND CHEESE BOX,8.99,special
+m236,BBQ CHICKEN WRAP,6.5,wrap
+m236,BUFFALO CHICKEN WRAP,6.5,wrap
+m236,CRISPY CHICKEN WRAP,5.5,wrap
+m236,PIRI PIRI CHICKEN WRAP,6.5,wrap
+m236,SHAWARMA WRAP,9.5,wrap
+m236,SPICYCHICKEN WRAP,5.5,wrap
+m236,SWEET CHILLI AND MAYO WRAP,6.5,wrap
+m239,Beans & Cheeses,5.75,main
+m239,Butter Chicken,7.0,main
+m239,Cheese & Home made slaw,6.0,main
+m239,Hunter's Chicken,7.0,main
+m239,Just Butter,3.7,main
+m239,"Taco mince, cheese, sour cream",6.75,main
+m239,Tuna Crunch,7.0,main
+m239,Tuna Mayo,5.75,main
+m239,Vegan Cheese,5.0,main
+m239,"Add Cheese, Salad Garnish, Coleslaw",1.0,side
+m239,Drizzle,0.25,side
+m239,Full Salad,3.0,side
+m239,BB Brekki Burrito,5.2,starter
+m239,EJ's Snack,5.2,starter
+m239,New Yorker Toastie,5.45,starter
+m239,Pizza Panini,5.5,starter
+m239,Spicy 1,5.2,starter
+m239,Taco Wheel,5.75,starter
+m239,The Crispy Wrap,5.2,starter
+m239,The Doode,5.2,starter
+m239,The Veggi 1,5.2,starter
+m240,BEEF,8.5,main
+m240,CHICKEN,7.5,main
+m240,GREEN CURRY,,main
+m240,JUNGLE CURRY,,main
+m240,MASSAMAN CURRY,,main
+m240,MIXED,9.5,main
+m240,PAD KEE MAO,,main
+m240,PAD KHING,,main
+m240,PAD KRAPOW,,main
+m240,PAD MED MAMUANG,,main
+m240,PAD NAM MUN HOY,,main
+m240,PAD PREAW WAN,,main
+m240,PAD PRIK THAI DUM,,main
+m240,PAD SEE EWW,,main
+m240,PAD THAI,,main
+m240,PANANG CURRY,,main
+m240,PORK,7.5,main
+m240,PRAWN,8.5,main
+m240,RED CURRY,,main
+m240,SINGAPORE NOODLES,,main
+m240,THAI CORNER NOODLES,,main
+m240,THAI CORNER PLA PAD KHING,9.5,main
+m240,THAI CORNER STICKY CHICKEN,7.5,main
+m240,TOFU,7.5,main
+m240,TOM YUM,,main
+m240,VEGETABLES,7,main
+m240,YELLOW CURRY,,main
+m240,SOM TAM LAO,9.0,salad
+m240,SOM TAM THAI,9.0,salad
+m240,CHICKEN,8.0,side
+m240,LAAB,,side
+m240,PORK,8.0,side
+m240,GUAY TIEW,,soup dish
+m240,RAD NA,,soup dish
+m240,TOM KHA,,soup dish
+m240,CHICKEN SATAY,,starter
+m240,DEEP FRIED CHICKEN WINGS,,starter
+m240,HOMEMADE CHICKEN SPRING ROLL,,starter
+m240,HOMEMADE SPICY BEEF SPRING ROLL,,starter
+m240,HOMEMADE VEGETABLE SPRING ROLL,,starter
+m240,MOO PING,,starter
+m240,PORK WONTON,,starter
+m240,PRAWN WONTON,,starter
+m240,TEMPURA PRAWN,,starter
+m240,TEMPURA VEGETABLES,,starter
+m240,THAI FISHCAKES,,starter
+m243,AMERICANO,,hot drinks
+m243,BREAKFAST TEA,3.35,hot drinks
+m243,CAFFE LATTE,,hot drinks
+m243,CAPPUCCINO,,hot drinks
+m243,ESPRESSO,3.35,hot drinks
+m243,FLAT WHITE,,hot drinks
+m243,FRUIT & HERBAL TEAS,,hot drinks
+m243,HOT CHOCOLATE WITH CREAM,3.35,hot drinks
+m243,MACCHIATO,,hot drinks
+m243,MOCHA,,hot drinks
+m243,CORTE VIGNA MERLOT,,red
+m243,PORFILLO MALBEC,,red
+m243,THE PADDOCK SHIRAZ,,red
+m243,BELVINO PINOT GRIGIO ROSÉ,,rosé
+m243,WICKED LADY WHITE ZINFANDEL,,rosé
+m243,COCA-COLA,4.25,soft drinks
+m243,COCA-COLA FLOAT,5.5,soft drinks
+m243,COCA-COLA ZERO,3.75,soft drinks
+m243,DIET COKE,3.75,soft drinks
+m243,DIET LEMONADE,3.75,soft drinks
+m243,FRESH ORANGE JUICE,4.25,soft drinks
+m243,GINGER ALE,3.0,soft drinks
+m243,GINGER BEER,3.0,soft drinks
+m243,IRN BRU / DIET IRN BRU,4.0,soft drinks
+m243,JUICES,3.5,soft drinks
+m243,STILL / SPARKLING WATER,3.25,soft drinks
+m243,CO DA SETTA PROSECCO,,sparkling
+m243,UT RÉSERVE NV CHAMPAGNE,,sparkling
+m243,BELVING PINOT GRIGIO,,white
+m243,MONTE VERDE SAUVIGNON BLANC,,white
+m243,THE PADDOCK CHARDONNAY,,white
+m244,Spiced crab and prawn linguini,24.0,main
+m244,"Sweet chilli + lime king prawn Salad, Wakame Seaweed, sesame seeds + fries",24.0,main
+m244,"Whole Seabass, burnt caper butter with roast Potatoes",32.0,main
+m244,Whole dressed Crab with new potatoes,23.0,main
+m245,BERRY & YOGHURT GRANOLA (V),7.75,dessert
+m245,SWEET PASTRIES (V),3.5,dessert
+m245,BLOODY MARY,11.75,drink
+m245,MIMOSA,10.75,drink
+m245,PEACH BELLINI,10.75,drink
+m245,ALL STAR BREAKFAST,16.5,main
+m245,BREAKFAST BURRITO,13.0,main
+m245,BREAKFAST CHICKEN & WAFFLE,12.5,main
+m245,BUILD-YOUR-OWN SCRAMBLED EGGS (V),9.0,main
+m245,CAJUN BREAKFAST HASH (NG),14.0,main
+m245,CHICKEN & WAFFLE BENNIE,13.0,main
+m245,CLASSIC BENNIE,12.0,main
+m245,CLASSIC BREAKFAST,14.0,main
+m245,EGGS ROYALE,13.5,main
+m245,"LORNE SAUSAGE, OVER-EASY EGG + CHEESE",11.0,main
+m245,SANFORD'S CINNAMON SWIRL PANCAKES,9.75,main
+m245,"SMASHED AVO, OVER-EASY EGG CHEESE (V)",11.0,main
+m245,"STREAKY BACON, OVER-EASY EGG + CHEESE",11.0,main
+m245,VEGGIE BREAKFAST BURRITO (VG),13.0,main
+m245,VEGGIE PLATE,14.0,main
+m245,WAFFLE / PANCAKE,9.75,main
+m245,WEST COAST AVO TOAST (V),11.75,main
+m245,"XL MUFFIN (LORNE SAUSAGE, STREAKY BACON, OVER-EASY EGG + CHEESE)",13.0,main
+m245,ADD A JAM OR SPREAD,1.0,side
+m245,TOAST & BUTTER (V),3.25,side
+m247,GRILL BURGER,,main
+m248,Cold Desserts,,dessert
+m248,Mocktails,,drink
+m248,Beef Patties,,main
+m248,Beef Patties Cheese Angus Burger,10.0,main
+m248,Cheese,10.0,main
+m248,Cheese Sauce.,,main
+m248,"Chicken, Cheese.",,main
+m248,Lettuce Pickles Bun. Mild or Spicy,,main
+m248,Cajun Fries,2.75,side
+m248,Chicken Nuggets,3.5,side
+m248,Chilli Cheese Bites,4.5,side
+m248,Hot 'n' Spicy Chicken Bites,4.5,side
+m248,Mozzarella Sticks,4.5,side
+m248,Nacho Mac 'n' Cheese Triangles,4.5,side
+m248,Southern Fries,2.75,side
+m248,Southern-Fried Chicken Tenders,4.5,side
+m254,"Grilled Mackerel fillet, red pepper Jam, grilled Sourdough, caramelised balsamic roast baby tomatoes, smoked crispy bacon, Salsa verde dressing",10,main
+m257,Almond Croissant,3.5,dessert
+m257,Nutella Cruffin,3.1,dessert
+m262,CARDAMON ESPRESSO MARTINI,12.0,drink
+m262,HARISSA BLOODY MARY,12.0,drink
+m262,MARAMIYA NEGRONI,12.0,drink
+m262,MEDJOOL OLD FASHIONED,,drink
+m262,PALESTINE SPRITZ,12.0,drink
+m264,Black Coffee,2.45,drink
+m264,Brecon Carreg water,1.0,drink
+m264,Can of Coke,1.5,drink
+m264,Cans,1.3,drink
+m264,Cappuccino,3.25,drink
+m264,Espresso (double shot),3.0,drink
+m264,Flat White,3.25,drink
+m264,Hot Chocolate,3.75,drink
+m264,Latte,3.15,drink
+m264,Mocha,4.15,drink
+m264,Radnor Juice Carton,0.9,drink
+m264,"Syrups shots (vanilla, caramel, chocolate)",0.7,drink
+m264,Tea,2.25,drink
+m264,White Coffee,2.45,drink
+m264,Brown Bag Crisps,1.25,side
+m264,Jones Crisps,1.35,side
+m264,Bacon or Sausage Tiger Sarnie with Hot Drink,4.75,starter
+m264,Cheese on Tiger Toast x1,2.25,starter
+m264,"Half Jacket potato, selected fillings",3.5,starter
+m264,Hashbrown Stacker with Hot Drink,4.75,starter
+m264,Meal Deal: add a Radnor drink + kids crisps,1.5,starter
+m264,Mini wrap,2.5,starter
+m264,Pizza Slice with 2 toppings,3.0,starter
+m264,Pizza slice (two toppings),3.5,starter
+m264,Sandwich on white bread,3.5,starter
+m264,Slice of Tiger Toast with real butter,1.0,starter
+m264,Toasted Tea Cake with Hot Drink,3.25,starter
+m266,Double Espresso,2.5,coffee
+m266,Iced Dubai Choc Latte,4.8,coffee
+m266,Iced Kinder Bueno Latte,4.8,coffee
+m266,Americano,3.0,drink
+m266,Biscoff Latte,4.8,drink
+m266,Cappuccino,3.5,drink
+m266,Cortado,3.4,drink
+m266,Flat white,3.5,drink
+m266,Hot Chocolate,4.0,drink
+m266,Iced salted pistachio and Vanilla,4.8,drink
+m266,Latte,3.5,drink
+m266,Tea,3.0,drink
+m266,Cold Foam,1.0,extras
+m266,Syrups,0.5,extras
+m266,Iced Blueberry,4.5,matcha
+m266,Iced Raspberry and Milk Choc.,4.8,matcha
+m266,Iced Strawberry and White Choc.,4.8,matcha
+m266,Pastries,3.5,pastry
+m268,Big Jack,,big jack
+m268,Hot Jack,,big jack
+m268,99' Whippy Churn 250ml,3.95,dessert
+m268,99' Whippy Churn 330ml,4.95,dessert
+m268,Chocolate Fudge Brownie Pile,5.95,dessert
+m268,Raspberry & White Chocolate Cookie Cream Pie,5.75,dessert
+m268,Raspberry Swirl Meringue,6.5,dessert
+m268,The Cookie Jar Sundae,4.95,dessert
+m268,Toasted Mallow & Banana Sundae,4.95,dessert
+m268,Whippy Pots 150ml,2.95,dessert
+m268,Barn Burner Hot Sauce,1.5,dipping sauce
+m268,Blue Cheese,1.5,dipping sauce
+m268,Creamy Mayo,1.5,dipping sauce
+m268,Curry Mayo,1.5,dipping sauce
+m268,Garlic Mayo,1.5,dipping sauce
+m268,Hickory Smoked BBQ,1.5,dipping sauce
+m268,MJ's Special Burger Sauce,1.5,dipping sauce
+m268,Sour Cream,1.5,dipping sauce
+m268,Southern Cajun Spices,1.5,dipping sauce
+m268,Sriracha,1.5,dipping sauce
+m268,Thai Sweet Chilli,1.5,dipping sauce
+m268,Véran Mayo,1.5,dipping sauce
+m268,Americano,9.95,main
+m268,Beef Burgers,,main
+m268,Buffalo Bill,,main
+m268,Cajun Style,10.5,main
+m268,Chicken Burgers,,main
+m268,Chicken Deluxe,,main
+m268,Chicken Hot,10.5,main
+m268,Classic Beef Burger,,main
+m268,Classic Chicken Burger,,main
+m268,Green Mile,,main
+m268,Hawaii,10.5,main
+m268,MJ's House Beef,,main
+m268,MJ's House Chicken,,main
+m268,Mac Attack,10.75,main
+m268,Mardi Gras,9.5,main
+m268,Meat Passion,11.5,main
+m268,New Yorker,10.5,main
+m268,Pizzas,,main
+m268,The Mounty,,main
+m268,The Texas Cheese-Sauce Massacre,,main
+m268,Totally Smashed It,,main
+m268,Vegetarian,9.95,main
+m268,Margherita,9.5,pizza
+m268,Classic Slaw,3.75,side
+m268,Corn on the Cob,3.85,side
+m268,Grilled Mac & Cheese,5.25,side
+m268,Halloumi Sticks,5.95,side
+m268,House Salad,6.95,side
+m268,Onion Sticks,4.95,side
+m268,Atomic Fries,3.95,starter/side
+m268,Cheese Nachos,11.95,starter/side
+m268,Chilli 'n' Cheese Fries,5.95,starter/side
+m268,Chilli Con Carne Nachos,12.95,starter/side
+m268,House Fries,3.45,starter/side
+m268,Hullaballoo Fries,,starter/side
+m268,Mac & Cheese Nachos,12.95,starter/side
+m268,Pizza Fries,,starter/side
+m268,Pulled Pork Nachos,13.75,starter/side
+m268,Smoky BBQ Pork 'n' Cheese Fries,,starter/side
+m268,Spicy Chicken Nachos,13.75,starter/side
+m268,Sweet Potato Fries,4.45,starter/side
+m268,Vanilla & Milk Chocolate Vegan Cheese Cake,5.75,vegan puddings and sundaes
+m274,"Big Licks, Big Burgers",,burger
+m274,Our Famous Smashed Angus Burger,8.5,burger
+m274,Tenders & Wings,,main
+m278,CHARCOAL GRILLED FISH,19.99,main
+m278,LAMB CHOPS,,main
+m287,Coconut,1.5,ice cream
+m287,Honeycomb,1.5,ice cream
+m287,Mango & Raspberry,1.5,ice cream
+m287,Strawberry Cheesecake,1.5,ice cream
+m287,Gluten Free Pancake,,main
+m287,Low Fat Pancake,,main
+m287,Biscoff Spread,1.5,sauce
+m287,Chantilly Cream,1.5,sauce
+m287,Chocolate Sauce,1.5,sauce
+m287,Cinnamon Syrup,1.5,sauce
+m287,Crème Fraîche,1,sauce
+m287,Hot Fudge Sauce,1.5,sauce
+m287,Maple Syrup,1.5,sauce
+m287,Peanut Butter,1.5,sauce
+m287,Salted Caramel Sauce,1.5,sauce
+m287,Skinny Chocolate Sauce,1.5,sauce
+m287,Skinny White Chocolate,1.5,sauce
+m287,Toffee Sauce,1.5,sauce
+m287,White Chocolate Sauce,1.5,sauce
+m287,Greek Yoghurt,1.0,sauce & cream
+m287,Lemon Curd,1.0,sauce & cream
+m287,Low Fat Cream Cheese,1.0,sauce & cream
+m287,Mascarpone,2.0,sauce & cream
+m287,Nutella,2.0,sauce & cream
+m294,Cheese & Red Onion Mix,,basic sandwiches & toasties
+m294,Cream Cheese & Cucumber,,basic sandwiches & toasties
+m294,Free Range Egg Mayo,,basic sandwiches & toasties
+m294,Ham & Mustard,,basic sandwiches & toasties
+m294,Toast,4.25,children's
+m294,Tuna Mayo,,fresh baked jacket potatoes
+m294,BBQ Chicken & Bacon Melt,11.95,main
+m294,"Bacon, Chips & Beans",5.95,main
+m294,Character Lunch Box,6.5,main
+m294,Cod 'n' Chips,9.95,main
+m294,"Goujon Fish Fingers, Chips & Beans",7.5,main
+m294,Healthy Salad,9.5,main
+m294,Lemon Trees Homemade Pie,11.95,main
+m294,Mini Breakfast,5.95,main
+m294,"Pork Sausages, Chips & Beans",5.95,main
+m294,Sandwiches/Toastie,5.5,main
+m294,Simple Classics,9.5,main
+m294,Ham & Tomato,6.5,side
+m294,BBQ Chicken & Bacon,7.95,starter
+m294,Cheese & Beans,6.75,starter
+m294,Cheese & Red Onion,6.75,starter
+m294,"Chicken, Crispy Bacon & Mayo",7.95,starter
+m294,Egg Mayo,6.75,starter
+m294,Prawns,8.5,starter
+m294,Tuna Mayo,7.75,starter
